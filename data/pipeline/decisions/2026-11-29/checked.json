@@ -1,0 +1,65 @@
+[
+ {
+  "id": "osm:node/1985571349",
+  "is_lodging": true,
+  "operating_status": "unknown",
+  "category": "safari-lodges",
+  "also_fits": [],
+  "niche_scope": "whole_property",
+  "niche_unit_count": null,
+  "niche_feature": "Safari lodge of suites inside a private concession of Kruger National Park, with game viewing at a water hole",
+  "category_quote": "Setting A private concession in Kruger National Park",
+  "confidence": 0.9,
+  "red_flags": [],
+  "other_niche_type": null,
+  "official_name": "Imbali Safari Lodge",
+  "property_type": "lodge",
+  "address": null,
+  "room_count": {
+   "value": 12,
+   "quote": "Stay style Twelve suites with private decks"
+  },
+  "amenities": [
+   {
+    "text": "Air conditioning, en-suite bath and plunge pool in each suite",
+    "quote": "In your suite Air conditioning, en-suite bath and plunge pool"
+   },
+   {
+    "text": "Mosquito nets",
+    "quote": "a mosquito net envelops the entire bed in the evening ensuring you are cocooned in comfort"
+   },
+   {
+    "text": "Infinity pool",
+    "quote": "tiny frogs play peacefully in the lodge’s infinity pool"
+   },
+   {
+    "text": "Wellness treatments in the suite",
+    "quote": "Wellness treatments are available in the privacy of your suite."
+   }
+  ],
+  "highlights": [
+   {
+    "text": "Private concession in Kruger National Park",
+    "quote": "Imbali Concession was born out of a spirit of ensuring the future sustainability of the National Park"
+   },
+   {
+    "text": "Game viewing at a water hole visited daily by wildlife",
+    "quote": "opportunity to enjoy the rich and varied wildlife that visits the Imbali Safari Lodge water hole daily"
+   },
+   {
+    "text": "Built on the site of a 400-year-old African settlement",
+    "quote": "is built on the site of a 400-year-old African settlement"
+   }
+  ],
+  "season": null,
+  "check_in": null,
+  "check_out": null,
+  "access": null,
+  "audience": "unknown",
+  "best_for": [],
+  "reason": "Site describes a twelve-suite lodge inside a private Kruger National Park concession with game viewing, so it fits safari-lodges as a whole property; operating status is not stated, and no reviewer question was set.",
+  "evidenceAt": "2026-11-29T08:54:15.427Z",
+  "verdict": "needs_review",
+  "dropped": []
+ }
+]

@@ -1,10 +1,12 @@
 {
- "at": "2026-11-29T08:54:15.256Z",
+ "at": "2026-11-29T10:14:37.240Z",
  "ok": true,
  "reject": 0,
  "research": 0,
- "keep": 0,
- "rules": {},
+ "keep": 1,
+ "rules": {
+  "pass": 1
+ },
  "ownerTouched": 2,
  "alreadyScreened": 508
 }

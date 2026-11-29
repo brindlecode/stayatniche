@@ -5086,7 +5086,7 @@
    "stars": "5"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-11-12",
   "region": null,
@@ -58438,7 +58438,7 @@
    "tourism": "chalet"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "classified",
   "firstSeen": "2026-10-06",
   "lastSeen": "2026-11-24",
   "region": "Mpumalanga",
@@ -58453,7 +58453,25 @@
   "siteSearchAt": "2026-11-28",
   "websiteSource": "search",
   "siteSearch": "found",
-  "lastEvidence": "2026-11-29"
+  "lastEvidence": "2026-11-29",
+  "haiku": {
+   "verdict": "needs_review",
+   "category": "safari-lodges",
+   "scope": "whole_property",
+   "confidence": 0.9,
+   "feature": "Safari lodge of suites inside a private concession of Kruger National Park, with game viewing at a water hole",
+   "reason": "Site describes a twelve-suite lodge inside a private Kruger National Park concession with game viewing, so it fits safari-lodges as a whole property; operating status is not stated, and no reviewer question was set.",
+   "file": "data/pipeline/decisions/2026-11-29/checked.json",
+   "decidedAt": "2026-11-29",
+   "evidenceAt": "2026-11-29T08:54:15.427Z"
+  },
+  "prescreen": {
+   "action": "keep",
+   "rule": "pass",
+   "at": "2026-11-29T10:14:37.099Z",
+   "file": "data/pipeline/decisions/2026-11-29/checked.json",
+   "evidenceAt": "2026-11-29T08:54:15.427Z"
+  }
  },
  "osm:node/1993246207": {
   "id": "osm:node/1993246207",
@@ -158788,7 +158806,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-11-12",
   "region": "Kilifi County",
