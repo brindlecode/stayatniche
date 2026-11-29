@@ -70188,7 +70188,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-zvv4b1pg1"
+  "pid": "sn-zvv4b1pg1",
+  "siteSearchAt": "2026-11-29",
+  "siteSearch": "none"
  },
  "osm:node/283190084": {
   "id": "osm:node/283190084",
@@ -70383,7 +70385,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-gc5zs27ki"
+  "pid": "sn-gc5zs27ki",
+  "siteSearchAt": "2026-11-29",
+  "siteSearch": "none"
  },
  "osm:node/2837671763": {
   "id": "osm:node/2837671763",
@@ -70412,7 +70416,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-cm0oi6jh5"
+  "pid": "sn-cm0oi6jh5",
+  "siteSearchAt": "2026-11-29",
+  "siteSearch": "none"
  },
  "osm:node/2837675978": {
   "id": "osm:node/2837675978",
@@ -70441,7 +70447,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-k011de8pj"
+  "pid": "sn-k011de8pj",
+  "siteSearchAt": "2026-11-29",
+  "siteSearch": "none"
  },
  "osm:node/2838645596": {
   "id": "osm:node/2838645596",
@@ -70506,7 +70514,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-a8i090kj9"
+  "pid": "sn-a8i090kj9",
+  "siteSearchAt": "2026-11-29",
+  "siteSearch": "none"
  },
  "osm:node/2840974361": {
   "id": "osm:node/2840974361",
@@ -70788,7 +70798,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-mgemrmass"
+  "pid": "sn-mgemrmass",
+  "siteSearchAt": "2026-11-29",
+  "siteSearch": "none"
  },
  "osm:node/2845797402": {
   "id": "osm:node/2845797402",
@@ -70817,7 +70829,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ke98h2zct"
+  "pid": "sn-ke98h2zct",
+  "siteSearchAt": "2026-11-29",
+  "siteSearch": "none"
  },
  "osm:node/2847911461": {
   "id": "osm:node/2847911461",
@@ -75389,7 +75403,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-75it2bo1d"
+  "pid": "sn-75it2bo1d",
+  "siteSearchAt": "2026-11-29",
+  "siteSearch": "none"
  },
  "osm:node/3121283468": {
   "id": "osm:node/3121283468",
@@ -77325,7 +77341,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-x1oxmucre"
+  "pid": "sn-x1oxmucre",
+  "siteSearchAt": "2026-11-29",
+  "siteSearch": "none"
  },
  "osm:node/3206104701": {
   "id": "osm:node/3206104701",
@@ -77354,7 +77372,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-5uu474wcz"
+  "pid": "sn-5uu474wcz",
+  "siteSearchAt": "2026-11-29",
+  "siteSearch": "none"
  },
  "osm:node/3206647251": {
   "id": "osm:node/3206647251",
@@ -77383,7 +77403,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-avzqs9acr"
+  "pid": "sn-avzqs9acr",
+  "siteSearchAt": "2026-11-29",
+  "siteSearch": "none"
  },
  "osm:node/3211390229": {
   "id": "osm:node/3211390229",
@@ -79114,7 +79136,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-0o66c9zvy"
+  "pid": "sn-0o66c9zvy",
+  "siteSearchAt": "2026-11-29",
+  "siteSearch": "none"
  },
  "osm:node/3268752035": {
   "id": "osm:node/3268752035",
@@ -79266,7 +79290,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-vlf9fq84j"
+  "pid": "sn-vlf9fq84j",
+  "siteSearchAt": "2026-11-29",
+  "siteSearch": "none"
  },
  "osm:node/3268790920": {
   "id": "osm:node/3268790920",
@@ -79295,7 +79321,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ey38qgo3y"
+  "pid": "sn-ey38qgo3y",
+  "siteSearchAt": "2026-11-29",
+  "siteSearch": "none"
  },
  "osm:node/3268790921": {
   "id": "osm:node/3268790921",
@@ -79324,7 +79352,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-eccf9brdq"
+  "pid": "sn-eccf9brdq",
+  "siteSearchAt": "2026-11-29",
+  "siteSearch": "none"
  },
  "osm:node/3271285537": {
   "id": "osm:node/3271285537",
@@ -80872,7 +80902,7 @@
   ],
   "lat": -24.3813418,
   "lng": 31.3215331,
-  "website": null,
+  "website": "https://www.andbeyond.com/our-lodges/africa/south-africa/kruger-national-park/ngala-private-game-reserve/andbeyond-ngala-safari-lodge/",
   "wikidata": null,
   "country": "South Africa",
   "city": "Bushbuckridge",
@@ -80891,7 +80921,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-yy8gmooul"
+  "pid": "sn-yy8gmooul",
+  "siteSearchAt": "2026-11-29",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/3340674895": {
   "id": "osm:node/3340674895",
@@ -85594,7 +85627,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-58jmm0sc1"
+  "pid": "sn-58jmm0sc1",
+  "siteSearchAt": "2026-11-29",
+  "siteSearch": "none"
  },
  "osm:node/367147772": {
   "id": "osm:node/367147772",
@@ -88545,7 +88580,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ziu66gfwb"
+  "pid": "sn-ziu66gfwb",
+  "siteSearchAt": "2026-11-29",
+  "siteSearch": "none"
  },
  "osm:node/3890667958": {
   "id": "osm:node/3890667958",
@@ -89154,7 +89191,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-tv1hy2z8j"
+  "pid": "sn-tv1hy2z8j",
+  "siteSearchAt": "2026-11-29",
+  "siteSearch": "refused"
  },
  "osm:node/3933373834": {
   "id": "osm:node/3933373834",
@@ -91198,7 +91237,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-aef3hgcjs"
+  "pid": "sn-aef3hgcjs",
+  "siteSearchAt": "2026-11-29",
+  "siteSearch": "none"
  },
  "osm:node/4005987737": {
   "id": "osm:node/4005987737",

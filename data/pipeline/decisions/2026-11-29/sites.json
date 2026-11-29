@@ -1,0 +1,22 @@
+[
+  { "id": "osm:node/2830960229", "url": null, "title": null, "why": "only listing and unrelated sites in the results" },
+  { "id": "osm:node/2837648879", "url": null, "title": null, "why": "only listing sites in the results" },
+  { "id": "osm:node/2837671763", "url": null, "title": null, "why": "only listing and directory sites in the results" },
+  { "id": "osm:node/2837675978", "url": null, "title": null, "why": "only listing and directory sites in the results" },
+  { "id": "osm:node/2839915943", "url": null, "title": null, "why": "no matching property site in the results" },
+  { "id": "osm:node/2845796600", "url": null, "title": null, "why": "no matching property in the results" },
+  { "id": "osm:node/2845797402", "url": null, "title": null, "why": "only listing sites in the results" },
+  { "id": "osm:node/3116271814", "url": null, "title": null, "why": "official domain only mentioned inside PDFs, not a result page" },
+  { "id": "osm:node/3206016426", "url": null, "title": null, "why": "only listing sites and a reserve page in the results" },
+  { "id": "osm:node/3206104701", "url": null, "title": null, "why": "only a reserve page and listing sites in the results, location differs" },
+  { "id": "osm:node/3206647251", "url": null, "title": null, "why": "only tourism and booking listings in the results" },
+  { "id": "osm:node/3268722025", "url": null, "title": null, "why": "no matching property in the results" },
+  { "id": "osm:node/3268790915", "url": null, "title": null, "why": "only booking listings in the results" },
+  { "id": "osm:node/3268790920", "url": null, "title": null, "why": "only listing sites in the results" },
+  { "id": "osm:node/3268790921", "url": null, "title": null, "why": "only booking and tourism listings in the results" },
+  { "id": "osm:node/3337905200", "url": "https://www.andbeyond.com/our-lodges/africa/south-africa/kruger-national-park/ngala-private-game-reserve/andbeyond-ngala-safari-lodge/", "title": "andbeyond ngala safari lodge", "why": "operator's own lodge page on andbeyond.com, in the Ngala reserve near Bushbuckridge area" },
+  { "id": "osm:node/3670446757", "url": null, "title": null, "why": "only the group's property list and directory sites, no lodge page" },
+  { "id": "osm:node/389033543", "url": null, "title": null, "why": "only SANParks and listing pages, no dedicated camp site" },
+  { "id": "osm:node/3932681852", "url": "https://www.virginlimitededition.com/ulusaba/", "title": "www.virginlimitededition.com", "why": "operator's own Ulusaba page on virginlimitededition.com, Sabi Sand reserve" },
+  { "id": "osm:node/4005605087", "url": null, "title": null, "why": "only booking listings and a provider page in the results" }
+]
