@@ -1,13 +1,10 @@
 {
- "at": "2026-11-28T08:58:58.602Z",
+ "at": "2026-11-29T08:54:12.884Z",
  "ok": true,
  "categories": [
-  "floating-hotels",
-  "bubble-hotels"
+  "cliffside-hotels",
+  "desert-camps"
  ],
  "added": 0,
- "total": 8612,
- "noAnswerFromOverpass": [
-  "bubble-hotels"
- ]
+ "total": 8612
 }

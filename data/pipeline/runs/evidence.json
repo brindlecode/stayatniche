@@ -1,10 +1,12 @@
 {
- "at": "2026-11-28T08:59:00.964Z",
+ "at": "2026-11-29T08:54:24.382Z",
  "ok": true,
- "asked": 0,
- "packs": 0,
- "nothingReadable": 0,
+ "asked": 2,
+ "packs": 1,
+ "nothingReadable": 1,
  "errors": 0,
  "requeuedLostPacks": 0,
- "reasons": {}
+ "reasons": {
+  "website fetch failed: 404": 1
+ }
 }
