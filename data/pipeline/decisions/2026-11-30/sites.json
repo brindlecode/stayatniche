@@ -1,0 +1,22 @@
+[
+  { "id": "osm:node/4102934737", "url": null, "title": null, "why": "Only listing and regional tourism pages in the results; the Bhejane reserve site link was not returned." },
+  { "id": "osm:node/4117111811", "url": null, "title": null, "why": "Only booking, travel-agent and sabi.krugerpark.co.za network pages; no own-domain site for this lodge." },
+  { "id": "osm:node/4472748787", "url": null, "title": null, "why": "Only capetownmagazine, places.co.za and booking pages; the SANParks Silvermine camp page was not returned." },
+  { "id": "osm:node/4472749023", "url": null, "title": null, "why": "Only SANParks-related listing pages; the sanparks.org accommodation index covers Slangkop but does not name this camp." },
+  { "id": "osm:node/4472749024", "url": null, "title": null, "why": "Only SANParks-related listing pages; the sanparks.org accommodation index covers Smitswinkel but does not name this camp." },
+  { "id": "osm:node/4476824015", "url": null, "title": null, "why": "Only booking and travel listings in the results; no own-domain site for this lodge." },
+  { "id": "osm:node/4533866392", "url": null, "title": null, "why": "Only agency and booking pages (safari.com, audley, go2africa) in the results, not the camp's own domain." },
+  { "id": "osm:node/4723561890", "url": null, "title": null, "why": "Only third-party pages in the results; the kruger-2-kalahari.com page is a travel guide, not the lodge's site." },
+  { "id": "osm:node/4933969003", "url": null, "title": null, "why": "Only booking and listing sites in the results; a bushriver.co.za domain was mentioned in a summary but never appeared as a search result." },
+  { "id": "osm:node/5095629623", "url": null, "title": null, "why": "Only booking sites in the results; timbavati.co.za belongs to the Timbavati reserve, not this lodge." },
+  { "id": "osm:node/5323797306", "url": null, "title": null, "why": "Only booking and travel-agent pages; safari.com lodge page is an agency site, not clearly the operator's own domain." },
+  { "id": "osm:node/5323909372", "url": null, "title": null, "why": "Only booking and listing sites in the results; a chandelier.co.za domain was mentioned in a summary but never appeared as a search result." },
+  { "id": "osm:node/5331304123", "url": null, "title": null, "why": "Only third-party listings in the results; no own-domain site for the Entabeni lodge." },
+  { "id": "osm:node/5331304124", "url": null, "title": null, "why": "Only third-party listings in the results; no official gate or conservancy site found." },
+  { "id": "osm:node/5331312521", "url": null, "title": null, "why": "Only third-party listings and directories in the results; no own-domain site for this lodge." },
+  { "id": "osm:node/5357543681", "url": null, "title": null, "why": "Only booking and listing sites for Anro Safaris in the results; not an own-domain site for this camp." },
+  { "id": "osm:node/5359495978", "url": null, "title": null, "why": "Only a Portfolio Collection sales listing in the results; no own-domain site for the lodge." },
+  { "id": "osm:node/5365742439", "url": null, "title": null, "why": "Only third-party pages for other bush camps in the results; no match for this one." },
+  { "id": "osm:node/5367783259", "url": null, "title": null, "why": "Only booking and review sites in the results; no own-domain site for Schrikkloof." },
+  { "id": "osm:node/5367783984", "url": null, "title": null, "why": "Only booking and directory listings in the results; no own-domain site for Abba Game Lodge." }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "osm:node/3337905200",
+  "is_lodging": true,
+  "operating_status": "open",
+  "category": "safari-lodges",
+  "also_fits": [],
+  "niche_scope": "whole_property",
+  "niche_unit_count": null,
+  "niche_feature": "Safari lodge on a private Kruger concession with exclusive traversing rights and guided wildlife encounters",
+  "category_quote": "offers raw wildlife encounters with all the soul of a classic safari",
+  "confidence": 0.85,
+  "red_flags": [],
+  "other_niche_type": null,
+  "official_name": "&Beyond Ngala Safari Lodge",
+  "property_type": "lodge",
+  "address": null,
+  "room_count": {
+   "value": 20,
+   "quote": "20 elegant Cottages, including three interleading Family Cottages, and a private Family Villa"
+  },
+  "amenities": [
+   {
+    "text": "Swimming pool overlooking a waterhole",
+    "quote": "The rim-flow swimming pool overlooks a favourite waterhole"
+   },
+   {
+    "text": "Gym",
+    "quote": "The gym is well-equipped, and always ready."
+   },
+   {
+    "text": "Massage sala",
+    "quote": "the massage sala offers calm and care in equal measure"
+   }
+  ],
+  "highlights": [
+   {
+    "text": "Exclusive traversing rights across 14,700 hectares of private concession",
+    "quote": "With exclusive traversing rights across 14,700 hectares (36,324 acres) of unspoilt wilderness"
+   },
+   {
+    "text": "Tracking rhino on foot and fireside stories",
+    "quote": "Track rhino on foot. Share stories in the glow of a fire."
+   },
+   {
+    "text": "Family cottages and WILDchild programme",
+    "quote": "With nostalgic safari touches, glass-fronted views and a dedicated WILDchild programme"
+   }
+  ],
+  "season": null,
+  "check_in": null,
+  "check_out": null,
+  "access": null,
+  "audience": "family_friendly",
+  "best_for": [
+   "safari travellers",
+   "families"
+  ],
+  "reason": "Evidence describes a Kruger private-concession safari lodge with guided wildlife encounters, so it fits safari-lodges; the reviewer question is null, and the Ngala Treehouse mention gives no description of trees or raised construction, so treehouse-hotels is not assigned.",
+  "evidenceAt": "2026-11-30T09:56:30.734Z",
+  "verdict": "duplicate",
+  "dropped": [
+   "highlights 1/4",
+   "same site as osm:node/4945827422"
+  ]
+ }
+]
