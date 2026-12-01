@@ -1,7 +1,10 @@
 {
- "at": "2026-11-30T10:16:38.093Z",
+ "at": "2026-12-01T10:15:23.160Z",
  "ok": true,
  "found": 0,
- "none": 20,
- "refused": 0
+ "none": 19,
+ "refused": 1,
+ "refusedUrls": [
+  "Mjejane Bush Camp Reception: https://dreamresorts.co.za/mjejane/"
+ ]
 }

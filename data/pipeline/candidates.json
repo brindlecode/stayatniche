@@ -5086,7 +5086,7 @@
    "stars": "5"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-11-12",
   "region": null,
@@ -119137,7 +119137,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-4wzcyy11l"
+  "pid": "sn-4wzcyy11l",
+  "siteSearchAt": "2026-12-01",
+  "siteSearch": "none"
  },
  "osm:node/5370854914": {
   "id": "osm:node/5370854914",
@@ -119723,7 +119725,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-0ls7bllq6"
+  "pid": "sn-0ls7bllq6",
+  "siteSearchAt": "2026-12-01",
+  "siteSearch": "none"
  },
  "osm:node/539651504": {
   "id": "osm:node/539651504",
@@ -122908,7 +122912,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-a4jf7ueu2"
+  "pid": "sn-a4jf7ueu2",
+  "siteSearchAt": "2026-12-01",
+  "siteSearch": "none"
  },
  "osm:node/5602944403": {
   "id": "osm:node/5602944403",
@@ -129054,7 +129060,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-pqlyazpt3"
+  "pid": "sn-pqlyazpt3",
+  "siteSearchAt": "2026-12-01",
+  "siteSearch": "none"
  },
  "osm:node/5995502685": {
   "id": "osm:node/5995502685",
@@ -131761,7 +131769,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-fv6dq9tty"
+  "pid": "sn-fv6dq9tty",
+  "siteSearchAt": "2026-12-01",
+  "siteSearch": "refused"
  },
  "osm:node/6210294685": {
   "id": "osm:node/6210294685",
@@ -134983,7 +134993,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-p5f1ldgt5"
+  "pid": "sn-p5f1ldgt5",
+  "siteSearchAt": "2026-12-01",
+  "siteSearch": "none"
  },
  "osm:node/643400662": {
   "id": "osm:node/643400662",
@@ -135240,7 +135252,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-clvfel373"
+  "pid": "sn-clvfel373",
+  "siteSearchAt": "2026-12-01",
+  "siteSearch": "none"
  },
  "osm:node/6451618285": {
   "id": "osm:node/6451618285",
@@ -137099,7 +137113,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-k2vrj07ez"
+  "pid": "sn-k2vrj07ez",
+  "siteSearchAt": "2026-12-01",
+  "siteSearch": "none"
  },
  "osm:node/6574389768": {
   "id": "osm:node/6574389768",
@@ -142876,7 +142892,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-4fdld1nvd"
+  "pid": "sn-4fdld1nvd",
+  "siteSearchAt": "2026-12-01",
+  "siteSearch": "none"
  },
  "osm:node/7058048347": {
   "id": "osm:node/7058048347",
@@ -145088,7 +145106,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-irxitl7if"
+  "pid": "sn-irxitl7if",
+  "siteSearchAt": "2026-12-01",
+  "siteSearch": "none"
  },
  "osm:node/7188988917": {
   "id": "osm:node/7188988917",
@@ -145269,7 +145289,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ye0n9v8h3"
+  "pid": "sn-ye0n9v8h3",
+  "siteSearchAt": "2026-12-01",
+  "siteSearch": "none"
  },
  "osm:node/7204135885": {
   "id": "osm:node/7204135885",
@@ -146101,7 +146123,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-0ad8y9wlb"
+  "pid": "sn-0ad8y9wlb",
+  "siteSearchAt": "2026-12-01",
+  "siteSearch": "none"
  },
  "osm:node/7317499494": {
   "id": "osm:node/7317499494",
@@ -148305,7 +148329,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ssj9uxbc9"
+  "pid": "sn-ssj9uxbc9",
+  "siteSearchAt": "2026-12-01",
+  "siteSearch": "none"
  },
  "osm:node/7704429576": {
   "id": "osm:node/7704429576",
@@ -149494,7 +149520,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ubxn4w849"
+  "pid": "sn-ubxn4w849",
+  "siteSearchAt": "2026-12-01",
+  "siteSearch": "none"
  },
  "osm:node/7847788156": {
   "id": "osm:node/7847788156",
@@ -150524,7 +150552,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-xxwfuz66w"
+  "pid": "sn-xxwfuz66w",
+  "siteSearchAt": "2026-12-01",
+  "siteSearch": "none"
  },
  "osm:node/8002355185": {
   "id": "osm:node/8002355185",
@@ -154017,7 +154047,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-71t33e8kq"
+  "pid": "sn-71t33e8kq",
+  "siteSearchAt": "2026-12-01",
+  "siteSearch": "none"
  },
  "osm:node/8485027868": {
   "id": "osm:node/8485027868",
@@ -154046,7 +154078,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-9zzgpalfb"
+  "pid": "sn-9zzgpalfb",
+  "siteSearchAt": "2026-12-01",
+  "siteSearch": "none"
  },
  "osm:node/848603785": {
   "id": "osm:node/848603785",
@@ -154779,7 +154813,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-5xiim2v07"
+  "pid": "sn-5xiim2v07",
+  "siteSearchAt": "2026-12-01",
+  "siteSearch": "none"
  },
  "osm:node/8595546162": {
   "id": "osm:node/8595546162",
@@ -155082,7 +155118,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-lxuhbmwb0"
+  "pid": "sn-lxuhbmwb0",
+  "siteSearchAt": "2026-12-01",
+  "siteSearch": "none"
  },
  "osm:node/8641687607": {
   "id": "osm:node/8641687607",
@@ -156101,7 +156139,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-aazyvap5j"
+  "pid": "sn-aazyvap5j",
+  "siteSearchAt": "2026-12-01",
+  "siteSearch": "none"
  },
  "osm:node/8812123163": {
   "id": "osm:node/8812123163",
@@ -158899,7 +158939,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-11-12",
   "region": "Kilifi County",

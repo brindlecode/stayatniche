@@ -1,0 +1,22 @@
+[
+  { "id": "osm:node/5368366122", "url": null, "title": null, "why": "Only travel listings and a city page in the results; no property-owned site found." },
+  { "id": "osm:node/5396339629", "url": null, "title": null, "why": "Results were SANParks and third-party Kruger listings for a Kruger camp, not a property-owned site for this name." },
+  { "id": "osm:node/5598972121", "url": null, "title": null, "why": "No results mention this camp; only the Mier municipality, which no longer exists as a separate municipality." },
+  { "id": "osm:node/599477724", "url": null, "title": null, "why": "Only third-party listings for generic tented camps; no matching property site." },
+  { "id": "osm:node/6209754490", "url": "https://dreamresorts.co.za/mjejane/", "title": "dreamresorts.co.za", "why": "Operator's own site (Dream Resorts) has a dedicated Mjejane Bush Camp page in the Nkomazi area; the page title was not shown in the results, so this is a moderate-confidence match." },
+  { "id": "osm:node/6433046691", "url": null, "title": null, "why": "Only booking and listing sites in the results." },
+  { "id": "osm:node/6449222709", "url": null, "title": null, "why": "Only booking and listing sites in the results." },
+  { "id": "osm:node/6572097588", "url": null, "title": null, "why": "No result matches this name; only unrelated listings." },
+  { "id": "osm:node/7052058647", "url": null, "title": null, "why": "Only booking and directory listings in the results." },
+  { "id": "osm:node/7188443000", "url": null, "title": null, "why": "Only commercial campsite listings for other properties; no official site found." },
+  { "id": "osm:node/7203668158", "url": null, "title": null, "why": "Only booking and listing sites in the results." },
+  { "id": "osm:node/731226288", "url": null, "title": null, "why": "No result matches this name; only a different lodge in the area." },
+  { "id": "osm:node/7694300759", "url": null, "title": null, "why": "Only booking and listing sites in the results." },
+  { "id": "osm:node/7846552713", "url": null, "title": null, "why": "Only unrelated Western Cape and KwaZulu-Natal results; no property site." },
+  { "id": "osm:node/800028359", "url": null, "title": null, "why": "Only third-party listings, which place it near Vryheid rather than the stated municipality." },
+  { "id": "osm:node/8482195565", "url": null, "title": null, "why": "No result matches this name; only Botswana camps and an unrelated Mahikeng campsite." },
+  { "id": "osm:node/8485027868", "url": null, "title": null, "why": "Only a campsite listing (Moretele River Lodge) that does not match the name." },
+  { "id": "osm:node/8594616446", "url": null, "title": null, "why": "Only booking listings for a property under a different name; owner site not confirmed." },
+  { "id": "osm:node/8637744897", "url": null, "title": null, "why": "Only tourism and booking listings; the place is near Kimberley, not the stated municipality." },
+  { "id": "osm:node/8808937568", "url": null, "title": null, "why": "Only booking and directory listings for Kalahari Guesthouse & Farmstall; no owner-owned domain found." }
+]
