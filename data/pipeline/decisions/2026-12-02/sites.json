@@ -1,0 +1,22 @@
+[
+  { "id": "osm:node/8960061429", "url": null, "title": null, "why": "No property site found; results were only booking listings for other Madikwe-area lodges." },
+  { "id": "osm:node/919490370", "url": null, "title": null, "why": "Only booking and aggregator listings; the taugamelodge.co.za domain appears only inside a third-party listing, not as a result." },
+  { "id": "osm:node/923232196", "url": null, "title": null, "why": "Only third-party travel operator and booking pages; no lodge-owned site in results." },
+  { "id": "osm:node/9405017570", "url": null, "title": null, "why": "Only booking and travel listings; no lodge-owned site in results." },
+  { "id": "osm:node/966832920", "url": null, "title": null, "why": "Only SANParks park-wide accommodation pages and listings for Marakele; no camp-specific owner site, and the place is not Lephalale." },
+  { "id": "osm:node/9690392417", "url": null, "title": null, "why": "Mabalingwe bush-camps page is the closest operator page, but its title does not name this camp, so it is not confirmed." },
+  { "id": "osm:node/990344159", "url": null, "title": null, "why": "Only a domain quoted inside a directory listing (zulunyala.co.za) and no lodge-owned page in results." },
+  { "id": "osm:way/1091566852", "url": null, "title": null, "why": "Only booking and hotel listings; no lodge-owned site in results." },
+  { "id": "osm:way/1091572864", "url": null, "title": null, "why": "No result names Inkuba; only unrelated Nkomazi listings." },
+  { "id": "osm:way/1091627448", "url": null, "title": null, "why": "No result names Masgobe; the Newmark Nkomazi Private Game Reserve page is a different property." },
+  { "id": "osm:way/1282560330", "url": null, "title": null, "why": "Only directory listings for a different-place Kareekloof Game Farm; the place does not match Thembelihle." },
+  { "id": "osm:way/1373599638", "url": null, "title": null, "why": "Only third-party listings; no lodge-owned site found in two searches." },
+  { "id": "osm:way/1441889364", "url": null, "title": null, "why": "No result names Kandirri; only unrelated Free State lodges." },
+  { "id": "osm:way/1560889629", "url": "https://monateng.wa.profitroom.com/", "title": "A bushveld getaway close to home", "why": "The lodge's own Profitroom-hosted site (domain names Monateng) for a Pretoria-area bushveld lodge; the page title is generic, so this is a moderate-confidence pick." },
+  { "id": "osm:way/178052934", "url": null, "title": null, "why": "Only the SANParks park-wide Addo accommodation page, whose title does not name this camp." },
+  { "id": "osm:way/339212424", "url": null, "title": null, "why": "Only a thornybush.co.za domain quoted inside a hotel listing; no lodge-owned page in results." },
+  { "id": "osm:way/370448693", "url": null, "title": null, "why": "Only booking listings for Hannah Lodge; no lodge-owned site in results." },
+  { "id": "osm:way/382879868", "url": null, "title": null, "why": "Only booking and review sites; no lodge-owned site in results." },
+  { "id": "osm:way/397776854", "url": null, "title": null, "why": "Results show a different Wolwefontein hotel and lodge; none is the named Safari Inn, and no owner site found." },
+  { "id": "osm:way/460678415", "url": null, "title": null, "why": "The nyatisafarilodge.co.za domain appears only in a trade press release text, not as a result page, so it is not verified." }
+]

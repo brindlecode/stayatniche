@@ -5086,7 +5086,7 @@
    "stars": "5"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-11-12",
   "region": null,
@@ -157151,7 +157151,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-szivuj46k"
+  "pid": "sn-szivuj46k",
+  "siteSearchAt": "2026-12-02",
+  "siteSearch": "none"
  },
  "osm:node/897077405": {
   "id": "osm:node/897077405",
@@ -158939,7 +158941,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-11-12",
   "region": "Kilifi County",
@@ -159916,7 +159918,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-qmb84r456"
+  "pid": "sn-qmb84r456",
+  "siteSearchAt": "2026-12-02",
+  "siteSearch": "none"
  },
  "osm:node/9195266372": {
   "id": "osm:node/9195266372",
@@ -160250,7 +160254,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ml15j1kde"
+  "pid": "sn-ml15j1kde",
+  "siteSearchAt": "2026-12-02",
+  "siteSearch": "none"
  },
  "osm:node/9234280812": {
   "id": "osm:node/9234280812",
@@ -161470,7 +161476,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-3s7tw6pp0"
+  "pid": "sn-3s7tw6pp0",
+  "siteSearchAt": "2026-12-02",
+  "siteSearch": "none"
  },
  "osm:node/9408681517": {
   "id": "osm:node/9408681517",
@@ -164273,7 +164281,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-6vjondgcv"
+  "pid": "sn-6vjondgcv",
+  "siteSearchAt": "2026-12-02",
+  "siteSearch": "none"
  },
  "osm:node/9671202616": {
   "id": "osm:node/9671202616",
@@ -164460,7 +164470,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-4vlzvd5sk"
+  "pid": "sn-4vlzvd5sk",
+  "siteSearchAt": "2026-12-02",
+  "siteSearch": "none"
  },
  "osm:node/9697534917": {
   "id": "osm:node/9697534917",
@@ -167386,7 +167398,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-gx8lv1nxa"
+  "pid": "sn-gx8lv1nxa",
+  "siteSearchAt": "2026-12-02",
+  "siteSearch": "none"
  },
  "osm:node/9907330750": {
   "id": "osm:node/9907330750",
@@ -178991,7 +179005,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-2z016ncqy"
+  "pid": "sn-2z016ncqy",
+  "siteSearchAt": "2026-12-02",
+  "siteSearch": "none"
  },
  "osm:way/1091572864": {
   "id": "osm:way/1091572864",
@@ -179020,7 +179036,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-0edd1w3hy"
+  "pid": "sn-0edd1w3hy",
+  "siteSearchAt": "2026-12-02",
+  "siteSearch": "none"
  },
  "osm:way/1091627448": {
   "id": "osm:way/1091627448",
@@ -179049,7 +179067,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-e8p1tqgir"
+  "pid": "sn-e8p1tqgir",
+  "siteSearchAt": "2026-12-02",
+  "siteSearch": "none"
  },
  "osm:way/1091789434": {
   "id": "osm:way/1091789434",
@@ -190253,7 +190273,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-4cd9c9ogh"
+  "pid": "sn-4cd9c9ogh",
+  "siteSearchAt": "2026-12-02",
+  "siteSearch": "none"
  },
  "osm:way/1283199810": {
   "id": "osm:way/1283199810",
@@ -195949,7 +195971,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-jh1mtgfij"
+  "pid": "sn-jh1mtgfij",
+  "siteSearchAt": "2026-12-02",
+  "siteSearch": "none"
  },
  "osm:way/1375509644": {
   "id": "osm:way/1375509644",
@@ -198638,7 +198662,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-4szmc27iv"
+  "pid": "sn-4szmc27iv",
+  "siteSearchAt": "2026-12-02",
+  "siteSearch": "none"
  },
  "osm:way/1442634675": {
   "id": "osm:way/1442634675",
@@ -206138,7 +206164,7 @@
   ],
   "lat": -25.5449201,
   "lng": 28.3923393,
-  "website": null,
+  "website": "https://monateng.wa.profitroom.com/",
   "wikidata": null,
   "country": "South Africa",
   "city": "City of Tshwane Metropolitan Municipality",
@@ -206157,7 +206183,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-e6e49yr44"
+  "pid": "sn-e6e49yr44",
+  "siteSearchAt": "2026-12-02",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:way/1561352182": {
   "id": "osm:way/1561352182",
@@ -210576,7 +210605,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-afq8723tt"
+  "pid": "sn-afq8723tt",
+  "siteSearchAt": "2026-12-02",
+  "siteSearch": "none"
  },
  "osm:way/178460004": {
   "id": "osm:way/178460004",
@@ -237233,7 +237264,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-s9fjjphl6"
+  "pid": "sn-s9fjjphl6",
+  "siteSearchAt": "2026-12-02",
+  "siteSearch": "none"
  },
  "osm:way/339414865": {
   "id": "osm:way/339414865",
@@ -241380,7 +241413,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-mlc2xova9"
+  "pid": "sn-mlc2xova9",
+  "siteSearchAt": "2026-12-02",
+  "siteSearch": "none"
  },
  "osm:way/370607794": {
   "id": "osm:way/370607794",
@@ -243380,7 +243415,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-dnbzrteo8"
+  "pid": "sn-dnbzrteo8",
+  "siteSearchAt": "2026-12-02",
+  "siteSearch": "none"
  },
  "osm:way/383029081": {
   "id": "osm:way/383029081",
@@ -245263,7 +245300,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-5jhganef2"
+  "pid": "sn-5jhganef2",
+  "siteSearchAt": "2026-12-02",
+  "siteSearch": "none"
  },
  "osm:way/398146737": {
   "id": "osm:way/398146737",
@@ -252401,7 +252440,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-en73ouwkw"
+  "pid": "sn-en73ouwkw",
+  "siteSearchAt": "2026-12-02",
+  "siteSearch": "none"
  },
  "osm:way/462030291": {
   "id": "osm:way/462030291",
