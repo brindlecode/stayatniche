@@ -1,0 +1,22 @@
+[
+  { "id": "osm:way/535953536", "url": null, "title": null, "why": "only listing sites in the results" },
+  { "id": "osm:way/535953538", "url": null, "title": null, "why": "only listing sites in the results" },
+  { "id": "osm:way/535953541", "url": null, "title": null, "why": "only listing sites in the results" },
+  { "id": "osm:way/535953543", "url": null, "title": null, "why": "only listing sites in the results" },
+  { "id": "osm:way/535953545", "url": null, "title": null, "why": "only listing sites in the results" },
+  { "id": "osm:way/535953548", "url": null, "title": null, "why": "only listing sites in the results" },
+  { "id": "osm:way/535953549", "url": null, "title": null, "why": "only listing sites in the results" },
+  { "id": "osm:way/535953552", "url": null, "title": null, "why": "only listing sites in the results" },
+  { "id": "osm:way/535953554", "url": null, "title": null, "why": "only listing sites in the results" },
+  { "id": "osm:way/535953555", "url": null, "title": null, "why": "only listing sites in the results" },
+  { "id": "osm:way/535953557", "url": null, "title": null, "why": "only listing sites in the results" },
+  { "id": "osm:way/535953559", "url": null, "title": null, "why": "only listing sites in the results" },
+  { "id": "osm:way/728782767", "url": "https://www.whiteelephant.co.za/pages/travel-and-general-information/", "title": "Travel and general information", "why": "Lodge's own domain whiteelephant.co.za appears in a search result, and the Pongola Game Reserve location matches." },
+  { "id": "osm:way/840920755", "url": null, "title": null, "why": "generic name, no official site found in results and the municipality search did not match a lodge" },
+  { "id": "osm:way/917299826", "url": null, "title": null, "why": "only listing and operator pages in the results; the klaseriedrift.co.za domain appeared only inside PDFs, not as a search result" },
+  { "id": "osm:way/917303865", "url": null, "title": null, "why": "only third-party listing sites in the results" },
+  { "id": "osm:way/940721195", "url": null, "title": null, "why": "only listing sites in the results; the tulani.co.za link is not tied to the Kgetleng location" },
+  { "id": "osm:node/7168631632", "url": "https://ranuaresort.com/en/accommodation/arctic-igloos/", "title": "Local time:", "why": "Operator's own accommodation page for the Arctic Igloos at Ranua, which is the same igloo property under its current name; the page title is not a clean name match." },
+  { "id": "osm:relation/15069265", "url": null, "title": null, "why": "apukkaresort.fi appears only in listing text, and the search results contain no own-domain page" },
+  { "id": "osm:way/1479880282", "url": null, "title": null, "why": "only Visit Finland, tourism board and booking listings in the results" }
+]
