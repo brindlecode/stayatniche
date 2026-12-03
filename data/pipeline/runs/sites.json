@@ -1,7 +1,10 @@
 {
- "at": "2026-12-02T10:15:40.930Z",
+ "at": "2026-12-03T10:15:51.313Z",
  "ok": true,
  "found": 1,
- "none": 19,
- "refused": 0
+ "none": 18,
+ "refused": 1,
+ "refusedUrls": [
+  "Arctic Fox Igloos reception: https://ranuaresort.com/en/accommodation/arctic-igloos/"
+ ]
 }

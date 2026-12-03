@@ -12,6 +12,13 @@
   "verifiedAt": "2026-11-17",
   "evidence": "Searches 'clifftop cabins Kaikoura New Zealand' and 'Clifftop Cabins Kaikoura' returned other Kaikoura properties (Alpine-Pacific Holiday Park, Hapuku Lodge, TOP 10, The Lookout) and cabin guide pages; nothing named Clifftop Cabins."
  },
+ "osm:node/11241209878": {
+  "status": "unconfirmed",
+  "method": "web-search-title-location",
+  "verifiedAt": "2026-12-03",
+  "evidence": "no matching result",
+  "notes": "No result mentions Rhiw Wood Treehouses. Results are for other places with Rhiw in the name."
+ },
  "osm:node/11724885704": {
   "status": "confirmed",
   "method": "web-search-title-location",
@@ -96,6 +103,13 @@
   "verifiedAt": "2026-11-17",
   "evidence": "Searches 'Treehouse VI Bojnice Slovakia' and 'Treehouse Bojnice' returned only Bojnice guide pages and unrelated treehouses in the US/India."
  },
+ "osm:node/14182533390": {
+  "status": "unconfirmed",
+  "method": "web-search-title-location",
+  "verifiedAt": "2026-12-03",
+  "evidence": "no matching result",
+  "notes": "Camelthorn Kalahari Lodge (Namibia) and Omogolo Hideaways (Tsau, North-West District) were returned. Neither is this camp."
+ },
  "osm:node/1430797816": {
   "status": "confirmed",
   "method": "web-search-title-location",
@@ -127,11 +141,32 @@
   "verifiedAt": "2026-11-17",
   "evidence": "Searches 'Chalalan Ecolodge Madidi Bolivia' and 'Chalalan Ecolodge' returned Apolo/Rurrenabaque/Madidi guide pages (summary mentions Chalalan Eco Lodge in Apolo list) and unrelated ecolodges; no Hotel-Information URL for Chalalan."
  },
+ "osm:node/1985571349": {
+  "status": "unconfirmed",
+  "method": "web-search-title-location",
+  "verifiedAt": "2026-12-03",
+  "evidence": "Title: \"Imbali Safari Lodge Reviews, Deals & Photos 2026 - Expedia.com\"",
+  "notes": "Name matches. This URL is filed under Kruger National Park, and its title does not name Bushbuckridge. Other aggregator pages place the lodge in Bushbuckridge, Skukuza or the Imbali Concession."
+ },
  "osm:node/2096399217": {
   "status": "not_found",
   "method": "web-search-title-location",
   "verifiedAt": "2026-11-17",
   "evidence": "Searches 'Borneo Rainforest Lodge Lahad Datu Malaysia' and 'Borneo Rainforest Lodge Danum Valley' returned only Lahad Datu/Danum Valley hotel guide pages and Borneo Nature Lodge (Kinabatangan, different property)."
+ },
+ "osm:node/2424610379": {
+  "status": "unconfirmed",
+  "method": "web-search-title-location",
+  "verifiedAt": "2026-12-03",
+  "evidence": "Title: \"Mount Etjo Safari Lodge Reviews, Deals & Photos 2026 - Expedia.com\"",
+  "notes": "Name matches. URL and other listings place it in Omaruru (Erongo) or the Otjozondjupa Region. Otjozondjupa is a region, not a town, and the URL city is Omaruru."
+ },
+ "osm:node/2502435211": {
+  "status": "unconfirmed",
+  "method": "web-search-title-location",
+  "verifiedAt": "2026-12-03",
+  "evidence": "Title: \"Elewana Lewa Safari Camp (Tentalow) Reviews, Deals & Photos 2026 - Expedia.com\"",
+  "notes": "Same property, but Expedia names it \"Elewana Lewa Safari Camp (Tentalow)\". Kisima ward is not mentioned. A non-www variant https://expedia.com/Nanyuki-Hotels-Lewa-Safari-Camp.h17531088.Hotel-Information was also returned; it does not match the required www form."
  },
  "osm:node/3327094677": {
   "status": "not_found",
@@ -176,6 +211,13 @@
   "verifiedAt": "2026-11-17",
   "evidence": "Searches 'Selva Bananito Lodge Limon Costa Rica' and 'Selva Bananito Lodge' returned Limon guide pages and unrelated Selva Resort (Cobano) / Playa Selva Lodge (Archidona); no Selva Bananito page."
  },
+ "osm:node/4001487336": {
+  "status": "unconfirmed",
+  "method": "web-search-title-location",
+  "verifiedAt": "2026-12-03",
+  "evidence": "no matching result",
+  "notes": "Snippet describes a Bratislava listing on Tyršovo nábrežie, but no property URL was returned and no result names the botel."
+ },
  "osm:node/4171539992": {
   "status": "confirmed",
   "method": "web-search-title-location",
@@ -191,6 +233,13 @@
   "verifiedAt": "2026-11-17",
   "evidence": "Result 'Anabezi Camp' in Jeki (Lower Zambezi, Lusaka Province); snippet describes tented safari camp ~50 km from Lower Zambezi NP; 'Anabezi' is a distinctive single-property name matching anabezi.com.",
   "notes": "Expedia name omits 'Luxury Tented'; listing page labelled 2019, may be dated.; name or town not an exact match, kept unconfirmed (cautious)"
+ },
+ "osm:node/4327814640": {
+  "status": "unconfirmed",
+  "method": "web-search-title-location",
+  "verifiedAt": "2026-12-03",
+  "evidence": "no matching result",
+  "notes": "Les Cabanes Perchées du Mas del Bosc was returned, but its listings place it in Lot and Dordogne, not the Landes. No result names a property in Rion-des-Landes."
  },
  "osm:node/4353227089": {
   "status": "confirmed",
@@ -255,17 +304,38 @@
   "expediaTitle": "Floating Village Brombachsee Reviews, Deals & Photos 2025 - Expedia.com",
   "evidence": "Exact name in title; URL city Pleinfeld; snippet gives address Marina Ramsberg Am Segelhafen 2, 91785 Pleinfeld, near Grosser Brombachsee."
  },
+ "osm:node/6673683785": {
+  "status": "unconfirmed",
+  "method": "web-search-title-location",
+  "verifiedAt": "2026-12-03",
+  "evidence": "no matching result",
+  "notes": "No result relates to Cabane Perchée du Charron in Le Pellerin."
+ },
  "osm:node/6757357285": {
   "status": "not_found",
   "method": "web-search-title-location",
   "verifiedAt": "2026-11-17",
   "evidence": "Searches 'Lake Victoria Houseboats Srinagar India' and 'Lake Victoria Houseboat Srinagar Dal Lake' returned only other Srinagar houseboats (Badyari Palace, Zaindari Palace, Gurkha) and guide pages."
  },
+ "osm:node/6783483513": {
+  "status": "unconfirmed",
+  "method": "web-search-title-location",
+  "verifiedAt": "2026-12-03",
+  "evidence": "no matching result",
+  "notes": "No treehouse in Sankt Martin, Germany was returned. Baumhaus results are in other towns."
+ },
  "osm:node/7068949987": {
   "status": "not_found",
   "method": "web-search-title-location",
   "verifiedAt": "2026-11-17",
   "evidence": "Searches 'Turaco Treetops Bigodi Uganda' and 'Turaco Treetops Kibale' returned only unrelated Treetops/Turaco properties (Nanyuki, Ngorongoro, Marloth Park, etc.)."
+ },
+ "osm:node/7841039076": {
+  "status": "unconfirmed",
+  "method": "web-search-title-location",
+  "verifiedAt": "2026-12-03",
+  "evidence": "no matching result",
+  "notes": "Only near-name results: Seringal Hotel (Manaus, different city and name) and Ararinha Jungle Lodge (Careiro address, different name). Neither is this property."
  },
  "osm:node/7860493005": {
   "status": "not_found",
@@ -274,17 +344,45 @@
   "evidence": "Two searches (Karelia/Lahdenpokhya, Ladoga) returned only Kerala/St. Petersburg houseboats and Karelia guide pages; no matching property page.",
   "notes": "Generic name 'Houseboat'."
  },
+ "osm:node/7952236382": {
+  "status": "unconfirmed",
+  "method": "web-search-title-location",
+  "verifiedAt": "2026-12-03",
+  "evidence": "no matching result",
+  "notes": "No result relates to SIROCAVE. Szabolcs Apartments in Demjén (Sirok area) is a different property."
+ },
  "osm:node/8008432920": {
   "status": "not_found",
   "method": "web-search-title-location",
   "verifiedAt": "2026-11-17",
   "evidence": "Searches 'Flatflesa Fyr Norway lighthouse' and 'Flatflesa fyr Smøla' returned only Smøla/other lodgings and lighthouse guides; no Flatflesa page."
  },
+ "osm:node/8058867952": {
+  "status": "unconfirmed",
+  "method": "web-search-title-location",
+  "verifiedAt": "2026-12-03",
+  "evidence": "Title: \"Demeter Cave House Luxury Adults-Only Cave House Reviews, Deals & Photos 2026 - Expedia.com\"; result text: a restored cave home in Pyrgos Kallistis, Santorini, near the caldera",
+  "notes": "The place match comes from the result's description text, not the title. The URL city segment is Santorini.; URL name \"Luxury-Adults-Only-Cave-House\" shares no word with \"Demeter Cave House\""
+ },
+ "osm:node/9142767672": {
+  "status": "unconfirmed",
+  "method": "web-search-title-location",
+  "verifiedAt": "2026-12-03",
+  "evidence": "Title: \"Train Lodge Amsterdam - Hostel Reviews, Deals & Photos 2026 - Expedia.com\"",
+  "notes": "Town matches. Expedia name is \"Train Lodge Amsterdam\", not \"Train Lodge Hostel\", so the name is not an exact match."
+ },
  "osm:node/9659474033": {
   "status": "not_found",
   "method": "web-search-title-location",
   "verifiedAt": "2026-11-17",
   "evidence": "Two searches returned Souter Lighthouse attraction page and unrelated cottages (Campbeltown, Whitby, Roker); no National Trust keeper's cottage page."
+ },
+ "osm:node/9659474034": {
+  "status": "unconfirmed",
+  "method": "web-search-title-location",
+  "verifiedAt": "2026-12-03",
+  "evidence": "no matching result",
+  "notes": "No result relates to a Lighthouse Keeper's Cottage in South Tyneside."
  },
  "osm:node/9751820506": {
   "status": "not_found",
@@ -298,6 +396,13 @@
   "verifiedAt": "2026-11-17",
   "evidence": "Only Lamothe-Fénelon treehouse result is 'Les Cabanes Perchées du Mas del Bosc' (h91145223) - different name; 'Cabane dans les Arbres - Tree House' result is in Saint-Thomas-de-Courceriers (different place).",
   "notes": "Could not tie Mas del Bosc to nideno46.com; not used."
+ },
+ "osm:relation/7358679": {
+  "status": "unconfirmed",
+  "method": "web-search-title-location",
+  "verifiedAt": "2026-12-03",
+  "evidence": "no matching result",
+  "notes": "Baumhaus by Hotel Gassner was returned, but it is in Neukirchen am Großvenediger, not Schrems. No Schrems Baumhaus lodge was found."
  },
  "osm:way/135159169": {
   "status": "confirmed",
@@ -349,11 +454,25 @@
   "verifiedAt": "2026-11-17",
   "evidence": "Only near match is Spanish-site 'Ferienhaus \"Am Leuchtturm\"' in Glowe (h89727576, /es/ URL not in required form) - different name, 3-bed house, link to ferien-im-leuchtturm.de not shown."
  },
+ "osm:way/298006326": {
+  "status": "unconfirmed",
+  "method": "web-search-title-location",
+  "verifiedAt": "2026-12-03",
+  "evidence": "no matching result",
+  "notes": "No Expedia property page for Libassa returned. The lodge is mentioned only inside the text of a Liberia destination listing."
+ },
  "osm:way/299374932": {
   "status": "not_found",
   "method": "web-search-title-location",
   "verifiedAt": "2026-11-17",
   "evidence": "Two searches returned Hvar tours and other Hvar apartments; no Cliffbase page."
+ },
+ "osm:way/331603706": {
+  "status": "unconfirmed",
+  "method": "web-search-title-location",
+  "verifiedAt": "2026-12-03",
+  "evidence": "Title: \"Lower Dover - Hostel: 2019 Room Prices $59, Deals & Reviews\"",
+  "notes": "Expedia name is \"Lower Dover - Hostel\", not \"Lower Dover Field Station and Jungle Lodge\". No field station found. Summary also mentions \"Lower Dover Jungle Lodge & Maya Ruins\", but no URL was returned for it."
  },
  "osm:way/373635511": {
   "status": "confirmed",
@@ -368,6 +487,15 @@
   "method": "web-search-title-location",
   "verifiedAt": "2026-11-17",
   "evidence": "Searches 'The Boatel Gent Belgium' and 'Boatel Ghent hotel' returned only Ghent boat tours and other hotels (B&B Hotel Gent Centrum, Ghent River Hotel, NH, Marriott); no Boatel page."
+ },
+ "osm:way/531963626": {
+  "status": "confirmed",
+  "method": "web-search-title-location",
+  "verifiedAt": "2026-12-03",
+  "url": "https://www.expedia.com/Lancaster-Hotels-Red-Caboose-Motel.h5261787.Hotel-Information",
+  "expediaTitle": "Red Caboose Motel Reviews, Deals & Photos 2026 - Expedia.com",
+  "evidence": "Title: \"Red Caboose Motel Reviews, Deals & Photos 2026 - Expedia.com\"; snippet: \"The Red Caboose Motel is at 312 Paradise Lane in Ronks, PA 17572\"",
+  "notes": "URL path matches the required form. The returned URL carries query parameters, which are copied verbatim. The URL city segment is Lancaster; the Ronks address comes from the snippet."
  },
  "osm:way/773578903": {
   "status": "confirmed",
@@ -413,6 +541,20 @@
   "method": "web-search-title-location",
   "verifiedAt": "2026-11-17",
   "evidence": "Searches 'Botel Albatros Prague Czechia' and 'Botel Albatros Prague hotel' returned only list/filter pages and other Albatros hotels (Prachatice, Cesky Krumlov, Melgar, Forio); no Hotel-Information page for Botel Albatros."
+ },
+ "wd:Q125844616": {
+  "status": "unconfirmed",
+  "method": "web-search-title-location",
+  "verifiedAt": "2026-12-03",
+  "evidence": "no matching result",
+  "notes": "Snippet mentions Good Hotel London on an East London listing page, but no property URL was returned."
+ },
+ "wd:Q5175741": {
+  "status": "unconfirmed",
+  "method": "web-search-title-location",
+  "verifiedAt": "2026-12-03",
+  "evidence": "Title: \"Cotton Tree Lodge Reviews, Deals & Photos 2026 - Expedia.com\"",
+  "notes": "Name matches. Listing places the property in Punta Gorda (Toledo District), not in the town of Toledo."
  },
  "wd:Q60515789": {
   "status": "confirmed",

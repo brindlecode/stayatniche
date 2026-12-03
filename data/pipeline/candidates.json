@@ -144756,7 +144756,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-wrvlfguhm"
+  "pid": "sn-wrvlfguhm",
+  "siteSearchAt": "2026-12-03",
+  "siteSearch": "refused"
  },
  "osm:node/7170453393": {
   "id": "osm:node/7170453393",
@@ -170156,7 +170158,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-logj7yz04"
+  "pid": "sn-logj7yz04",
+  "siteSearchAt": "2026-12-03",
+  "siteSearch": "none"
  },
  "osm:relation/151292": {
   "id": "osm:relation/151292",
@@ -200542,7 +200546,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-qybhogr4k"
+  "pid": "sn-qybhogr4k",
+  "siteSearchAt": "2026-12-03",
+  "siteSearch": "none"
  },
  "osm:way/1479880283": {
   "id": "osm:way/1479880283",
@@ -259526,7 +259532,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-io2iit56v"
+  "pid": "sn-io2iit56v",
+  "siteSearchAt": "2026-12-03",
+  "siteSearch": "none"
  },
  "osm:way/535953538": {
   "id": "osm:way/535953538",
@@ -259555,7 +259563,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-zdskxgvfj"
+  "pid": "sn-zdskxgvfj",
+  "siteSearchAt": "2026-12-03",
+  "siteSearch": "none"
  },
  "osm:way/535953541": {
   "id": "osm:way/535953541",
@@ -259584,7 +259594,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-s3kxqdz7b"
+  "pid": "sn-s3kxqdz7b",
+  "siteSearchAt": "2026-12-03",
+  "siteSearch": "none"
  },
  "osm:way/535953543": {
   "id": "osm:way/535953543",
@@ -259613,7 +259625,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-7esr2mcwk"
+  "pid": "sn-7esr2mcwk",
+  "siteSearchAt": "2026-12-03",
+  "siteSearch": "none"
  },
  "osm:way/535953545": {
   "id": "osm:way/535953545",
@@ -259642,7 +259656,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-2vmsj82sd"
+  "pid": "sn-2vmsj82sd",
+  "siteSearchAt": "2026-12-03",
+  "siteSearch": "none"
  },
  "osm:way/535953548": {
   "id": "osm:way/535953548",
@@ -259671,7 +259687,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-pek9xtjaz"
+  "pid": "sn-pek9xtjaz",
+  "siteSearchAt": "2026-12-03",
+  "siteSearch": "none"
  },
  "osm:way/535953549": {
   "id": "osm:way/535953549",
@@ -259700,7 +259718,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-zjkmb434q"
+  "pid": "sn-zjkmb434q",
+  "siteSearchAt": "2026-12-03",
+  "siteSearch": "none"
  },
  "osm:way/535953552": {
   "id": "osm:way/535953552",
@@ -259729,7 +259749,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-3654z4m8k"
+  "pid": "sn-3654z4m8k",
+  "siteSearchAt": "2026-12-03",
+  "siteSearch": "none"
  },
  "osm:way/535953554": {
   "id": "osm:way/535953554",
@@ -259758,7 +259780,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-g9uyep475"
+  "pid": "sn-g9uyep475",
+  "siteSearchAt": "2026-12-03",
+  "siteSearch": "none"
  },
  "osm:way/535953555": {
   "id": "osm:way/535953555",
@@ -259787,7 +259811,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ey49kj9ur"
+  "pid": "sn-ey49kj9ur",
+  "siteSearchAt": "2026-12-03",
+  "siteSearch": "none"
  },
  "osm:way/535953557": {
   "id": "osm:way/535953557",
@@ -259816,7 +259842,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-96ldpzj6b"
+  "pid": "sn-96ldpzj6b",
+  "siteSearchAt": "2026-12-03",
+  "siteSearch": "none"
  },
  "osm:way/535953559": {
   "id": "osm:way/535953559",
@@ -259845,7 +259873,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-4u0d8aflz"
+  "pid": "sn-4u0d8aflz",
+  "siteSearchAt": "2026-12-03",
+  "siteSearch": "none"
  },
  "osm:way/536491772": {
   "id": "osm:way/536491772",
@@ -272350,7 +272380,7 @@
   ],
   "lat": -27.3901827,
   "lng": 31.910317,
-  "website": null,
+  "website": "https://www.whiteelephant.co.za/pages/travel-and-general-information/",
   "wikidata": null,
   "country": "South Africa",
   "city": "uPhongolo Local Municipality",
@@ -272369,7 +272399,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-9hnmpdlss"
+  "pid": "sn-9hnmpdlss",
+  "siteSearchAt": "2026-12-03",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:way/729707063": {
   "id": "osm:way/729707063",
@@ -279248,7 +279281,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-bh12fuodl"
+  "pid": "sn-bh12fuodl",
+  "siteSearchAt": "2026-12-03",
+  "siteSearch": "none"
  },
  "osm:way/840930258": {
   "id": "osm:way/840930258",
@@ -282720,7 +282755,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-5uz04e6un"
+  "pid": "sn-5uz04e6un",
+  "siteSearchAt": "2026-12-03",
+  "siteSearch": "none"
  },
  "osm:way/917303865": {
   "id": "osm:way/917303865",
@@ -282749,7 +282786,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-tctnmcj01"
+  "pid": "sn-tctnmcj01",
+  "siteSearchAt": "2026-12-03",
+  "siteSearch": "none"
  },
  "osm:way/917637551": {
   "id": "osm:way/917637551",
@@ -284403,7 +284442,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ggozrffk9"
+  "pid": "sn-ggozrffk9",
+  "siteSearchAt": "2026-12-03",
+  "siteSearch": "none"
  },
  "osm:way/940995632": {
   "id": "osm:way/940995632",
