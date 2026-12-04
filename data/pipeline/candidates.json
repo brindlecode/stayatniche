@@ -5086,7 +5086,7 @@
    "stars": "5"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-11-12",
   "region": null,
@@ -158972,7 +158972,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-11-12",
   "region": "Kilifi County",
@@ -272388,7 +272388,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "classified",
   "firstSeen": "2026-10-06",
   "lastSeen": "2026-11-24",
   "region": "KwaZulu-Natal",
@@ -272403,7 +272403,25 @@
   "siteSearchAt": "2026-12-03",
   "websiteSource": "search",
   "siteSearch": "found",
-  "lastEvidence": "2026-12-04"
+  "lastEvidence": "2026-12-04",
+  "haiku": {
+   "verdict": "needs_review",
+   "category": "safari-lodges",
+   "scope": "some_units",
+   "confidence": 0.6,
+   "feature": "Tented glamping camps and bush camp inside Pongola Game Reserve, KwaZulu-Natal; the St. Lucia holiday homes are outside the reserve",
+   "reason": "Pongola Game Reserve tented glamping and bush camp units fit safari-lodges, with game-drive evidence only from a guest review; the St. Lucia self-catering holiday homes are outside the reserve, so scope is some_units. No reviewerQuestion was set.",
+   "file": "data/pipeline/decisions/2026-12-04/checked.json",
+   "decidedAt": "2026-12-04",
+   "evidenceAt": "2026-12-04T02:02:47.443Z"
+  },
+  "prescreen": {
+   "action": "keep",
+   "rule": "pass",
+   "at": "2026-12-04T10:14:58.170Z",
+   "file": "data/pipeline/decisions/2026-12-04/checked.json",
+   "evidenceAt": "2026-12-04T02:02:47.443Z"
+  }
  },
  "osm:way/729707063": {
   "id": "osm:way/729707063",

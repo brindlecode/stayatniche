@@ -1,0 +1,41 @@
+[
+  {
+    "id": "osm:way/728782767",
+    "is_lodging": true,
+    "operating_status": "open",
+    "category": "safari-lodges",
+    "also_fits": [],
+    "niche_scope": "some_units",
+    "niche_unit_count": null,
+    "niche_feature": "Tented glamping camps and bush camp inside Pongola Game Reserve, KwaZulu-Natal; the St. Lucia holiday homes are outside the reserve",
+    "category_quote": "AfriCamps at White Elephant Safari- Boutique Glamping in Pongola Game Reserve",
+    "confidence": 0.6,
+    "red_flags": [],
+    "other_niche_type": null,
+    "official_name": "White Elephant Safaris",
+    "property_type": "lodge",
+    "address": "Farm Leeuwspoor, Pongola Game Reserve South, KwaZulu Natal, 3170, South Africa",
+    "room_count": null,
+    "amenities": [
+      {"text": "Swimming pool (St. Lucia holiday home)", "quote": "Within the yard is a swimming pool available to all guests."},
+      {"text": "Hot tub (wood fired)", "quote": "The wood fired hot tub was absolutely amazing!"},
+      {"text": "Free WiFi", "quote": "Free WIFI is included."},
+      {"text": "Boat trips on the lake", "quote": "Loved the boat trip on the lake."},
+      {"text": "Outside braai", "quote": "Sun room lounge and outside braai."},
+      {"text": "Fully equipped kitchenette", "quote": "Kitchenette fully equipped -with gas stove, fridge/freezer combo and dining table."}
+    ],
+    "highlights": [
+      {"text": "Glamping tents in the game reserve", "quote": "The glamping tents are absolutely fantastic with everything spotless and clean."},
+      {"text": "Wildlife roams around the glamp", "quote": "Uninterrupted dam views, woke up to animals roaming around our glamp."},
+      {"text": "Game drive sightings", "quote": "Saw lots of animals on the game drive!"},
+      {"text": "Conservation-focused family estate", "quote": "White Elephant Safari offers guests a passionate glimpse of nature and the challenges facing conservation of the African wilderness and elephants."}
+    ],
+    "season": null,
+    "check_in": null,
+    "check_out": null,
+    "access": {"text": "Rocky gravel road, reachable by normal sedan; reserve gate closes at 18h00", "quote": "the road to the camps are a rocky gravel road but is accessible with a normal sedan that has good ground clearance."},
+    "audience": "family_friendly",
+    "best_for": ["families", "groups"],
+    "reason": "Pongola Game Reserve tented glamping and bush camp units fit safari-lodges, with game-drive evidence only from a guest review; the St. Lucia self-catering holiday homes are outside the reserve, so scope is some_units. No reviewerQuestion was set."
+  }
+]
