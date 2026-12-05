@@ -5090,7 +5090,7 @@
    "stars": "5"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-11-12",
   "region": null,
@@ -19979,7 +19979,7 @@
   ],
   "lat": -3.3845053,
   "lng": 35.617723,
-  "website": null,
+  "website": "https://africasafarikaratu.wa.profitroom.com/",
   "wikidata": null,
   "country": "Tanzania",
   "city": "Arusha",
@@ -19998,7 +19998,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-7ujsr13jt"
+  "pid": "sn-7ujsr13jt",
+  "siteSearchAt": "2026-12-05",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/12102886001": {
   "id": "osm:node/12102886001",
@@ -27227,7 +27230,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-avfg1a376"
+  "pid": "sn-avfg1a376",
+  "siteSearchAt": "2026-12-05",
+  "siteSearch": "none"
  },
  "osm:node/12706459620": {
   "id": "osm:node/12706459620",
@@ -35903,7 +35908,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-km9j0r7ks"
+  "pid": "sn-km9j0r7ks",
+  "siteSearchAt": "2026-12-05",
+  "siteSearch": "none"
  },
  "osm:node/13381513068": {
   "id": "osm:node/13381513068",
@@ -36295,7 +36302,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-746zljbdc"
+  "pid": "sn-746zljbdc",
+  "siteSearchAt": "2026-12-05",
+  "siteSearch": "none"
  },
  "osm:node/13394445995": {
   "id": "osm:node/13394445995",
@@ -36975,7 +36984,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-9qjswqhvd"
+  "pid": "sn-9qjswqhvd",
+  "siteSearchAt": "2026-12-05",
+  "siteSearch": "none"
  },
  "osm:node/13430961615": {
   "id": "osm:node/13430961615",
@@ -37072,7 +37083,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-n87gyv61e"
+  "pid": "sn-n87gyv61e",
+  "siteSearchAt": "2026-12-05",
+  "siteSearch": "none"
  },
  "osm:node/13437546294": {
   "id": "osm:node/13437546294",
@@ -37658,7 +37671,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-aqf15lyne"
+  "pid": "sn-aqf15lyne",
+  "siteSearchAt": "2026-12-05",
+  "siteSearch": "none"
  },
  "osm:node/13468018509": {
   "id": "osm:node/13468018509",
@@ -38824,7 +38839,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-lsmsxviik"
+  "pid": "sn-lsmsxviik",
+  "siteSearchAt": "2026-12-05",
+  "siteSearch": "none"
  },
  "osm:node/13563756885": {
   "id": "osm:node/13563756885",
@@ -39130,7 +39147,7 @@
   ],
   "lat": -2.5828934,
   "lng": 35.8860862,
-  "website": null,
+  "website": "https://africasafarilakenatron.wa.profitroom.com/",
   "wikidata": null,
   "country": "Tanzania",
   "city": "Arusha",
@@ -39149,7 +39166,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-wy9g5q4mh"
+  "pid": "sn-wy9g5q4mh",
+  "siteSearchAt": "2026-12-05",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/13568625301": {
   "id": "osm:node/13568625301",
@@ -42444,7 +42464,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-aevb4yd0l"
+  "pid": "sn-aevb4yd0l",
+  "siteSearchAt": "2026-12-05",
+  "siteSearch": "none"
  },
  "osm:node/13876766175": {
   "id": "osm:node/13876766175",
@@ -44853,7 +44875,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-48om7ok42"
+  "pid": "sn-48om7ok42",
+  "siteSearchAt": "2026-12-05",
+  "siteSearch": "none"
  },
  "osm:node/1404259890": {
   "id": "osm:node/1404259890",
@@ -50551,7 +50575,7 @@
   ],
   "lat": -1.8759425,
   "lng": 35.318274,
-  "website": null,
+  "website": "https://africasafarimaasaiboma.wa.profitroom.com/",
   "wikidata": null,
   "country": "Tanzania",
   "city": "Arusha",
@@ -50570,7 +50594,10 @@
   "reasons": [
    "no website known"
   ],
-  "pid": "sn-ai75g1q77"
+  "pid": "sn-ai75g1q77",
+  "siteSearchAt": "2026-12-05",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/14404536201": {
   "id": "osm:node/14404536201",
@@ -52409,7 +52436,7 @@
   ],
   "lat": -2.2095333,
   "lng": 34.1369315,
-  "website": null,
+  "website": "https://www.serenahotels.com/kirawira",
   "wikidata": null,
   "country": "Tanzania",
   "city": "Mara Region",
@@ -52428,7 +52455,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-oqpml0shf"
+  "pid": "sn-oqpml0shf",
+  "siteSearchAt": "2026-12-05",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/1577395733": {
   "id": "osm:node/1577395733",
@@ -58539,7 +58569,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-v665p92du"
+  "pid": "sn-v665p92du",
+  "siteSearchAt": "2026-12-05",
+  "siteSearch": "none"
  },
  "osm:node/1993527276": {
   "id": "osm:node/1993527276",
@@ -73428,7 +73460,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-d03ri8gza"
+  "pid": "sn-d03ri8gza",
+  "siteSearchAt": "2026-12-05",
+  "siteSearch": "none"
  },
  "osm:node/3012604215": {
   "id": "osm:node/3012604215",
@@ -75758,7 +75792,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ilo4hi56p"
+  "pid": "sn-ilo4hi56p",
+  "siteSearchAt": "2026-12-05",
+  "siteSearch": "none"
  },
  "osm:node/3142134360": {
   "id": "osm:node/3142134360",
@@ -81150,7 +81186,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-guvq3bknl"
+  "pid": "sn-guvq3bknl",
+  "siteSearchAt": "2026-12-05",
+  "siteSearch": "none"
  },
  "osm:node/335085442": {
   "id": "osm:node/335085442",
@@ -87841,7 +87879,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-70hskuevk"
+  "pid": "sn-70hskuevk",
+  "siteSearchAt": "2026-12-05",
+  "siteSearch": "none"
  },
  "osm:node/3819853696": {
   "id": "osm:node/3819853696",
@@ -95257,7 +95297,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-hcjivizym"
+  "pid": "sn-hcjivizym",
+  "siteSearchAt": "2026-12-05",
+  "siteSearch": "none"
  },
  "osm:node/4240757290": {
   "id": "osm:node/4240757290",
@@ -103413,7 +103455,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-jh25tzi9r"
+  "pid": "sn-jh25tzi9r",
+  "siteSearchAt": "2026-12-05",
+  "siteSearch": "none"
  },
  "osm:node/4555571790": {
   "id": "osm:node/4555571790",
@@ -158982,7 +159026,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-11-12",
   "region": "Kilifi County",

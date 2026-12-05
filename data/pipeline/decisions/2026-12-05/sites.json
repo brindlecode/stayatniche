@@ -1,0 +1,22 @@
+[
+  { "id": "osm:node/12102026001", "url": "https://africasafarikaratu.wa.profitroom.com/", "title": "Africa Safari Karatu", "why": "Property-named page on the Africa Safari group's hotel site (Profitroom subdomain), Karatu in Arusha region; not a booking aggregator." },
+  { "id": "osm:node/12703610415", "url": null, "title": null, "why": "Only third-party listings and booking sites in the results; no own site found." },
+  { "id": "osm:node/13381223827", "url": null, "title": null, "why": "Only listing sites and other similarly named Kenzan camps in the results; no own Seronera site confirmed." },
+  { "id": "osm:node/13392641789", "url": null, "title": null, "why": "Only travel-agent and booking listings in the results; no own site found." },
+  { "id": "osm:node/13429988201", "url": null, "title": null, "why": "Name is truncated and no matching own site appeared in the results." },
+  { "id": "osm:node/13433965045", "url": null, "title": null, "why": "osupukolodges.com appears only in third-party listings and was never returned as a result, so it is unverified." },
+  { "id": "osm:node/13467963502", "url": null, "title": null, "why": "Only a Serengeti Kontiki listing from a tour operator was found, not a Mara Region property site." },
+  { "id": "osm:node/13545181711", "url": null, "title": null, "why": "Only Portfolio Collection and SafariFind listings in the results; no own site found." },
+  { "id": "osm:node/13568148501", "url": "https://africasafarilakenatron.wa.profitroom.com/", "title": "Africa Safari Lake Natron", "why": "Property-named page on the Africa Safari group's hotel site (Profitroom subdomain), in the Arusha region near Lake Natron." },
+  { "id": "osm:node/13849911802", "url": null, "title": null, "why": "Only Booking, Expedia and similar listings in the results; no own site found." },
+  { "id": "osm:node/14041150163", "url": null, "title": null, "why": "No property named Safari Lodge in Iringa had an own site in the results." },
+  { "id": "osm:node/14400159214", "url": "https://africasafarimaasaiboma.wa.profitroom.com/", "title": "Africa Safari Maasai Boma", "why": "Property-named page on the Africa Safari group's hotel site (Profitroom subdomain); listings place it in Arusha region (Ololosokwan)." },
+  { "id": "osm:node/1574303451", "url": "https://www.serenahotels.com/kirawira", "title": "Book your Stay", "why": "Official Serena Hotels page for Kirawira Serena Camp in the Serengeti/Mara area of Tanzania." },
+  { "id": "osm:node/1993246207", "url": null, "title": null, "why": "bougainvilleasafarilodge.com was only mentioned in listings and never returned as a result, so it is unverified." },
+  { "id": "osm:node/3009249952", "url": null, "title": null, "why": "saadanisafarilodges.com was only an unverified email domain on a booking listing; no own site in the results." },
+  { "id": "osm:node/3142060016", "url": null, "title": null, "why": "No lodge named Safari Lodge in Kigoma had an own site in the results." },
+  { "id": "osm:node/3347771300", "url": null, "title": null, "why": "Only a dated dive directory page was found; no own site." },
+  { "id": "osm:node/3818706043", "url": null, "title": null, "why": "Only reseller and tour-operator pages in the results; the Selous Safari Company domain was seen only in a brochure, not as a live result." },
+  { "id": "osm:node/4238935742", "url": null, "title": null, "why": "No camp named Safari Camp in Arusha had an own site in the results." },
+  { "id": "osm:node/4554885995", "url": null, "title": null, "why": "Only booking and travel listings in the results; no own site found." }
+]
