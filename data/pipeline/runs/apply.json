@@ -1,8 +1,8 @@
 {
- "at": "2026-12-04T10:14:56.793Z",
+ "at": "2026-12-05T09:10:55.766Z",
  "ok": true,
  "applied": {
-  "needs_review": 74,
+  "needs_review": 73,
   "accepted": 13,
   "rejected": 6
  },
