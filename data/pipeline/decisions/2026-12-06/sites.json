@@ -1,0 +1,22 @@
+[
+  { "id": "osm:node/4612222282", "url": null, "title": null, "why": "only third-party listing sites in the results" },
+  { "id": "osm:node/4621455069", "url": null, "title": null, "why": "only third-party listing sites in the results; the Elephant Lodge hits are a different property in Tarangire" },
+  { "id": "osm:node/4760455721", "url": null, "title": null, "why": "only aggregator listings in the results" },
+  { "id": "osm:node/4956915421", "url": null, "title": null, "why": "no result names this property" },
+  { "id": "osm:node/4986124923", "url": null, "title": null, "why": "no result names this property; Saadani Safari Lodge is a different property" },
+  { "id": "osm:node/5167660534", "url": null, "title": null, "why": "only booking listings for a differently named hotel" },
+  { "id": "osm:node/5291201821", "url": null, "title": null, "why": "no result names this property" },
+  { "id": "osm:node/538237961", "url": null, "title": null, "why": "only third-party listing and tour operator sites in the results" },
+  { "id": "osm:node/5590822422", "url": null, "title": null, "why": "only tour operator and booking pages in the results" },
+  { "id": "osm:node/5812412354", "url": null, "title": null, "why": "only operator and booking pages for a Serengeti camp; no own site surfaced" },
+  { "id": "osm:node/5922868723", "url": null, "title": null, "why": "no result names this property" },
+  { "id": "osm:node/5979818518", "url": null, "title": null, "why": "only glamping directories and tour operators in the results" },
+  { "id": "osm:node/6015769302", "url": null, "title": null, "why": "only third-party listing sites in the results" },
+  { "id": "osm:node/652421176", "url": "https://www.serenahotels.com/lake-manyara", "title": "Book your Stay", "why": "the Serena hotel group's own page for this lodge, matching its name; the lodge is in Lake Manyara National Park, not Arusha city as the input says" },
+  { "id": "osm:node/6703629214", "url": null, "title": null, "why": "no result names this property; Mikumi Safari Lodge is a differently named property" },
+  { "id": "osm:node/739535252", "url": null, "title": null, "why": "only tour operator and portfolio listing pages in the results" },
+  { "id": "osm:node/8047165949", "url": null, "title": null, "why": "only tour operator and booking pages in the results" },
+  { "id": "osm:node/8532227410", "url": null, "title": null, "why": "no result names this property" },
+  { "id": "osm:node/8559758077", "url": null, "title": null, "why": "no result names this property" },
+  { "id": "osm:node/8559770942", "url": null, "title": null, "why": "no result names this property" }
+]

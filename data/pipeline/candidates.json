@@ -5090,7 +5090,7 @@
    "stars": "5"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-11-12",
   "region": null,
@@ -52485,7 +52485,7 @@
    "tourism": "camp_site"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "duplicate",
   "firstSeen": "2026-10-06",
   "lastSeen": "2026-11-24",
   "region": "Mara Region",
@@ -52500,7 +52500,18 @@
   "siteSearchAt": "2026-12-05",
   "websiteSource": "search",
   "siteSearch": "found",
-  "lastEvidence": "2026-12-06"
+  "lastEvidence": "2026-12-06",
+  "haiku": {
+   "verdict": "duplicate",
+   "category": "safari-lodges",
+   "scope": "whole_property",
+   "confidence": 0.9,
+   "feature": "Luxury tented safari camp in Serengeti National Park offering game drives",
+   "reason": "Official site describes a luxury tented safari camp in Serengeti National Park with game drives, so it fits safari-lodges as a whole-property niche; the 'Cave-style' room captions refer to décor, not rooms carved into rock, and the site was found by search but its text is about this property.",
+   "file": "data/pipeline/decisions/2026-12-06/checked.json",
+   "decidedAt": "2026-12-06",
+   "evidenceAt": "2026-12-06T09:01:47.584Z"
+  }
  },
  "osm:node/1577395733": {
   "id": "osm:node/1577395733",
@@ -104919,7 +104930,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-3qylj8nna"
+  "pid": "sn-3qylj8nna",
+  "siteSearchAt": "2026-12-06",
+  "siteSearch": "none"
  },
  "osm:node/4612532926": {
   "id": "osm:node/4612532926",
@@ -105184,7 +105197,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-gq6brzf0e"
+  "pid": "sn-gq6brzf0e",
+  "siteSearchAt": "2026-12-06",
+  "siteSearch": "none"
  },
  "osm:node/4623630926": {
   "id": "osm:node/4623630926",
@@ -108152,7 +108167,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-dviut6gfs"
+  "pid": "sn-dviut6gfs",
+  "siteSearchAt": "2026-12-06",
+  "siteSearch": "none"
  },
  "osm:node/4766147855": {
   "id": "osm:node/4766147855",
@@ -112026,7 +112043,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-zl0b1e6p4"
+  "pid": "sn-zl0b1e6p4",
+  "siteSearchAt": "2026-12-06",
+  "siteSearch": "none"
  },
  "osm:node/4964213423": {
   "id": "osm:node/4964213423",
@@ -112365,7 +112384,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-pej8gjlrr"
+  "pid": "sn-pej8gjlrr",
+  "siteSearchAt": "2026-12-06",
+  "siteSearch": "none"
  },
  "osm:node/4986424409": {
   "id": "osm:node/4986424409",
@@ -115179,7 +115200,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-pbrvgfhgo"
+  "pid": "sn-pbrvgfhgo",
+  "siteSearchAt": "2026-12-06",
+  "siteSearch": "none"
  },
  "osm:node/5167739461": {
   "id": "osm:node/5167739461",
@@ -117268,7 +117291,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-g8dozmwuu"
+  "pid": "sn-g8dozmwuu",
+  "siteSearchAt": "2026-12-06",
+  "siteSearch": "none"
  },
  "osm:node/5291902162": {
   "id": "osm:node/5291902162",
@@ -119400,7 +119425,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-fxjb45v79"
+  "pid": "sn-fxjb45v79",
+  "siteSearchAt": "2026-12-06",
+  "siteSearch": "none"
  },
  "osm:node/5387615290": {
   "id": "osm:node/5387615290",
@@ -122979,7 +123006,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-k72vp6xkv"
+  "pid": "sn-k72vp6xkv",
+  "siteSearchAt": "2026-12-06",
+  "siteSearch": "none"
  },
  "osm:node/5594790524": {
   "id": "osm:node/5594790524",
@@ -126253,7 +126282,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-2k3w3inbw"
+  "pid": "sn-2k3w3inbw",
+  "siteSearchAt": "2026-12-06",
+  "siteSearch": "none"
  },
  "osm:node/5813963159": {
   "id": "osm:node/5813963159",
@@ -128074,7 +128105,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-339ma762c"
+  "pid": "sn-339ma762c",
+  "siteSearchAt": "2026-12-06",
+  "siteSearch": "none"
  },
  "osm:node/5923132185": {
   "id": "osm:node/5923132185",
@@ -128991,7 +129024,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ytue3ov37"
+  "pid": "sn-ytue3ov37",
+  "siteSearchAt": "2026-12-06",
+  "siteSearch": "none"
  },
  "osm:node/5981860427": {
   "id": "osm:node/5981860427",
@@ -129354,7 +129389,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ltqm7z9g6"
+  "pid": "sn-ltqm7z9g6",
+  "siteSearchAt": "2026-12-06",
+  "siteSearch": "none"
  },
  "osm:node/601627165": {
   "id": "osm:node/601627165",
@@ -136635,7 +136672,7 @@
   ],
   "lat": -3.372457,
   "lng": 35.8268145,
-  "website": null,
+  "website": "https://www.serenahotels.com/lake-manyara",
   "wikidata": null,
   "country": "Tanzania",
   "city": "Arusha",
@@ -136654,7 +136691,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-1v9iehs4d"
+  "pid": "sn-1v9iehs4d",
+  "siteSearchAt": "2026-12-06",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/6532631970": {
   "id": "osm:node/6532631970",
@@ -138721,7 +138761,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-1wz5yo44e"
+  "pid": "sn-1wz5yo44e",
+  "siteSearchAt": "2026-12-06",
+  "siteSearch": "none"
  },
  "osm:node/6705366708": {
   "id": "osm:node/6705366708",
@@ -146718,7 +146760,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-3tt7fi5gk"
+  "pid": "sn-3tt7fi5gk",
+  "siteSearchAt": "2026-12-06",
+  "siteSearch": "none"
  },
  "osm:node/7402298486": {
   "id": "osm:node/7402298486",
@@ -151117,7 +151161,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-4vpnsxg62"
+  "pid": "sn-4vpnsxg62",
+  "siteSearchAt": "2026-12-06",
+  "siteSearch": "none"
  },
  "osm:node/8050459317": {
   "id": "osm:node/8050459317",
@@ -154562,7 +154608,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-sys0qpjto"
+  "pid": "sn-sys0qpjto",
+  "siteSearchAt": "2026-12-06",
+  "siteSearch": "none"
  },
  "osm:node/854659498": {
   "id": "osm:node/854659498",
@@ -154696,7 +154744,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-9ic9jd7wd"
+  "pid": "sn-9ic9jd7wd",
+  "siteSearchAt": "2026-12-06",
+  "siteSearch": "none"
  },
  "osm:node/8559770942": {
   "id": "osm:node/8559770942",
@@ -154725,7 +154775,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-omevmgso9"
+  "pid": "sn-omevmgso9",
+  "siteSearchAt": "2026-12-06",
+  "siteSearch": "none"
  },
  "osm:node/8560739227": {
   "id": "osm:node/8560739227",
@@ -159068,7 +159120,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-11-12",
   "region": "Kilifi County",

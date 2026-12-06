@@ -1,0 +1,62 @@
+[
+  {
+    "id": "osm:node/1574303451",
+    "is_lodging": true,
+    "operating_status": "open",
+    "category": "safari-lodges",
+    "also_fits": [],
+    "niche_scope": "whole_property",
+    "niche_unit_count": null,
+    "niche_feature": "Luxury tented safari camp in Serengeti National Park offering game drives",
+    "category_quote": "where endless plains surround our luxury tented safari camp in the Serengeti",
+    "confidence": 0.9,
+    "red_flags": [],
+    "other_niche_type": null,
+    "official_name": "Kirawira Serena Camp",
+    "property_type": "camp",
+    "address": "Western Serengeti National Park, Tanzania",
+    "room_count": {
+      "value": 25,
+      "quote": "The camp features 25 beautifully appointed luxury tents"
+    },
+    "amenities": [
+      {
+        "text": "Maisha Spa treatments and massage",
+        "quote": "Soothe body and mind after a day on the Serengeti with a signature Maisha Spa treatment"
+      },
+      {
+        "text": "Rock-enclosed swimming pool",
+        "quote": "Take a dip in our rock enclosed swimming pool"
+      },
+      {
+        "text": "Dedicated valet",
+        "quote": "enjoy the attentive service of a dedicated valet, available to assist with any request."
+      }
+    ],
+    "highlights": [
+      {
+        "text": "Game drives in search of the Big Five",
+        "quote": "Guests enjoy abundant opportunities for discovery, including game drives in search of the Serengeti's Big Five."
+      },
+      {
+        "text": "Bush breakfast on safari",
+        "quote": "One of the classic safari highlights, the bush breakfast is an experience not to be missed."
+      },
+      {
+        "text": "Hot air balloon safari with bush breakfast",
+        "quote": "Drift in silence above the splendor of the plains."
+      },
+      {
+        "text": "Tents raised on timber platforms in Edwardian safari style",
+        "quote": "Evoking the elegant safari camps of the early 20th century, our 25 beautifully appointed tents are raised on timber platforms"
+      }
+    ],
+    "season": null,
+    "check_in": null,
+    "check_out": null,
+    "access": null,
+    "audience": "unknown",
+    "best_for": [],
+    "reason": "Official site describes a luxury tented safari camp in Serengeti National Park with game drives, so it fits safari-lodges as a whole-property niche; the 'Cave-style' room captions refer to décor, not rooms carved into rock, and the site was found by search but its text is about this property."
+  }
+]
