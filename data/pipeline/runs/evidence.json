@@ -1,10 +1,12 @@
 {
- "at": "2026-12-05T09:16:00.188Z",
+ "at": "2026-12-06T09:01:51.302Z",
  "ok": true,
- "asked": 0,
- "packs": 0,
- "nothingReadable": 0,
+ "asked": 4,
+ "packs": 1,
+ "nothingReadable": 3,
  "errors": 0,
  "requeuedLostPacks": 0,
- "reasons": {}
+ "reasons": {
+  "website fetch failed: no connection": 3
+ }
 }
