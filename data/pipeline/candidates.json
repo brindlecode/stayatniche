@@ -5091,7 +5091,7 @@
    "stars": "5"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-11-12",
   "region": null,
@@ -136703,7 +136703,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "duplicate",
   "firstSeen": "2026-10-06",
   "lastSeen": "2026-11-24",
   "region": "Arusha",
@@ -136718,7 +136718,18 @@
   "siteSearchAt": "2026-12-06",
   "websiteSource": "search",
   "siteSearch": "found",
-  "lastEvidence": "2026-12-07"
+  "lastEvidence": "2026-12-07",
+  "haiku": {
+   "verdict": "duplicate",
+   "category": "safari-lodges",
+   "scope": "whole_property",
+   "confidence": 0.7,
+   "feature": "Lodge beside Lake Manyara National Park with circular two-storey rondavel rooms; the site does not explicitly state game drives for this lodge",
+   "reason": "Lodge in the Lake Manyara National Park setting that the site presents as a safari experience, so it fits safari-lodges at 0.7 confidence; game drives are only described for the separate Mara Serena page, not this lodge, and no reviewer question was set.",
+   "file": "data/pipeline/decisions/2026-12-07/checked.json",
+   "decidedAt": "2026-12-07",
+   "evidenceAt": "2026-12-07T09:56:13.444Z"
+  }
  },
  "osm:node/6532631970": {
   "id": "osm:node/6532631970",
@@ -159149,7 +159160,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-11-12",
   "region": "Kilifi County",

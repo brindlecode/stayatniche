@@ -1,0 +1,64 @@
+[
+ {
+  "id": "osm:node/652421176",
+  "is_lodging": true,
+  "operating_status": "open",
+  "category": "safari-lodges",
+  "also_fits": [],
+  "niche_scope": "whole_property",
+  "niche_unit_count": null,
+  "niche_feature": "Lodge beside Lake Manyara National Park with circular two-storey rondavel rooms; the site does not explicitly state game drives for this lodge",
+  "category_quote": "offers a peaceful setting amidst the rich wildlife and unsurpassed tranquility of Lake Manyara National Park",
+  "confidence": 0.7,
+  "red_flags": [],
+  "other_niche_type": null,
+  "official_name": "Lake Manyara Serena Safari Lodge",
+  "property_type": "lodge",
+  "address": null,
+  "room_count": null,
+  "amenities": [
+   {
+    "text": "Free Wi-Fi in rooms",
+    "quote": "Enjoy thoughtful amenities including free Wi-Fi"
+   },
+   {
+    "text": "Infinity swimming pool",
+    "quote": "Outdoor infinity swimming pool overlooking a vast lake and distant hills"
+   },
+   {
+    "text": "Room service",
+    "quote": "relax with room service after an exhilarating day on safari"
+   },
+   {
+    "text": "Flamingo Restaurant",
+    "quote": "savour delicious cuisine in the light-filled ambience of Flamingo Restaurant"
+   }
+  ],
+  "highlights": [
+   {
+    "text": "Lake known for over 300 migratory bird species, including flamingos",
+    "quote": "The lake is home to over 300 migratory bird species, including flamingos"
+   },
+   {
+    "text": "Circular two-storey rondavel accommodation",
+    "quote": "Housed in circular two-storey rondavels"
+   },
+   {
+    "text": "Bush dining experiences",
+    "quote": "Beyond the restaurant, we offer memorable bush dining experiences"
+   }
+  ],
+  "season": null,
+  "check_in": null,
+  "check_out": null,
+  "access": null,
+  "audience": "unknown",
+  "best_for": [],
+  "reason": "Lodge in the Lake Manyara National Park setting that the site presents as a safari experience, so it fits safari-lodges at 0.7 confidence; game drives are only described for the separate Mara Serena page, not this lodge, and no reviewer question was set.",
+  "evidenceAt": "2026-12-07T09:56:13.444Z",
+  "verdict": "duplicate",
+  "dropped": [
+   "same site as osm:way/1028763022"
+  ]
+ }
+]
