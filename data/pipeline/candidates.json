@@ -2366,7 +2366,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": null,
   "category": "ice-hotels",
   "score": 4,
@@ -2785,7 +2785,7 @@
    "tourism": "hostel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-19",
   "description": "hotel in Göreme, Nevşehir, central Turkey",
@@ -2796,13 +2796,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:16.391Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.070Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-caxhctpih"
+  "pid": "sn-caxhctpih",
+  "noEvidenceWhy": "no website known"
  },
  "osm:node/1023942816": {
   "id": "osm:node/1023942816",
@@ -9828,7 +9829,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Ashanti Region",
   "category": "ice-hotels",
   "score": 4,
@@ -11715,7 +11716,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-19",
   "description": "hotel in Nevşehir, central Turkey",
@@ -11726,13 +11727,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:16.390Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.035Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-n24k2qcmc"
+  "pid": "sn-n24k2qcmc",
+  "noEvidenceWhy": "no website known"
  },
  "osm:node/11276811869": {
   "id": "osm:node/11276811869",
@@ -11782,7 +11784,7 @@
   "source": "osm",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 5,
@@ -13746,7 +13748,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": null,
   "category": "ice-hotels",
   "score": 4,
@@ -17207,7 +17209,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Tomsk Oblast",
   "category": "ice-hotels",
   "score": 4,
@@ -17565,7 +17567,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Assam",
   "category": "ice-hotels",
   "score": 4,
@@ -20582,7 +20584,7 @@
   "source": "osm",
   "status": "published",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Uusimaa",
   "category": "ice-hotels",
   "score": 7,
@@ -20695,7 +20697,7 @@
   "source": "osm",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": null,
   "category": "ice-hotels",
   "score": 5,
@@ -23066,7 +23068,7 @@
   "source": "osm",
   "status": "duplicate",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "duplicateOf": "icehotel-sweden",
   "checkedAt": "2026-09-29",
   "pid": "sn-395ydtx4d"
@@ -23377,7 +23379,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Kerala",
   "category": "ice-hotels",
   "score": 4,
@@ -24292,7 +24294,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Nagaland",
   "category": "ice-hotels",
   "score": 4,
@@ -25010,7 +25012,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Veneto",
   "category": "ice-hotels",
   "score": 4,
@@ -27901,7 +27903,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Mymensingh Division",
   "category": "ice-hotels",
   "score": 4,
@@ -31069,7 +31071,7 @@
   "source": "osm",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": null,
   "category": "ice-hotels",
   "score": 5,
@@ -33262,7 +33264,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": null,
   "category": "ice-hotels",
   "score": 4,
@@ -34890,7 +34892,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-19",
   "region": null,
@@ -34903,13 +34905,14 @@
   },
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:19.189Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:13.383Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-5qhu0bxds"
+  "pid": "sn-5qhu0bxds",
+  "noEvidenceWhy": "website fetch failed: 0 fetch failed"
  },
  "osm:node/13323185109": {
   "id": "osm:node/13323185109",
@@ -40302,7 +40305,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "British Columbia",
   "category": "ice-hotels",
   "score": 4,
@@ -41384,7 +41387,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": null,
   "category": "ice-hotels",
   "score": 4,
@@ -48950,7 +48953,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-10-19",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Shaanxi",
   "category": "ice-hotels",
   "score": 4,
@@ -49073,7 +49076,7 @@
   "source": "osm",
   "status": "duplicate",
   "firstSeen": "2026-10-19",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Shaanxi",
   "category": "ice-hotels",
   "score": 4,
@@ -49881,7 +49884,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-19",
   "region": null,
@@ -49894,13 +49897,14 @@
   },
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:19.150Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:13.277Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-v2xihfhpw"
+  "pid": "sn-v2xihfhpw",
+  "noEvidenceWhy": "website fetch failed: 0 fetch failed"
  },
  "osm:node/14353085363": {
   "id": "osm:node/14353085363",
@@ -51835,7 +51839,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Ahuachapán",
   "category": "ice-hotels",
   "score": 4,
@@ -54439,7 +54443,7 @@
   "source": "osm",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "North Rhine-Westphalia",
   "category": "ice-hotels",
   "score": 5,
@@ -56264,7 +56268,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "New South Wales",
   "category": "ice-hotels",
   "score": 4,
@@ -57255,7 +57259,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-19",
   "description": "hotel in Turkey",
@@ -57266,13 +57270,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:16.388Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.039Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-2pysx0npp"
+  "pid": "sn-2pysx0npp",
+  "noEvidenceWhy": "no website known"
  },
  "osm:node/1870149463": {
   "id": "osm:node/1870149463",
@@ -57615,7 +57620,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "description": "hotel in Belek, Turkey",
   "hasWikiImage": false,
   "region": null,
@@ -58123,7 +58128,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": null,
   "category": "ice-hotels",
   "score": 4,
@@ -58694,7 +58699,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Queensland",
   "category": "ice-hotels",
   "score": 4,
@@ -59891,7 +59896,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Queensland",
   "category": "ice-hotels",
   "score": 4,
@@ -60559,7 +60564,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-19",
   "description": "hotel in Göreme, Nevşehir, central Turkey",
@@ -60570,13 +60575,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:16.386Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.030Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-mrk12pylw"
+  "pid": "sn-mrk12pylw",
+  "noEvidenceWhy": "no website known"
  },
  "osm:node/2148645687": {
   "id": "osm:node/2148645687",
@@ -61094,7 +61100,7 @@
   "source": "osm",
   "status": "duplicate",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "duplicateOf": "sorrisniva-igloo-hotel-norway",
   "checkedAt": "2026-09-29",
   "pid": "sn-l9q5a2lji"
@@ -62617,7 +62623,7 @@
   "source": "osm",
   "status": "published",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 7,
@@ -63540,7 +63546,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Edo State",
   "category": "ice-hotels",
   "score": 4,
@@ -66258,7 +66264,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Cagayan",
   "category": "ice-hotels",
   "score": 4,
@@ -66825,7 +66831,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-19",
   "region": null,
@@ -66838,13 +66844,14 @@
   },
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:19.343Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:13.444Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-g17pmqyrb"
+  "pid": "sn-g17pmqyrb",
+  "noEvidenceWhy": "website fetch failed: 0 fetch failed"
  },
  "osm:node/2584461743": {
   "id": "osm:node/2584461743",
@@ -68786,7 +68793,7 @@
   "source": "osm",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "North Holland",
   "category": "ice-hotels",
   "score": 4,
@@ -71626,7 +71633,7 @@
   "source": "osm",
   "status": "duplicate",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": null,
   "category": "ice-hotels",
   "score": 7,
@@ -72263,7 +72270,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-19",
   "description": "hotel in Göreme, Nevşehir, central Turkey",
@@ -72278,13 +72285,14 @@
   },
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 Request cannot be constructed from a URL that includes credentials: https://www.viewcavehotel@outloo)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:18.645Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.429Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-f22coqwwg"
+  "pid": "sn-f22coqwwg",
+  "noEvidenceWhy": "website fetch failed: 0 Request cannot be constructed from a URL that includes credentials: https://www.viewcavehotel@outloo"
  },
  "osm:node/2928687831": {
   "id": "osm:node/2928687831",
@@ -72421,7 +72429,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Limburg",
   "category": "ice-hotels",
   "score": 4,
@@ -72644,7 +72652,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-19",
   "description": "hostel in Goreme",
@@ -72655,13 +72663,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:16.488Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.105Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-t8qo9g5q9"
+  "pid": "sn-t8qo9g5q9",
+  "noEvidenceWhy": "no website known"
  },
  "osm:node/2962837634": {
   "id": "osm:node/2962837634",
@@ -72679,7 +72688,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-19",
   "description": "hotel in Göreme, Nevşehir, central Turkey",
@@ -72690,13 +72699,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:16.513Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.087Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-yhi3qjxwk"
+  "pid": "sn-yhi3qjxwk",
+  "noEvidenceWhy": "no website known"
  },
  "osm:node/29629203": {
   "id": "osm:node/29629203",
@@ -75026,7 +75036,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Oyo State",
   "category": "ice-hotels",
   "score": 4,
@@ -76852,7 +76862,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-19",
   "description": "hotel in Göreme, Nevşehir, central Turkey",
@@ -76863,13 +76873,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:16.502Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.132Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-acv3hpwfx"
+  "pid": "sn-acv3hpwfx",
+  "noEvidenceWhy": "no website known"
  },
  "osm:node/316644696": {
   "id": "osm:node/316644696",
@@ -77062,7 +77073,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-19",
   "description": "hotel in Göreme, Nevşehir, central Turkey",
@@ -77073,13 +77084,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:16.599Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.150Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-hu1ldebt8"
+  "pid": "sn-hu1ldebt8",
+  "noEvidenceWhy": "no website known"
  },
  "osm:node/3177815826": {
   "id": "osm:node/3177815826",
@@ -77774,7 +77786,7 @@
   "source": "osm",
   "status": "classified",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "category": "ice-hotels",
   "score": 5,
   "evidence": {
@@ -81343,7 +81355,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "North Rhine-Westphalia",
   "category": "ice-hotels",
   "score": 4,
@@ -81641,7 +81653,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Mwanza Region",
   "category": "ice-hotels",
   "score": 4,
@@ -83729,7 +83741,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-19",
   "description": "hotel in Avanos, Turkey",
@@ -83740,13 +83752,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:16.622Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.158Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-67bkslppl"
+  "pid": "sn-67bkslppl",
+  "noEvidenceWhy": "no website known"
  },
  "osm:node/3545255580": {
   "id": "osm:node/3545255580",
@@ -84225,7 +84238,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-19",
   "description": "hotel in Göreme, Nevşehir, central Turkey",
@@ -84236,13 +84249,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:16.623Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.191Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-ltvylgrnw"
+  "pid": "sn-ltvylgrnw",
+  "noEvidenceWhy": "no website known"
  },
  "osm:node/358059409": {
   "id": "osm:node/358059409",
@@ -85903,7 +85917,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-19",
   "description": "hotel in Göreme, Nevşehir, central Turkey",
@@ -85914,13 +85928,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:16.713Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.197Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-ivjjxdcbx"
+  "pid": "sn-ivjjxdcbx",
+  "noEvidenceWhy": "no website known"
  },
  "osm:node/368291602": {
   "id": "osm:node/368291602",
@@ -86017,7 +86032,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-19",
   "description": "hotel in Göreme, Nevşehir, central Turkey",
@@ -86028,13 +86043,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:16.760Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.243Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-efoltoyo9"
+  "pid": "sn-efoltoyo9",
+  "noEvidenceWhy": "no website known"
  },
  "osm:node/368291659": {
   "id": "osm:node/368291659",
@@ -86052,7 +86068,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-19",
   "description": "hotel in Göreme, Nevşehir, central Turkey",
@@ -86063,13 +86079,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:16.731Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.234Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-rcgsdps2x"
+  "pid": "sn-rcgsdps2x",
+  "noEvidenceWhy": "no website known"
  },
  "osm:node/368291883": {
   "id": "osm:node/368291883",
@@ -86087,7 +86104,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-19",
   "description": "hotel in Göreme, Nevşehir, central Turkey",
@@ -86098,13 +86115,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:16.815Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.329Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-i10muxpdg"
+  "pid": "sn-i10muxpdg",
+  "noEvidenceWhy": "no website known"
  },
  "osm:node/368291890": {
   "id": "osm:node/368291890",
@@ -86432,7 +86450,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-19",
   "description": "hotel in Çavuşin, Turkey",
@@ -86443,13 +86461,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:16.843Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.287Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-xmr0dhvf5"
+  "pid": "sn-xmr0dhvf5",
+  "noEvidenceWhy": "no website known"
  },
  "osm:node/3702283911": {
   "id": "osm:node/3702283911",
@@ -87031,7 +87050,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": null,
   "category": "ice-hotels",
   "score": 4,
@@ -88190,7 +88209,7 @@
   "source": "osm",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Lombardy",
   "category": "ice-hotels",
   "score": 5,
@@ -92052,7 +92071,7 @@
   "source": "osm",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Nunavut",
   "category": "ice-hotels",
   "score": 7,
@@ -94559,7 +94578,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": null,
   "category": "ice-hotels",
   "score": 4,
@@ -97854,7 +97873,7 @@
   "source": "osm",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "England",
   "category": "ice-hotels",
   "score": 7,
@@ -99549,7 +99568,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-19",
   "description": "hotel in Göreme, Nevşehir, central Turkey",
@@ -99560,13 +99579,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:16.886Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.330Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-bn7ywqgde"
+  "pid": "sn-bn7ywqgde",
+  "noEvidenceWhy": "no website known"
  },
  "osm:node/4406042267": {
   "id": "osm:node/4406042267",
@@ -104367,7 +104387,7 @@
   "source": "osm",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "description": null,
   "hasWikiImage": true,
   "region": "Valais/Wallis",
@@ -107712,7 +107732,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-19",
   "description": "hotel in Göreme, Nevşehir, central Turkey",
@@ -107723,13 +107743,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:16.932Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.362Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-aiyfdyfue"
+  "pid": "sn-aiyfdyfue",
+  "noEvidenceWhy": "no website known"
  },
  "osm:node/4750033126": {
   "id": "osm:node/4750033126",
@@ -108960,7 +108981,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "England",
   "category": "ice-hotels",
   "score": 4,
@@ -113225,7 +113246,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Alaska",
   "category": "ice-hotels",
   "score": 4,
@@ -115414,7 +115435,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Arunachal Pradesh",
   "category": "ice-hotels",
   "score": 4,
@@ -118307,7 +118328,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Northern Province",
   "category": "ice-hotels",
   "score": 4,
@@ -119719,7 +119740,7 @@
    "stars": "2"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-19",
   "description": "hotel in Turkey",
@@ -119730,13 +119751,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:16.949Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.377Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-9jlq4k12v"
+  "pid": "sn-9jlq4k12v",
+  "noEvidenceWhy": "no website known"
  },
  "osm:node/5395462006": {
   "id": "osm:node/5395462006",
@@ -122841,7 +122863,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Arusha",
   "category": "ice-hotels",
   "score": 4,
@@ -123088,7 +123110,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Ivano-Frankivsk Oblast",
   "category": "ice-hotels",
   "score": 4,
@@ -123472,7 +123494,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Pwani Region",
   "category": "ice-hotels",
   "score": 4,
@@ -125652,7 +125674,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Queensland",
   "category": "ice-hotels",
   "score": 4,
@@ -127137,7 +127159,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Mtskheta-Mtianeti",
   "category": "ice-hotels",
   "score": 4,
@@ -127470,7 +127492,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": null,
   "category": "ice-hotels",
   "score": 4,
@@ -128224,7 +128246,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-19",
   "region": null,
@@ -128237,13 +128259,14 @@
   },
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:19.344Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:13.355Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-1ek7l3wct"
+  "pid": "sn-1ek7l3wct",
+  "noEvidenceWhy": "website fetch failed: 0 fetch failed"
  },
  "osm:node/5937222957": {
   "id": "osm:node/5937222957",
@@ -129617,7 +129640,7 @@
   "source": "osm",
   "status": "duplicate",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Ashanti Region",
   "category": "ice-hotels",
   "score": 4,
@@ -132395,7 +132418,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Kitui County",
   "category": "ice-hotels",
   "score": 4,
@@ -135514,7 +135537,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "São Paulo",
   "category": "ice-hotels",
   "score": 4,
@@ -136217,7 +136240,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Bagamati Province",
   "category": "ice-hotels",
   "score": 4,
@@ -136363,7 +136386,7 @@
   "source": "osm",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "description": "thermal health resort in the central part of Istria, Croatia, 11 km southwest of Buzet",
   "hasWikiImage": true,
   "region": null,
@@ -136694,7 +136717,8 @@
   "pid": "sn-1v9iehs4d",
   "siteSearchAt": "2026-12-06",
   "websiteSource": "search",
-  "siteSearch": "found"
+  "siteSearch": "found",
+  "lastEvidence": "2026-12-07"
  },
  "osm:node/6532631970": {
   "id": "osm:node/6532631970",
@@ -139401,7 +139425,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Kanungu",
   "category": "ice-hotels",
   "score": 4,
@@ -141951,7 +141975,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-19",
   "region": null,
@@ -141964,13 +141988,14 @@
   },
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:19.593Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:13.508Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-pzmomnlde"
+  "pid": "sn-pzmomnlde",
+  "noEvidenceWhy": "website fetch failed: 0 fetch failed"
  },
  "osm:node/6984131811": {
   "id": "osm:node/6984131811",
@@ -142112,7 +142137,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-19",
   "description": "hotel in Çavuşin, Turkey",
@@ -142123,13 +142148,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:17.003Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.391Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-1hbd498dh"
+  "pid": "sn-1hbd498dh",
+  "noEvidenceWhy": "no website known"
  },
  "osm:node/7006449255": {
   "id": "osm:node/7006449255",
@@ -142178,7 +142204,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-19",
   "region": null,
@@ -142191,13 +142217,14 @@
   },
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:19.413Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:13.479Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-dipqp6qgx"
+  "pid": "sn-dipqp6qgx",
+  "noEvidenceWhy": "website fetch failed: 0 fetch failed"
  },
  "osm:node/700770666": {
   "id": "osm:node/700770666",
@@ -144885,7 +144912,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 4,
@@ -148771,7 +148798,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": null,
   "category": "ice-hotels",
   "score": 4,
@@ -150462,7 +150489,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-19",
   "description": "hotel in Göreme, Nevşehir, central Turkey",
@@ -150473,13 +150500,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:17.036Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.446Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-ll2545tgj"
+  "pid": "sn-ll2545tgj",
+  "noEvidenceWhy": "no website known"
  },
  "osm:node/7959504659": {
   "id": "osm:node/7959504659",
@@ -153959,7 +153987,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Rwampara",
   "category": "ice-hotels",
   "score": 4,
@@ -158675,7 +158703,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Islamabad Capital Territory",
   "category": "ice-hotels",
   "score": 4,
@@ -158929,7 +158957,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-19",
   "description": "hotel in Göreme, Nevşehir, central Turkey",
@@ -158940,13 +158968,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:17.074Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.503Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-5g5ocp9va"
+  "pid": "sn-5g5ocp9va",
+  "noEvidenceWhy": "no website known"
  },
  "osm:node/909248190": {
   "id": "osm:node/909248190",
@@ -161977,7 +162006,7 @@
    "tourism": "hostel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-19",
   "description": "hostel in Goreme",
@@ -161988,13 +162017,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:17.133Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.437Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-a475wox6f"
+  "pid": "sn-a475wox6f",
+  "noEvidenceWhy": "no website known"
  },
  "osm:node/9427165025": {
   "id": "osm:node/9427165025",
@@ -162383,7 +162413,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": null,
   "category": "ice-hotels",
   "score": 4,
@@ -165827,7 +165857,7 @@
    "stars": "5"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-19",
   "region": null,
@@ -165843,13 +165873,14 @@
   },
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 403)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:19.635Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:13.616Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-wfsuybea6"
+  "pid": "sn-wfsuybea6",
+  "noEvidenceWhy": "website fetch failed: 403"
  },
  "osm:node/9796054211": {
   "id": "osm:node/9796054211",
@@ -165991,7 +166022,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-19",
   "description": "hotel in Ortahisar, Turkey",
@@ -166002,13 +166033,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:17.147Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.473Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-hkmuk3tbt"
+  "pid": "sn-hkmuk3tbt",
+  "noEvidenceWhy": "no website known"
  },
  "osm:node/9797202534": {
   "id": "osm:node/9797202534",
@@ -166257,7 +166289,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": null,
   "category": "ice-hotels",
   "score": 4,
@@ -168021,7 +168053,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": null,
   "category": "ice-hotels",
   "score": 4,
@@ -168505,7 +168537,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": null,
   "category": "ice-hotels",
   "score": 4,
@@ -170297,7 +170329,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-05",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 4,
@@ -187461,7 +187493,7 @@
   "source": "osm",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "description": "hotel in Achern, Germany",
   "hasWikiImage": false,
   "region": "Baden-Württemberg",
@@ -188226,7 +188258,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": null,
   "category": "ice-hotels",
   "score": 4,
@@ -190608,7 +190640,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Sabah",
   "category": "ice-hotels",
   "score": 4,
@@ -190637,7 +190669,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Greater Poland Voivodeship",
   "category": "ice-hotels",
   "score": 4,
@@ -192307,7 +192339,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Auvergne-Rhône-Alpes",
   "category": "ice-hotels",
   "score": 4,
@@ -193079,7 +193111,7 @@
   "source": "osm",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "category": "ice-hotels",
   "score": 5,
   "evidence": {
@@ -196422,7 +196454,7 @@
   "source": "osm",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "category": "ice-hotels",
   "score": 5,
   "evidence": {
@@ -198452,7 +198484,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Newfoundland and Labrador",
   "category": "ice-hotels",
   "score": 4,
@@ -199090,7 +199122,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": null,
   "category": "ice-hotels",
   "score": 4,
@@ -199849,7 +199881,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": null,
   "category": "ice-hotels",
   "score": 4,
@@ -200179,7 +200211,7 @@
   "source": "osm",
   "status": "classified",
   "firstSeen": "2026-10-12",
-  "lastSeen": "2026-12-05",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 7,
@@ -200231,7 +200263,7 @@
   "source": "osm",
   "status": "duplicate",
   "firstSeen": "2026-10-12",
-  "lastSeen": "2026-12-05",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 7,
@@ -200269,7 +200301,7 @@
   "source": "osm",
   "status": "duplicate",
   "firstSeen": "2026-10-12",
-  "lastSeen": "2026-12-05",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 7,
@@ -200307,7 +200339,7 @@
   "source": "osm",
   "status": "duplicate",
   "firstSeen": "2026-10-12",
-  "lastSeen": "2026-12-05",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 7,
@@ -200345,7 +200377,7 @@
   "source": "osm",
   "status": "duplicate",
   "firstSeen": "2026-10-12",
-  "lastSeen": "2026-12-05",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 7,
@@ -200383,7 +200415,7 @@
   "source": "osm",
   "status": "duplicate",
   "firstSeen": "2026-10-12",
-  "lastSeen": "2026-12-05",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 7,
@@ -200421,7 +200453,7 @@
   "source": "osm",
   "status": "duplicate",
   "firstSeen": "2026-10-12",
-  "lastSeen": "2026-12-05",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 7,
@@ -200459,7 +200491,7 @@
   "source": "osm",
   "status": "duplicate",
   "firstSeen": "2026-10-12",
-  "lastSeen": "2026-12-05",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 7,
@@ -200497,7 +200529,7 @@
   "source": "osm",
   "status": "duplicate",
   "firstSeen": "2026-10-12",
-  "lastSeen": "2026-12-05",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 7,
@@ -200535,7 +200567,7 @@
   "source": "osm",
   "status": "duplicate",
   "firstSeen": "2026-10-12",
-  "lastSeen": "2026-12-05",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 7,
@@ -200685,7 +200717,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 4,
@@ -200716,7 +200748,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 4,
@@ -200747,7 +200779,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 4,
@@ -200778,7 +200810,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 4,
@@ -200809,7 +200841,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 4,
@@ -200840,7 +200872,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 4,
@@ -200871,7 +200903,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 4,
@@ -200902,7 +200934,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 4,
@@ -200933,7 +200965,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 4,
@@ -200964,7 +200996,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 4,
@@ -200995,7 +201027,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 4,
@@ -201026,7 +201058,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 4,
@@ -201057,7 +201089,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 4,
@@ -201088,7 +201120,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 4,
@@ -201119,7 +201151,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 4,
@@ -204074,7 +204106,7 @@
   "source": "osm",
   "status": "duplicate",
   "firstSeen": "2026-10-12",
-  "lastSeen": "2026-12-05",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 7,
@@ -205419,7 +205451,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": null,
   "category": "ice-hotels",
   "score": 4,
@@ -205987,7 +206019,7 @@
   "source": "osm",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "category": "ice-hotels",
   "score": 7,
   "evidence": {
@@ -208590,7 +208622,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Auvergne-Rhône-Alpes",
   "category": "ice-hotels",
   "score": 4,
@@ -212967,7 +212999,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Centre",
   "category": "ice-hotels",
   "score": 4,
@@ -218274,7 +218306,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "description": "hotel in Morzine, France",
   "hasWikiImage": false,
   "region": "Auvergne-Rhône-Alpes",
@@ -223972,7 +224004,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "description": "Grade II listed building in Powys. At south side of the A458 in the village of Llangadfan.",
   "hasWikiImage": true,
   "region": "Wales",
@@ -224637,7 +224669,7 @@
   "source": "osm",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-05",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 5,
@@ -230637,7 +230669,7 @@
   "source": "osm",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "England",
   "category": "ice-hotels",
   "score": 7,
@@ -234126,7 +234158,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Alberta",
   "category": "ice-hotels",
   "score": 4,
@@ -234971,7 +235003,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Samar",
   "category": "ice-hotels",
   "score": 4,
@@ -235138,7 +235170,7 @@
   "source": "osm",
   "status": "duplicate",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Samar",
   "category": "ice-hotels",
   "score": 4,
@@ -235453,7 +235485,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Michigan",
   "category": "ice-hotels",
   "score": 4,
@@ -235742,7 +235774,7 @@
   "source": "osm",
   "status": "duplicate",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Pwani Region",
   "category": "ice-hotels",
   "score": 4,
@@ -238403,7 +238435,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Alberta",
   "category": "ice-hotels",
   "score": 4,
@@ -240941,7 +240973,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": null,
   "category": "ice-hotels",
   "score": 4,
@@ -241650,7 +241682,7 @@
   "source": "osm",
   "status": "duplicate",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": null,
   "category": "ice-hotels",
   "score": 4,
@@ -242479,7 +242511,7 @@
   "source": "osm",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "category": "ice-hotels",
   "score": 5,
   "evidence": {
@@ -242938,7 +242970,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": null,
   "category": "ice-hotels",
   "score": 4,
@@ -243092,7 +243124,7 @@
   "source": "osm",
   "status": "duplicate",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": null,
   "category": "ice-hotels",
   "score": 5,
@@ -258034,7 +258066,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": null,
   "category": "ice-hotels",
   "score": 4,
@@ -265507,7 +265539,7 @@
   "source": "osm",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Hesse",
   "category": "ice-hotels",
   "score": 5,
@@ -265816,7 +265848,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": null,
   "category": "ice-hotels",
   "score": 4,
@@ -267600,7 +267632,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Central Region",
   "category": "ice-hotels",
   "score": 4,
@@ -267813,7 +267845,7 @@
   "source": "osm",
   "status": "classified",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 7,
@@ -274617,7 +274649,7 @@
   "source": "osm",
   "status": "duplicate",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "category": "ice-hotels",
   "score": 4,
   "evidence": null,
@@ -275101,7 +275133,7 @@
   "source": "osm",
   "status": "classified",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-05",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 7,
@@ -281550,7 +281582,7 @@
   "source": "osm",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Arizona",
   "category": "ice-hotels",
   "score": 5,
@@ -281597,7 +281629,7 @@
   "source": "osm",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Alaska",
   "category": "ice-hotels",
   "score": 7,
@@ -282235,7 +282267,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Georgia",
   "category": "ice-hotels",
   "score": 4,
@@ -288118,7 +288150,7 @@
   "source": "osm",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "description": "hotel rebuilt each year with snow and ice in northern Sweden",
   "hasWikiImage": true,
   "category": "ice-hotels",
@@ -288223,7 +288255,7 @@
   "source": "osm",
   "status": "classified",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-23",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 5,
@@ -288277,7 +288309,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-05",
+  "lastSeen": "2026-12-07",
   "region": "Lapland",
   "category": "ice-hotels",
   "score": 4,
@@ -288856,7 +288888,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Banten",
   "category": "ice-hotels",
@@ -288980,7 +289012,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Banten",
   "category": "ice-hotels",
@@ -289072,7 +289104,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Banten",
   "category": "ice-hotels",
@@ -289153,7 +289185,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Sikkim",
   "category": "ice-hotels",
@@ -289301,7 +289333,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "West Java",
   "category": "ice-hotels",
@@ -289421,7 +289453,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Uttar Pradesh",
   "category": "ice-hotels",
@@ -289474,7 +289506,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Uttarakhand",
   "category": "ice-hotels",
@@ -289858,7 +289890,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Himachal Pradesh",
   "category": "ice-hotels",
@@ -289886,7 +289918,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Himachal Pradesh",
   "category": "ice-hotels",
@@ -289914,7 +289946,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Himachal Pradesh",
   "category": "ice-hotels",
@@ -289942,7 +289974,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Himachal Pradesh",
   "category": "ice-hotels",
@@ -289970,7 +290002,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Himachal Pradesh",
   "category": "ice-hotels",
@@ -289998,7 +290030,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Himachal Pradesh",
   "category": "ice-hotels",
@@ -290026,7 +290058,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Himachal Pradesh",
   "category": "ice-hotels",
@@ -290054,7 +290086,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Himachal Pradesh",
   "category": "ice-hotels",
@@ -290283,7 +290315,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Uttarakhand",
   "category": "ice-hotels",
@@ -290407,7 +290439,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Banten",
   "category": "ice-hotels",
@@ -290595,7 +290627,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Himachal Pradesh",
   "category": "ice-hotels",
@@ -290623,7 +290655,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-05",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Loreto",
   "category": "jungle-lodges",
@@ -290774,7 +290806,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Himachal Pradesh",
   "category": "ice-hotels",
@@ -290802,7 +290834,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Banten",
   "category": "ice-hotels",
@@ -290890,7 +290922,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-05",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Heredia Province",
   "category": "jungle-lodges",
@@ -290921,7 +290953,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-05",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Puntarenas Province",
   "category": "jungle-lodges",
@@ -290952,7 +290984,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-05",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Alajuela Province",
   "category": "jungle-lodges",
@@ -290983,7 +291015,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-05",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Puntarenas Province",
   "category": "jungle-lodges",
@@ -291014,7 +291046,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-05",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Puntarenas Province",
   "category": "jungle-lodges",
@@ -291484,7 +291516,7 @@
   "city": "Ürgüp",
   "description": "2-star hotel in Ürgüp, Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-19",
   "hasWikiImage": false,
@@ -291494,13 +291526,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:17.192Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.514Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-s5za567ah"
+  "pid": "sn-s5za567ah",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111400020": {
   "id": "wd:Q111400020",
@@ -291516,7 +291549,7 @@
   "city": "Ürgüp",
   "description": "hotel in Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -291526,13 +291559,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:17.259Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.602Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-zb6tkx6oi"
+  "pid": "sn-zb6tkx6oi",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111400059": {
   "id": "wd:Q111400059",
@@ -291548,7 +291582,7 @@
   "city": "Göreme",
   "description": "hotel in Göreme, Nevşehir, central Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -291558,13 +291592,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:17.269Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.602Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-b3ddhu7nh"
+  "pid": "sn-b3ddhu7nh",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111400142": {
   "id": "wd:Q111400142",
@@ -291580,7 +291615,7 @@
   "city": "Göreme",
   "description": "hotel in Göreme, Nevşehir, central Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -291590,13 +291625,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:17.308Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.603Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-zmdjwam1h"
+  "pid": "sn-zmdjwam1h",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111400143": {
   "id": "wd:Q111400143",
@@ -291612,7 +291648,7 @@
   "city": "Göreme",
   "description": "hotel in Göreme, Nevşehir, central Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -291622,13 +291658,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:17.372Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.652Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-avt65cxsy"
+  "pid": "sn-avt65cxsy",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111400151": {
   "id": "wd:Q111400151",
@@ -291708,7 +291745,7 @@
   "city": "Göreme",
   "description": "hotel in Göreme, Nevşehir, central Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -291718,13 +291755,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:17.419Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.647Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-bfqn2q661"
+  "pid": "sn-bfqn2q661",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111400157": {
   "id": "wd:Q111400157",
@@ -291740,7 +291778,7 @@
   "city": "Göreme",
   "description": "hotel in Göreme, Nevşehir, central Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -291750,13 +291788,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:17.500Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.682Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-hitc54qi9"
+  "pid": "sn-hitc54qi9",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111400158": {
   "id": "wd:Q111400158",
@@ -291772,7 +291811,7 @@
   "city": "Göreme",
   "description": "hotel in Göreme, Nevşehir, central Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -291782,13 +291821,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:17.481Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.700Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-fh1lo5o6r"
+  "pid": "sn-fh1lo5o6r",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111400199": {
   "id": "wd:Q111400199",
@@ -291804,7 +291844,7 @@
   "city": "Göreme",
   "description": "hotel in Göreme, Nevşehir, central Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -291814,13 +291854,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:17.534Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.705Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-bogx32tu9"
+  "pid": "sn-bogx32tu9",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111400203": {
   "id": "wd:Q111400203",
@@ -291869,7 +291910,7 @@
   "city": "Ortahisar Beldesi",
   "description": "hotel in Ortahisar, Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -291879,13 +291920,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:17.605Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.710Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-w98hf02nl"
+  "pid": "sn-w98hf02nl",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111400277": {
   "id": "wd:Q111400277",
@@ -291901,7 +291943,7 @@
   "city": "Uçhisar Beldesi",
   "description": "hotel in Üçhisar, Nevşehir, central Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -291911,13 +291953,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:17.614Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.759Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-jmvmhztvz"
+  "pid": "sn-jmvmhztvz",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111400357": {
   "id": "wd:Q111400357",
@@ -291933,7 +291976,7 @@
   "city": "Mustafapaşa Beldesi",
   "description": "hotel in Mustafakemalpaşa, Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -291943,13 +291986,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:17.643Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.749Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-154lyzl76"
+  "pid": "sn-154lyzl76",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111401004": {
   "id": "wd:Q111401004",
@@ -291995,7 +292039,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Gauteng",
   "category": "ice-hotels",
@@ -292151,7 +292195,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "KwaZulu-Natal",
   "category": "ice-hotels",
@@ -292374,7 +292418,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Western Cape",
   "category": "ice-hotels",
@@ -292402,7 +292446,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-05",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Madhya Pradesh",
   "category": "jungle-lodges",
@@ -292677,7 +292721,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Himachal Pradesh",
   "category": "ice-hotels",
@@ -292705,7 +292749,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-05",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Gujarat",
   "category": "jungle-lodges",
@@ -292814,7 +292858,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Himachal Pradesh",
   "category": "ice-hotels",
@@ -292842,7 +292886,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Himachal Pradesh",
   "category": "ice-hotels",
@@ -292994,7 +293038,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Sichuan",
   "category": "ice-hotels",
@@ -293022,7 +293066,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Henan",
   "category": "ice-hotels",
@@ -293427,7 +293471,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-05",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Cayo",
   "category": "jungle-lodges",
@@ -293459,7 +293503,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-05",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Petén",
   "category": "jungle-lodges",
@@ -293491,7 +293535,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": null,
   "category": "ice-hotels",
@@ -293550,7 +293594,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Yunnan",
   "category": "ice-hotels",
@@ -293839,7 +293883,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "North Rhine-Westphalia",
   "category": "ice-hotels",
@@ -294219,7 +294263,7 @@
   "city": "Ürgüp",
   "description": "hotel in Ürgüp, Nevşehir, central Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-08",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -294229,13 +294273,14 @@
   "evidence": null,
   "checkedAt": "2026-10-08",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:17.759Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.761Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-rthj0l7xx"
+  "pid": "sn-rthj0l7xx",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111856484": {
   "id": "wd:Q111856484",
@@ -294251,7 +294296,7 @@
   "city": "Göreme",
   "description": "hotel in Göreme, Nevşehir, central Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -294261,13 +294306,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:17.827Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.776Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-lwjqnxvy2"
+  "pid": "sn-lwjqnxvy2",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111856490": {
   "id": "wd:Q111856490",
@@ -294351,7 +294397,7 @@
   "city": "Göreme",
   "description": "hotel in Göreme, Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -294361,13 +294407,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:17.996Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.794Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-7le2ke3vl"
+  "pid": "sn-7le2ke3vl",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111856603": {
   "id": "wd:Q111856603",
@@ -294417,7 +294464,7 @@
   "city": "Göreme",
   "description": "hotel in Göreme, Nevşehir, central Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -294427,13 +294474,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:17.964Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.805Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-970wdybow"
+  "pid": "sn-970wdybow",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111856611": {
   "id": "wd:Q111856611",
@@ -294449,7 +294497,7 @@
   "city": "Göreme",
   "description": "hotel in Göreme, Nevşehir, central Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-10-01",
   "hasWikiImage": false,
@@ -294459,13 +294507,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:18.076Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.810Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-m0ze6dua7"
+  "pid": "sn-m0ze6dua7",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111856719": {
   "id": "wd:Q111856719",
@@ -294515,7 +294564,7 @@
   "city": "Göreme",
   "description": "hotel in Göreme, Nevşehir, central Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -294525,13 +294574,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:18.108Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.851Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-0d7v2481m"
+  "pid": "sn-0d7v2481m",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111856724": {
   "id": "wd:Q111856724",
@@ -294581,7 +294631,7 @@
   "city": "Göreme",
   "description": "hotel in Göreme, Nevşehir, central Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -294591,13 +294641,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:18.200Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.883Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-l7l8syyig"
+  "pid": "sn-l7l8syyig",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111856726": {
   "id": "wd:Q111856726",
@@ -294647,7 +294698,7 @@
   "city": "Göreme",
   "description": "hotel in Göreme, Nevşehir, central Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -294657,13 +294708,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:18.305Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.870Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-toopr5nqo"
+  "pid": "sn-toopr5nqo",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111856731": {
   "id": "wd:Q111856731",
@@ -294679,7 +294731,7 @@
   "city": "Göreme",
   "description": "hotel in Göreme, Nevşehir, central Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -294689,13 +294741,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:18.322Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.883Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-cc5bjh62m"
+  "pid": "sn-cc5bjh62m",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111856815": {
   "id": "wd:Q111856815",
@@ -294731,7 +294784,7 @@
   "city": "Ortahisar Beldesi",
   "description": "hotel in Ortahisar, Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -294741,13 +294794,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:18.324Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.901Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-6ul018g0l"
+  "pid": "sn-6ul018g0l",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111856855": {
   "id": "wd:Q111856855",
@@ -294763,7 +294817,7 @@
   "city": "Ortahisar Beldesi",
   "description": "hotel in Ortahisar, Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -294773,13 +294827,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:18.436Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.913Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-urwtptpxz"
+  "pid": "sn-urwtptpxz",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111856856": {
   "id": "wd:Q111856856",
@@ -294795,7 +294850,7 @@
   "city": "Ortahisar Beldesi",
   "description": "hotel in Ortahisar, Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -294805,13 +294860,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:18.422Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:13.035Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-0oynqyxba"
+  "pid": "sn-0oynqyxba",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111856858": {
   "id": "wd:Q111856858",
@@ -294861,7 +294917,7 @@
   "city": "Uçhisar Beldesi",
   "description": "hotel in Üçhisar, Nevşehir, central Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-08",
   "lastSeen": "2026-11-19",
   "hasWikiImage": false,
@@ -294871,13 +294927,14 @@
   "evidence": null,
   "checkedAt": "2026-10-08",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:18.536Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.962Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-zioumo4pm"
+  "pid": "sn-zioumo4pm",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111856864": {
   "id": "wd:Q111856864",
@@ -294893,7 +294950,7 @@
   "city": "Uçhisar Beldesi",
   "description": "hotel in Üçhisar, Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -294903,13 +294960,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:18.544Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.957Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-lkom6e3qy"
+  "pid": "sn-lkom6e3qy",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111856869": {
   "id": "wd:Q111856869",
@@ -294925,7 +294983,7 @@
   "city": "Uçhisar Beldesi",
   "description": "hotel in Üçhisar, Nevşehir, central Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -294935,13 +294993,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:18.547Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:12.958Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-pbvav9xjt"
+  "pid": "sn-pbvav9xjt",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111857022": {
   "id": "wd:Q111857022",
@@ -294957,7 +295016,7 @@
   "city": "Uçhisar Beldesi",
   "description": "hotel in Üçhisar, Nevşehir, central Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -294967,13 +295026,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:18.643Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:13.036Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-rcicerqgq"
+  "pid": "sn-rcicerqgq",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111857026": {
   "id": "wd:Q111857026",
@@ -295021,7 +295081,7 @@
   "city": "Mustafapaşa Beldesi",
   "description": "hotel in Mustafakemalpaşa, Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -295031,13 +295091,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:18.661Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:13.037Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-6yb50ot8z"
+  "pid": "sn-6yb50ot8z",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111857032": {
   "id": "wd:Q111857032",
@@ -295053,7 +295114,7 @@
   "city": "Mustafapaşa Beldesi",
   "description": "hotel in Mustafakemalpaşa, Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -295063,13 +295124,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:18.665Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:13.113Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-kkog9w9l0"
+  "pid": "sn-kkog9w9l0",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111857185": {
   "id": "wd:Q111857185",
@@ -295085,7 +295147,7 @@
   "city": "Nevşehir",
   "description": "hotel in Nevşehir, central Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -295095,13 +295157,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:18.763Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:13.106Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-juo9jkggj"
+  "pid": "sn-juo9jkggj",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111858595": {
   "id": "wd:Q111858595",
@@ -295119,7 +295182,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Sofia",
   "category": "ice-hotels",
@@ -295305,7 +295368,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Gauteng",
   "category": "ice-hotels",
@@ -295719,7 +295782,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-05",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Madhya Pradesh",
   "category": "jungle-lodges",
@@ -295786,7 +295849,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-05",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Madhya Pradesh",
   "category": "jungle-lodges",
@@ -295900,7 +295963,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Jammu and Kashmir",
   "category": "ice-hotels",
@@ -295928,7 +295991,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-05",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Maharashtra",
   "category": "jungle-lodges",
@@ -296045,7 +296108,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-05",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Uttarakhand",
   "category": "jungle-lodges",
@@ -296105,7 +296168,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-05",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Himachal Pradesh",
   "category": "jungle-lodges",
@@ -296340,7 +296403,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Himachal Pradesh",
   "category": "ice-hotels",
@@ -296418,7 +296481,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-05",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Bagamati Province",
   "category": "jungle-lodges",
@@ -296452,7 +296515,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-05",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Bagamati Province",
   "category": "jungle-lodges",
@@ -296911,7 +296974,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": null,
   "category": "ice-hotels",
@@ -296959,7 +297022,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "duplicateOf": "osm:way/225318709",
   "hasWikiImage": false,
   "region": "Auvergne-Rhône-Alpes",
@@ -297272,7 +297335,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": true,
   "region": "Alberta",
   "category": "ice-hotels",
@@ -297457,7 +297520,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Maryland",
   "category": "ice-hotels",
@@ -297855,7 +297918,7 @@
   "city": "Ürgüp",
   "description": "4-star hotel in Ürgüp, Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -297865,13 +297928,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:18.741Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:13.093Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-1jhithlmn"
+  "pid": "sn-1jhithlmn",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111997852": {
   "id": "wd:Q111997852",
@@ -297887,7 +297951,7 @@
   "city": "Ürgüp",
   "description": "hotel in Ürgüp, Nevşehir, central Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -297897,13 +297961,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:18.788Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:13.129Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-pkh6l40c2"
+  "pid": "sn-pkh6l40c2",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111997853": {
   "id": "wd:Q111997853",
@@ -297919,7 +297984,7 @@
   "city": "Ürgüp",
   "description": "hotel in Ürgüp, Nevşehir, central Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -297929,13 +297994,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:18.772Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:13.134Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-r234gbjb9"
+  "pid": "sn-r234gbjb9",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111998061": {
   "id": "wd:Q111998061",
@@ -297951,7 +298017,7 @@
   "city": "Göreme",
   "description": "hotel in Göreme, Nevşehir, central Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -297961,13 +298027,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:18.839Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:13.182Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-0ekfo4oki"
+  "pid": "sn-0ekfo4oki",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111998063": {
   "id": "wd:Q111998063",
@@ -298004,7 +298071,7 @@
   "city": "Göreme",
   "description": "hotel in Göreme, Nevşehir, central Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -298014,13 +298081,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:18.874Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:13.159Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-ypq2d2e9c"
+  "pid": "sn-ypq2d2e9c",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111998448": {
   "id": "wd:Q111998448",
@@ -298070,7 +298138,7 @@
   "city": "Mustafapaşa Beldesi",
   "description": "hotel in Mustafakemalpaşa, Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -298080,13 +298148,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:18.880Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:13.172Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-9b4rddfhv"
+  "pid": "sn-9b4rddfhv",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111998657": {
   "id": "wd:Q111998657",
@@ -298102,7 +298171,7 @@
   "city": "Nar Beldesi",
   "description": "hotel in Nar, Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -298112,13 +298181,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:18.966Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:13.176Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-f1mzoukf1"
+  "pid": "sn-f1mzoukf1",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111998662": {
   "id": "wd:Q111998662",
@@ -298134,7 +298204,7 @@
   "city": "Ayvalı Köyü",
   "description": "hotel in Turkey",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-11-26",
   "hasWikiImage": false,
@@ -298144,13 +298214,14 @@
   "evidence": null,
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-07",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-07T07:21:18.995Z",
+  "lastEvidence": "2026-12-07",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-07T09:56:13.224Z",
   "noEvidenceFile": "data/pipeline/decisions/2026-10-08/checked.json",
-  "pid": "sn-0phzk5s5i"
+  "pid": "sn-0phzk5s5i",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q112001262": {
   "id": "wd:Q112001262",
@@ -298480,7 +298551,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-05",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Maharashtra",
   "category": "jungle-lodges",
@@ -298760,7 +298831,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-05",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Bagamati Province",
   "category": "jungle-lodges",
@@ -298792,7 +298863,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Gandaki Province",
   "category": "ice-hotels",
@@ -298980,7 +299051,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": null,
   "category": "ice-hotels",
@@ -299008,7 +299079,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": null,
   "category": "ice-hotels",
@@ -299036,7 +299107,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": null,
   "category": "ice-hotels",
@@ -299103,7 +299174,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Canterbury",
   "category": "ice-hotels",
@@ -299252,7 +299323,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Salzburg",
   "category": "ice-hotels",
@@ -299373,7 +299444,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-05",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "duplicateOf": "osm:node/2511022994",
   "hasWikiImage": false,
   "region": "Cayo",
@@ -299435,7 +299506,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Puntarenas Province",
   "category": "ice-hotels",
@@ -299467,7 +299538,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-05",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Napo",
   "category": "jungle-lodges",
@@ -299594,7 +299665,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": null,
   "category": "ice-hotels",
@@ -299935,7 +300006,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": null,
   "category": "ice-hotels",
@@ -300393,7 +300464,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": null,
   "category": "ice-hotels",
@@ -300440,7 +300511,7 @@
   "source": "wikidata",
   "status": "classified",
   "firstSeen": "2026-11-02",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Bagamati Province",
   "category": "jungle-lodges",
@@ -300721,7 +300792,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": true,
   "region": null,
   "category": "ice-hotels",
@@ -300795,7 +300866,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": true,
   "region": "Alberta",
   "category": "ice-hotels",
@@ -301664,7 +301735,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Wales",
   "category": "ice-hotels",
@@ -301751,7 +301822,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "duplicateOf": "osm:way/994956201",
   "checkedAt": "2026-09-29",
   "pid": "sn-82tupuzi2"
@@ -301800,7 +301871,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-05",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": true,
   "region": "Queensland",
   "category": "jungle-lodges",
@@ -301892,7 +301963,7 @@
   "source": "wikidata",
   "status": "classified",
   "firstSeen": "2026-10-05",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Toledo",
   "category": "jungle-lodges",
@@ -302082,7 +302153,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": false,
   "region": "Wyoming",
   "category": "ice-hotels",
@@ -302265,7 +302336,7 @@
   "source": "wikidata",
   "status": "classified",
   "firstSeen": "2026-10-05",
-  "lastSeen": "2026-11-30",
+  "lastSeen": "2026-12-07",
   "hasWikiImage": true,
   "region": "Amazonas",
   "category": "jungle-lodges",
