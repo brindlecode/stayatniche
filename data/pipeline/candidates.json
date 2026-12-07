@@ -6210,7 +6210,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-91n9mi2tj"
+  "pid": "sn-91n9mi2tj",
+  "siteSearchAt": "2026-12-07",
+  "siteSearch": "none"
  },
  "osm:node/10770738537": {
   "id": "osm:node/10770738537",
@@ -10857,7 +10859,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-3xlkq2f2n"
+  "pid": "sn-3xlkq2f2n",
+  "siteSearchAt": "2026-12-07",
+  "siteSearch": "none"
  },
  "osm:node/11206420647": {
   "id": "osm:node/11206420647",
@@ -10886,7 +10890,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-91s39zuxl"
+  "pid": "sn-91s39zuxl",
+  "siteSearchAt": "2026-12-07",
+  "siteSearch": "none"
  },
  "osm:node/11206420648": {
   "id": "osm:node/11206420648",
@@ -10915,7 +10921,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-g190y4078"
+  "pid": "sn-g190y4078",
+  "siteSearchAt": "2026-12-07",
+  "siteSearch": "none"
  },
  "osm:node/11207544756": {
   "id": "osm:node/11207544756",
@@ -20430,7 +20438,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-mmrxai9bt"
+  "pid": "sn-mmrxai9bt",
+  "siteSearchAt": "2026-12-07",
+  "siteSearch": "none"
  },
  "osm:node/12128026566": {
   "id": "osm:node/12128026566",
@@ -21781,7 +21791,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-e14ewssj6"
+  "pid": "sn-e14ewssj6",
+  "siteSearchAt": "2026-12-07",
+  "siteSearch": "none"
  },
  "osm:node/12243221888": {
   "id": "osm:node/12243221888",
@@ -29485,7 +29497,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-b8pt4oa07"
+  "pid": "sn-b8pt4oa07",
+  "siteSearchAt": "2026-12-07",
+  "siteSearch": "none"
  },
  "osm:node/12942487444": {
   "id": "osm:node/12942487444",
@@ -30985,7 +30999,7 @@
   ],
   "lat": -22.3024554,
   "lng": 17.0658866,
-  "website": null,
+  "website": "https://gondwana-collection.com/accommodation/okapuka-safari-lodge",
   "wikidata": null,
   "country": "Namibia",
   "city": "Khomas",
@@ -31004,7 +31018,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-lqtgsvlq3"
+  "pid": "sn-lqtgsvlq3",
+  "siteSearchAt": "2026-12-07",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/13037244146": {
   "id": "osm:node/13037244146",
@@ -50966,7 +50983,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-113y9y7oh"
+  "pid": "sn-113y9y7oh",
+  "siteSearchAt": "2026-12-07",
+  "siteSearch": "none"
  },
  "osm:node/1474038968": {
   "id": "osm:node/1474038968",
@@ -159106,7 +159125,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-6qb9tg4i6"
+  "pid": "sn-6qb9tg4i6",
+  "siteSearchAt": "2026-12-07",
+  "siteSearch": "none"
  },
  "osm:node/9106004873": {
   "id": "osm:node/9106004873",
@@ -159345,7 +159366,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-hwst0p9yv"
+  "pid": "sn-hwst0p9yv",
+  "siteSearchAt": "2026-12-07",
+  "siteSearch": "none"
  },
  "osm:node/912133799": {
   "id": "osm:node/912133799",
@@ -160845,7 +160868,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-39srte36c"
+  "pid": "sn-39srte36c",
+  "siteSearchAt": "2026-12-07",
+  "siteSearch": "none"
  },
  "osm:node/9274424035": {
   "id": "osm:node/9274424035",
@@ -160932,7 +160957,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-165pa9me1"
+  "pid": "sn-165pa9me1",
+  "siteSearchAt": "2026-12-07",
+  "siteSearch": "none"
  },
  "osm:node/9279030406": {
   "id": "osm:node/9279030406",
@@ -162463,7 +162490,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-8yfhq8kdm"
+  "pid": "sn-8yfhq8kdm",
+  "siteSearchAt": "2026-12-07",
+  "siteSearch": "none"
  },
  "osm:node/9467713617": {
   "id": "osm:node/9467713617",
@@ -182829,7 +182858,7 @@
   ],
   "lat": -3.343006,
   "lng": 36.6667169,
-  "website": null,
+  "website": "https://africa-safari.com/africa-safari-arusha/",
   "wikidata": null,
   "country": "Tanzania",
   "city": "Arusha",
@@ -182848,7 +182877,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-1o7dzua3h"
+  "pid": "sn-1o7dzua3h",
+  "siteSearchAt": "2026-12-07",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:way/1153637116": {
   "id": "osm:way/1153637116",
@@ -233380,7 +233412,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-kyvsn5p1s"
+  "pid": "sn-kyvsn5p1s",
+  "siteSearchAt": "2026-12-07",
+  "siteSearch": "none"
  },
  "osm:way/31221729": {
   "id": "osm:way/31221729",
@@ -234429,7 +234463,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-g1viounpn"
+  "pid": "sn-g1viounpn",
+  "siteSearchAt": "2026-12-07",
+  "siteSearch": "none"
  },
  "osm:way/319016481": {
   "id": "osm:way/319016481",
@@ -251947,7 +251983,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-wmmu3blqs"
+  "pid": "sn-wmmu3blqs",
+  "siteSearchAt": "2026-12-07",
+  "siteSearch": "none"
  },
  "osm:way/452993971": {
   "id": "osm:way/452993971",
@@ -254183,7 +254221,7 @@
   ],
   "lat": -3.2095055,
   "lng": 35.4782816,
-  "website": null,
+  "website": "https://serenahotels.com/ngorongoro/accommodation",
   "wikidata": null,
   "country": "Tanzania",
   "city": "Arusha",
@@ -254202,7 +254240,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-34q5tcy9n"
+  "pid": "sn-34q5tcy9n",
+  "siteSearchAt": "2026-12-07",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:way/477748839": {
   "id": "osm:way/477748839",
@@ -254511,7 +254552,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-hqj87z66s"
+  "pid": "sn-hqj87z66s",
+  "siteSearchAt": "2026-12-07",
+  "siteSearch": "none"
  },
  "osm:way/480276128": {
   "id": "osm:way/480276128",

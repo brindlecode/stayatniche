@@ -1,0 +1,22 @@
+[
+  { "id": "osm:node/910423648", "url": null, "title": null, "why": "Only third-party listings and park information came up; no property site named Ngorongoro Safari Resort and Camping." },
+  { "id": "osm:node/9118627717", "url": null, "title": null, "why": "No property site found for a Safari Bar in Tanga; results were only generic bar guides." },
+  { "id": "osm:node/9274424028", "url": null, "title": null, "why": "The name is generic and results were only booking listings for other Morogoro lodges." },
+  { "id": "osm:node/9277089135", "url": null, "title": null, "why": "No site found for Paris Safari Lodge in Dodoma; results were unrelated hotels." },
+  { "id": "osm:node/946584421", "url": null, "title": null, "why": "Only third-party listings; the camp's operator site could not be confirmed under this name." },
+  { "id": "osm:way/1152336528", "url": "https://africa-safari.com/africa-safari-arusha/", "title": "STAY CONNECTED IN THE BUSH! All lodges now offer Free Wi-Fi Internet", "why": "The operator's own site has a page at the lodge's Arusha path, and the search returned it as the official page." },
+  { "id": "osm:way/311755303", "url": null, "title": null, "why": "Every result was a booking or travel listing for New Safari Hotel; no own site was found." },
+  { "id": "osm:way/318977701", "url": null, "title": null, "why": "All results were booking or travel listings for Ilboru Safari Lodge; no own site was found." },
+  { "id": "osm:way/452676758", "url": null, "title": null, "why": "Only third-party listings for Blue Canoe Safari Camp; no own site was found." },
+  { "id": "osm:way/477709459", "url": "https://serenahotels.com/ngorongoro/accommodation", "title": "Book your Stay", "why": "This is the Serena group's own page for its Ngorongoro lodge, so the operator's site names this property's location, though the page title is generic." },
+  { "id": "osm:way/479717586", "url": null, "title": null, "why": "The Lemala site has no tented camp in Arusha matching this entry, so the place does not match." },
+  { "id": "osm:node/10768309105", "url": null, "title": null, "why": "Only pitchup, Hostelworld and Tripadvisor listings came up for the Spitzkoppe camp." },
+  { "id": "osm:node/11206420646", "url": null, "title": null, "why": "The name is generic and the only matches were third-party listings for other camps." },
+  { "id": "osm:node/11206420647", "url": null, "title": null, "why": "The name is generic and the only matches were third-party listings for other camps." },
+  { "id": "osm:node/11206420648", "url": null, "title": null, "why": "The name is generic and the only matches were third-party listings for other camps." },
+  { "id": "osm:node/12126392032", "url": null, "title": null, "why": "The ohorongo-tented-camp.com domain was only cited by listings and was not verified on the site itself." },
+  { "id": "osm:node/12238362034", "url": null, "title": null, "why": "No results mentioned a Mwisho Tented Camp in Hardap." },
+  { "id": "osm:node/1293391954", "url": null, "title": null, "why": "No own site found; results were agencies and booking listings, and the operator page could not be confirmed." },
+  { "id": "osm:node/13033435801", "url": "https://gondwana-collection.com/accommodation/okapuka-safari-lodge", "title": "okapuka safari lodge", "why": "This is the operator's own lodge page on the Gondwana Collection site, which runs the lodge near Windhoek." },
+  { "id": "osm:node/1469776452", "url": null, "title": null, "why": "No own site found for Emanya Etosha Game Lodge; results were only booking pages and guides." }
+]
