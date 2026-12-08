@@ -3930,7 +3930,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "description": "hotel in Durham, United Kingdom",
@@ -3941,12 +3941,13 @@
   "evidence": null,
   "checkedAt": "2026-10-02",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:46.548Z",
-  "pid": "sn-9uhdro8k2"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:36.161Z",
+  "pid": "sn-9uhdro8k2",
+  "noEvidenceWhy": "no website known"
  },
  "osm:node/10538960609": {
   "id": "osm:node/10538960609",
@@ -5091,7 +5092,7 @@
    "stars": "5"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-11-12",
   "region": null,
@@ -21447,7 +21448,7 @@
    "tourism": "chalet"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "region": "England",
@@ -21463,12 +21464,13 @@
   },
   "checkedAt": "2026-10-03",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 403)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:51.943Z",
-  "pid": "sn-cjwywfx14"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:41.133Z",
+  "pid": "sn-cjwywfx14",
+  "noEvidenceWhy": "website fetch failed: 403"
  },
  "osm:node/12189694359": {
   "id": "osm:node/12189694359",
@@ -24554,7 +24556,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "description": "pub in Carmarthen, Wales",
@@ -24569,12 +24571,13 @@
   },
   "checkedAt": "2026-10-02",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:56.553Z",
-  "pid": "sn-025ul1c3p"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:45.707Z",
+  "pid": "sn-025ul1c3p",
+  "noEvidenceWhy": "website fetch failed: 0 fetch failed"
  },
  "osm:node/12445863352": {
   "id": "osm:node/12445863352",
@@ -31021,7 +31024,8 @@
   "pid": "sn-lqtgsvlq3",
   "siteSearchAt": "2026-12-07",
   "websiteSource": "search",
-  "siteSearch": "found"
+  "siteSearch": "found",
+  "lastEvidence": "2026-12-08"
  },
  "osm:node/13037244146": {
   "id": "osm:node/13037244146",
@@ -33240,7 +33244,7 @@
    "tourism": "chalet"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "region": "England",
@@ -33256,12 +33260,13 @@
   },
   "checkedAt": "2026-10-03",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 404)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:54.409Z",
-  "pid": "sn-7xd7sm4k9"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:41.658Z",
+  "pid": "sn-7xd7sm4k9",
+  "noEvidenceWhy": "website fetch failed: 404"
  },
  "osm:node/1314705118": {
   "id": "osm:node/1314705118",
@@ -69694,7 +69699,8 @@
   "pid": "sn-m0de7myl5",
   "siteSearchAt": "2026-12-08",
   "websiteSource": "search",
-  "siteSearch": "found"
+  "siteSearch": "found",
+  "lastEvidence": "2026-12-08"
  },
  "osm:node/278937352": {
   "id": "osm:node/278937352",
@@ -73647,7 +73653,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "category": "castle-hotels",
@@ -73662,12 +73668,13 @@
   },
   "checkedAt": "2026-10-03",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 403)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:56.013Z",
-  "pid": "sn-qgvb2u8i0"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:43.027Z",
+  "pid": "sn-qgvb2u8i0",
+  "noEvidenceWhy": "website fetch failed: 403"
  },
  "osm:node/3025999817": {
   "id": "osm:node/3025999817",
@@ -75618,7 +75625,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "duplicate",
   "firstSeen": "2026-10-06",
   "lastSeen": "2026-11-24",
   "region": "Kunene Region",
@@ -75627,12 +75634,17 @@
   "evidence": null,
   "checkedAt": "2026-10-08",
   "reasons": [
-   "no category evidence on official website"
+   "duplicate: same official domain (osm:node/1391363516)"
   ],
-  "pid": "sn-bag9njkym",
+  "pid": "sn-di56yrbqx",
   "siteSearchAt": "2026-12-08",
   "websiteSource": "search",
-  "siteSearch": "found"
+  "siteSearch": "found",
+  "formerPids": [
+   "sn-bag9njkym"
+  ],
+  "duplicateOf": "osm:node/1391363516",
+  "duplicateWhy": "same official domain"
  },
  "osm:node/3129302636": {
   "id": "osm:node/3129302636",
@@ -96855,7 +96867,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "description": "hotel in Lynton, United Kingdom",
@@ -96866,12 +96878,13 @@
   "evidence": null,
   "checkedAt": "2026-10-02",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:46.550Z",
-  "pid": "sn-jymehcqr4"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:36.153Z",
+  "pid": "sn-jymehcqr4",
+  "noEvidenceWhy": "no website known"
  },
  "osm:node/4301271993": {
   "id": "osm:node/4301271993",
@@ -117982,7 +117995,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "duplicate",
   "firstSeen": "2026-10-06",
   "lastSeen": "2026-11-24",
   "region": "Oshikoto",
@@ -117991,12 +118004,17 @@
   "evidence": null,
   "checkedAt": "2026-10-08",
   "reasons": [
-   "no category evidence on official website"
+   "duplicate: same official domain (osm:node/278854548)"
   ],
-  "pid": "sn-qtwh905pe",
+  "pid": "sn-m0de7myl5",
   "siteSearchAt": "2026-12-08",
   "websiteSource": "search",
-  "siteSearch": "found"
+  "siteSearch": "found",
+  "formerPids": [
+   "sn-qtwh905pe"
+  ],
+  "duplicateOf": "osm:node/278854548",
+  "duplicateWhy": "same official domain"
  },
  "osm:node/5323301613": {
   "id": "osm:node/5323301613",
@@ -128396,7 +128414,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "description": "Grade II listed building in Conwy. The northernmost of a pair with Llys llewelyn of houses with large gardens set back from and at R angles to the street.",
@@ -128406,12 +128424,13 @@
   "evidence": null,
   "checkedAt": "2026-10-02",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:46.546Z",
-  "pid": "sn-3cf3pegd6"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:36.149Z",
+  "pid": "sn-3cf3pegd6",
+  "noEvidenceWhy": "no website known"
  },
  "osm:node/5938970479": {
   "id": "osm:node/5938970479",
@@ -159224,7 +159243,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-11-12",
   "region": "Kilifi County",
@@ -182072,7 +182091,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "description": "hotel in Tamworth, Staffordshire, England, UK",
@@ -182087,12 +182106,13 @@
   },
   "checkedAt": "2026-10-02",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:49.276Z",
-  "pid": "sn-9xkjgzlvn"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:39.063Z",
+  "pid": "sn-9xkjgzlvn",
+  "noEvidenceWhy": "website fetch failed: 0 fetch failed"
  },
  "osm:way/1125717781": {
   "id": "osm:way/1125717781",
@@ -182923,7 +182943,8 @@
   "pid": "sn-1o7dzua3h",
   "siteSearchAt": "2026-12-07",
   "websiteSource": "search",
-  "siteSearch": "found"
+  "siteSearch": "found",
+  "lastEvidence": "2026-12-08"
  },
  "osm:way/1153637116": {
   "id": "osm:way/1153637116",
@@ -185330,7 +185351,7 @@
    "tourism": "camp_site"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "region": "Scotland",
@@ -185343,12 +185364,13 @@
   },
   "checkedAt": "2026-10-03",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:56.678Z",
-  "pid": "sn-37oo2clka"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:45.731Z",
+  "pid": "sn-37oo2clka",
+  "noEvidenceWhy": "website fetch failed: 0 fetch failed"
  },
  "osm:way/119695111": {
   "id": "osm:way/119695111",
@@ -209431,7 +209453,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "description": "hotel in Castle Combe, Wiltshire, England, UK",
@@ -209442,12 +209464,13 @@
   "evidence": null,
   "checkedAt": "2026-10-02",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:46.661Z",
-  "pid": "sn-7d7iwa5hm"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:36.222Z",
+  "pid": "sn-7d7iwa5hm",
+  "noEvidenceWhy": "no website known"
  },
  "osm:way/167703866": {
   "id": "osm:way/167703866",
@@ -217844,7 +217867,7 @@
    "tourism": "camp_site"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "region": "Northern Ireland",
@@ -217860,12 +217883,13 @@
   },
   "checkedAt": "2026-10-04",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 404)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:57.818Z",
-  "pid": "sn-f47w9kicw"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:46.275Z",
+  "pid": "sn-f47w9kicw",
+  "noEvidenceWhy": "website fetch failed: 404"
  },
  "osm:way/223583954": {
   "id": "osm:way/223583954",
@@ -218244,7 +218268,7 @@
    "tourism": "chalet"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "description": "architectural structure in Perth and Kinross, Scotland, UK",
@@ -218259,12 +218283,13 @@
   },
   "checkedAt": "2026-10-02",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:56.303Z",
-  "pid": "sn-mgifewtyz"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:45.696Z",
+  "pid": "sn-mgifewtyz",
+  "noEvidenceWhy": "website fetch failed: 0 fetch failed"
  },
  "osm:way/224699872": {
   "id": "osm:way/224699872",
@@ -219592,7 +219617,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "description": "hotel in Glasgow City, Scotland, UK",
@@ -219603,12 +219628,13 @@
   "evidence": null,
   "checkedAt": "2026-10-02",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:46.767Z",
-  "pid": "sn-rhv2vuf2l"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:36.301Z",
+  "pid": "sn-rhv2vuf2l",
+  "noEvidenceWhy": "no website known"
  },
  "osm:way/231332403": {
   "id": "osm:way/231332403",
@@ -221390,7 +221416,7 @@
    "man_made": "water_tower"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "region": "England",
@@ -221403,12 +221429,13 @@
   },
   "checkedAt": "2026-10-04",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:32:02.819Z",
-  "pid": "sn-k728c2an7"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:51.545Z",
+  "pid": "sn-k728c2an7",
+  "noEvidenceWhy": "website fetch failed: 0 fetch failed"
  },
  "osm:way/241556029": {
   "id": "osm:way/241556029",
@@ -223899,7 +223926,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "description": "hotel in Orford, Suffolk Coastal, Suffolk, England, UK",
@@ -223910,12 +223937,13 @@
   "evidence": null,
   "checkedAt": "2026-10-02",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:46.889Z",
-  "pid": "sn-c1lk817cm"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:36.381Z",
+  "pid": "sn-c1lk817cm",
+  "noEvidenceWhy": "no website known"
  },
  "osm:way/255060449": {
   "id": "osm:way/255060449",
@@ -254286,7 +254314,11 @@
   "pid": "sn-34q5tcy9n",
   "siteSearchAt": "2026-12-07",
   "websiteSource": "search",
-  "siteSearch": "found"
+  "siteSearch": "found",
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 1,
+  "noEvidenceAt": "2026-12-08T11:54:49.554Z",
+  "noEvidenceWhy": "website fetch failed: 409"
  },
  "osm:way/477748839": {
   "id": "osm:way/477748839",
@@ -264369,7 +264401,7 @@
    "tourism": "chalet"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "region": "Scotland",
@@ -264382,12 +264414,13 @@
   },
   "checkedAt": "2026-10-04",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:56.795Z",
-  "pid": "sn-jppjyqdpt"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:46.447Z",
+  "pid": "sn-jppjyqdpt",
+  "noEvidenceWhy": "website fetch failed: 0 fetch failed"
  },
  "osm:way/59428765": {
   "id": "osm:way/59428765",
@@ -266804,7 +266837,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "description": "Grade II listed building in Powys. Prominently sited on the street line at the end of Broad Street by the Long Bridge.",
@@ -266822,12 +266855,13 @@
   },
   "checkedAt": "2026-10-02",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 403)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:49.582Z",
-  "pid": "sn-zx7apzomd"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:39.344Z",
+  "pid": "sn-zx7apzomd",
+  "noEvidenceWhy": "website fetch failed: 403"
  },
  "osm:way/630138288": {
   "id": "osm:way/630138288",
@@ -269378,7 +269412,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "region": "Scotland",
@@ -269394,12 +269428,13 @@
   },
   "checkedAt": "2026-10-04",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 404)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:58.478Z",
-  "pid": "sn-y77r1zwxn"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:49.185Z",
+  "pid": "sn-y77r1zwxn",
+  "noEvidenceWhy": "website fetch failed: 404"
  },
  "osm:way/679297816": {
   "id": "osm:way/679297816",
@@ -282002,7 +282037,7 @@
    "stars": "2"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "region": "England",
@@ -282015,12 +282050,13 @@
   },
   "checkedAt": "2026-10-04",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 This operation was aborted)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:32:49.798Z",
-  "pid": "sn-psmzs36c0"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:55:39.277Z",
+  "pid": "sn-psmzs36c0",
+  "noEvidenceWhy": "website fetch failed: 0 This operation was aborted"
  },
  "osm:way/895041947": {
   "id": "osm:way/895041947",
@@ -289045,7 +289081,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "Bali",
   "category": "safari-lodges",
@@ -292196,7 +292232,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-11-24",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "North West",
   "category": "safari-lodges",
@@ -292226,7 +292262,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "duplicateOf": "osm:node/2659188054",
   "hasWikiImage": false,
   "region": "North West",
@@ -292259,7 +292295,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "duplicateOf": "osm:node/2657723524",
   "hasWikiImage": false,
   "region": "North West",
@@ -292320,7 +292356,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "duplicateOf": "osm:node/1981170319",
   "hasWikiImage": false,
   "region": "Mpumalanga",
@@ -292353,7 +292389,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "duplicateOf": "osm:node/1715393251",
   "hasWikiImage": false,
   "region": "Limpopo",
@@ -292386,7 +292422,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "Limpopo",
   "category": "safari-lodges",
@@ -292417,7 +292453,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "duplicateOf": "osm:node/5111077883",
   "hasWikiImage": false,
   "region": "Mpumalanga",
@@ -292482,7 +292518,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-11-24",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "Mpumalanga",
   "category": "safari-lodges",
@@ -293658,7 +293694,7 @@
   "city": "Hyndburn",
   "description": "hotel in Accrington, United Kingdom",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-12-04",
   "hasWikiImage": false,
@@ -293668,12 +293704,13 @@
   "evidence": null,
   "checkedAt": "2026-10-02",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:49.401Z",
-  "pid": "sn-bsbwsb9w7"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:39.141Z",
+  "pid": "sn-bsbwsb9w7",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111650392": {
   "id": "wd:Q111650392",
@@ -294008,7 +294045,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "Kabarole",
   "category": "safari-lodges",
@@ -294040,7 +294077,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "Kasese",
   "category": "safari-lodges",
@@ -295371,7 +295408,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "North West",
   "category": "safari-lodges",
@@ -295402,7 +295439,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "North West",
   "category": "safari-lodges",
@@ -295493,7 +295530,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-11-24",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "North West",
   "category": "safari-lodges",
@@ -295523,7 +295560,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-13",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "KwaZulu-Natal",
   "category": "safari-lodges",
@@ -295556,7 +295593,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "duplicateOf": "osm:way/1100777889",
   "hasWikiImage": false,
   "region": "Mpumalanga",
@@ -295622,7 +295659,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "Limpopo",
   "category": "safari-lodges",
@@ -295655,7 +295692,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "Limpopo",
   "category": "safari-lodges",
@@ -295686,7 +295723,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "Limpopo",
   "category": "safari-lodges",
@@ -295719,7 +295756,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "duplicateOf": "osm:node/6432120069",
   "hasWikiImage": false,
   "region": "Mpumalanga",
@@ -295752,7 +295789,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "Limpopo",
   "category": "safari-lodges",
@@ -295783,7 +295820,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "Limpopo",
   "category": "safari-lodges",
@@ -295848,7 +295885,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "Western Cape",
   "category": "safari-lodges",
@@ -296612,7 +296649,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-05",
-  "lastSeen": "2026-12-07",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "Bagamati Province",
   "category": "jungle-lodges",
@@ -297277,7 +297314,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "Khomas",
   "category": "safari-lodges",
@@ -297310,7 +297347,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "Otjozondjupa",
   "category": "safari-lodges",
@@ -297341,7 +297378,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "Hardap",
   "category": "safari-lodges",
@@ -297552,7 +297589,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "KwaZulu-Natal",
   "category": "safari-lodges",
@@ -297709,7 +297746,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "Buliisa",
   "category": "safari-lodges",
@@ -297741,7 +297778,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "duplicateOf": "osm:node/9439299636",
   "hasWikiImage": false,
   "region": "Nwoya",
@@ -297774,7 +297811,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "duplicateOf": "osm:node/4012073195",
   "hasWikiImage": false,
   "region": "Kasese",
@@ -297808,7 +297845,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "Rubirizi",
   "category": "safari-lodges",
@@ -298400,7 +298437,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "Gauteng",
   "category": "safari-lodges",
@@ -298433,7 +298470,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "Eastern Cape",
   "category": "safari-lodges",
@@ -298464,7 +298501,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "Limpopo",
   "category": "safari-lodges",
@@ -298527,7 +298564,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "Limpopo",
   "category": "safari-lodges",
@@ -298558,7 +298595,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "Mpumalanga",
   "category": "safari-lodges",
@@ -298589,7 +298626,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "Limpopo",
   "category": "safari-lodges",
@@ -299476,7 +299513,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "Kavango East",
   "category": "safari-lodges",
@@ -299929,7 +299966,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": true,
   "region": "Central District",
   "category": "safari-lodges",
@@ -299957,7 +299994,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": true,
   "region": "Chobe District",
   "category": "safari-lodges",
@@ -300016,7 +300053,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "South Ari Atoll",
   "category": "overwater-bungalows",
@@ -300305,7 +300342,7 @@
   "source": "wikidata",
   "status": "classified",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "Arusha",
   "category": "safari-lodges",
@@ -300387,7 +300424,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "Narok",
   "category": "safari-lodges",
@@ -300511,7 +300548,7 @@
   "source": "wikidata",
   "status": "classified",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": true,
   "region": "KwaZulu-Natal",
   "category": "safari-lodges",
@@ -300608,7 +300645,7 @@
   "source": "wikidata",
   "status": "classified",
   "firstSeen": "2026-11-02",
-  "lastSeen": "2026-12-07",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "Bagamati Province",
   "category": "jungle-lodges",
@@ -300732,7 +300769,7 @@
   "city": "Denbighshire",
   "description": "Grade II* listed hotel in Ruthin, Denbighshire",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-12-04",
   "hasWikiImage": true,
@@ -300742,12 +300779,13 @@
   "evidence": null,
   "checkedAt": "2026-10-02",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:49.499Z",
-  "pid": "sn-97kt0k254"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:39.198Z",
+  "pid": "sn-97kt0k254",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q17813684": {
   "id": "wd:Q17813684",
@@ -300796,7 +300834,7 @@
   "city": "Highland",
   "description": "hotel in Highland, Scotland, UK",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-12-04",
   "duplicateOf": "osm:way/367043985",
@@ -300807,12 +300845,13 @@
   "evidence": null,
   "checkedAt": "2026-10-02",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:49.682Z",
-  "pid": "sn-494j593qy"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:39.269Z",
+  "pid": "sn-494j593qy",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q17844554": {
   "id": "wd:Q17844554",
@@ -300828,7 +300867,7 @@
   "city": "Stirling",
   "description": "hotel in Stirling, Scotland, UK",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-12-04",
   "hasWikiImage": false,
@@ -300838,12 +300877,13 @@
   "evidence": null,
   "checkedAt": "2026-10-02",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:49.717Z",
-  "pid": "sn-fb04p00mu"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:39.342Z",
+  "pid": "sn-fb04p00mu",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q19458926": {
   "id": "wd:Q19458926",
@@ -300924,7 +300964,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-08",
   "hasWikiImage": false,
   "region": "Nwoya",
   "category": "safari-lodges",
@@ -301036,7 +301076,7 @@
   "city": "Wiltshire",
   "description": "hotel in Bradford-on-Avon, Wiltshire, England, UK",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-12-04",
   "hasWikiImage": true,
@@ -301046,12 +301086,13 @@
   "evidence": null,
   "checkedAt": "2026-10-02",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:49.795Z",
-  "pid": "sn-9nmebtmn0"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:39.399Z",
+  "pid": "sn-9nmebtmn0",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q26309786": {
   "id": "wd:Q26309786",
@@ -301067,7 +301108,7 @@
   "city": "Somerset",
   "description": "pub and hotel in Dunster, Somerset, England, UK",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-12-04",
   "duplicateOf": "osm:node/2765636016",
@@ -301078,12 +301119,13 @@
   "evidence": null,
   "checkedAt": "2026-10-02",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:49.822Z",
-  "pid": "sn-m901nc82w"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:39.411Z",
+  "pid": "sn-m901nc82w",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q26346038": {
   "id": "wd:Q26346038",
@@ -301204,7 +301246,7 @@
   "city": "North Devon",
   "description": "hotel in Mortehoe, North Devon, England, UK",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-12-04",
   "hasWikiImage": true,
@@ -301214,12 +301256,13 @@
   "evidence": null,
   "checkedAt": "2026-10-02",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:49.913Z",
-  "pid": "sn-7euhpo3ci"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:39.511Z",
+  "pid": "sn-7euhpo3ci",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q26411251": {
   "id": "wd:Q26411251",
@@ -301235,7 +301278,7 @@
   "city": "Royal Borough of Windsor and Maidenhead",
   "description": "hotel in Windsor and Maidenhead, Berkshire, England, UK",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-12-04",
   "duplicateOf": "osm:way/144044047",
@@ -301246,12 +301289,13 @@
   "evidence": null,
   "checkedAt": "2026-10-02",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:49.930Z",
-  "pid": "sn-pj6yxxic4"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:39.478Z",
+  "pid": "sn-pj6yxxic4",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q26458315": {
   "id": "wd:Q26458315",
@@ -301267,7 +301311,7 @@
   "city": "Lancaster",
   "description": "hotel in Hornby-with-Farleton, Lancaster, Lancashire, England, UK",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-12-04",
   "hasWikiImage": true,
@@ -301277,12 +301321,13 @@
   "evidence": null,
   "checkedAt": "2026-10-02",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:50.042Z",
-  "pid": "sn-wjticlax4"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:39.528Z",
+  "pid": "sn-wjticlax4",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q26464444": {
   "id": "wd:Q26464444",
@@ -301298,7 +301343,7 @@
   "city": "King's Lynn and West Norfolk",
   "description": "hotel in Downham Market, King's Lynn and West Norfolk, Norfolk, England, UK",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-12-04",
   "hasWikiImage": true,
@@ -301308,12 +301353,13 @@
   "evidence": null,
   "checkedAt": "2026-10-02",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:50.043Z",
-  "pid": "sn-d3qaa9rs6"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:39.604Z",
+  "pid": "sn-d3qaa9rs6",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q26519309": {
   "id": "wd:Q26519309",
@@ -301410,7 +301456,7 @@
   "city": "South Hams",
   "description": "hotel in Totnes, South Hams, Devon, England, UK",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-12-04",
   "hasWikiImage": true,
@@ -301420,12 +301466,13 @@
   "evidence": null,
   "checkedAt": "2026-10-02",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:50.164Z",
-  "pid": "sn-5sdrm3jrb"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:39.599Z",
+  "pid": "sn-5sdrm3jrb",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q26537525": {
   "id": "wd:Q26537525",
@@ -301508,7 +301555,7 @@
   "city": "Wiltshire",
   "description": "hotel in Devizes, Wiltshire, England, UK",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-12-04",
   "duplicateOf": "osm:way/560054083",
@@ -301519,12 +301566,13 @@
   "evidence": null,
   "checkedAt": "2026-10-02",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:50.143Z",
-  "pid": "sn-vgi0h23cn"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:39.653Z",
+  "pid": "sn-vgi0h23cn",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q26552117": {
   "id": "wd:Q26552117",
@@ -301568,7 +301616,7 @@
   "city": "North Yorkshire",
   "description": "hotel in Scarborough, North Yorkshire, England, UK",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-12-04",
   "hasWikiImage": false,
@@ -301578,12 +301626,13 @@
   "evidence": null,
   "checkedAt": "2026-10-02",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:50.281Z",
-  "pid": "sn-dm2yonkhv"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:39.706Z",
+  "pid": "sn-dm2yonkhv",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q26563186": {
   "id": "wd:Q26563186",
@@ -301686,7 +301735,7 @@
   "city": "Ashford",
   "description": "hotel in Ashford, Kent, England, UK",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-12-04",
   "hasWikiImage": true,
@@ -301696,12 +301745,13 @@
   "evidence": null,
   "checkedAt": "2026-10-02",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:50.304Z",
-  "pid": "sn-bi2svqthx"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:39.722Z",
+  "pid": "sn-bi2svqthx",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q26613104": {
   "id": "wd:Q26613104",
@@ -301717,7 +301767,7 @@
   "city": "Cornwall",
   "description": "hotel in Tintagel, Cornwall, England, UK",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-12-04",
   "duplicateOf": "osm:way/108200004",
@@ -301728,12 +301778,13 @@
   "evidence": null,
   "checkedAt": "2026-10-02",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:50.395Z",
-  "pid": "sn-r3fuezp82"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:39.783Z",
+  "pid": "sn-r3fuezp82",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q26620882": {
   "id": "wd:Q26620882",
@@ -302344,7 +302395,7 @@
   "city": "Gwynedd",
   "description": "hotel in Harlech, Gwynedd, Wales",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-12-04",
   "hasWikiImage": true,
@@ -302354,12 +302405,13 @@
   "evidence": null,
   "checkedAt": "2026-10-02",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-08",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-08T07:31:50.421Z",
-  "pid": "sn-hwcjmbpoo"
+  "lastEvidence": "2026-12-08",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-08T11:54:39.792Z",
+  "pid": "sn-hwcjmbpoo",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q85750288": {
   "id": "wd:Q85750288",
