@@ -1,11 +1,11 @@
 {
- "at": "2026-12-07T10:14:47.739Z",
+ "at": "2026-12-08T10:14:16.040Z",
  "ok": true,
- "decisions": 1,
+ "decisions": 0,
  "accepted": 0,
  "needs_review": 0,
  "no_evidence": 0,
- "duplicate": 1,
+ "duplicate": 0,
  "rejected": 0,
  "withoutPack": 0
 }

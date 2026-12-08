@@ -58464,7 +58464,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-nyigrl5o0"
+  "pid": "sn-nyigrl5o0",
+  "siteSearchAt": "2026-12-08",
+  "siteSearch": "none"
  },
  "osm:node/1978840004": {
   "id": "osm:node/1978840004",
@@ -61180,7 +61182,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-15ia6ywiz"
+  "pid": "sn-15ia6ywiz",
+  "siteSearchAt": "2026-12-08",
+  "siteSearch": "none"
  },
  "osm:node/2194479044": {
   "id": "osm:node/2194479044",
@@ -67052,7 +67056,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-gsqda6dkq"
+  "pid": "sn-gsqda6dkq",
+  "siteSearchAt": "2026-12-08",
+  "siteSearch": "none"
  },
  "osm:node/2611007377": {
   "id": "osm:node/2611007377",
@@ -69666,7 +69672,7 @@
   ],
   "lat": -18.7308072,
   "lng": 17.0476316,
-  "website": null,
+  "website": "https://onguma.com/onguma-bush-camp/",
   "wikidata": null,
   "country": "Namibia",
   "city": "Oshikoto",
@@ -69685,7 +69691,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-m0de7myl5"
+  "pid": "sn-m0de7myl5",
+  "siteSearchAt": "2026-12-08",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/278937352": {
   "id": "osm:node/278937352",
@@ -74385,7 +74394,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-bfg6cyey5"
+  "pid": "sn-bfg6cyey5",
+  "siteSearchAt": "2026-12-08",
+  "siteSearch": "none"
  },
  "osm:node/3060533100": {
   "id": "osm:node/3060533100",
@@ -75599,7 +75610,7 @@
   ],
   "lat": -19.4052848,
   "lng": 15.9106051,
-  "website": null,
+  "website": "https://gondwana-collection.com/accommodation/etosha-safari-lodge",
   "wikidata": null,
   "country": "Namibia",
   "city": "Kunene Region",
@@ -75618,7 +75629,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-bag9njkym"
+  "pid": "sn-bag9njkym",
+  "siteSearchAt": "2026-12-08",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/3129302636": {
   "id": "osm:node/3129302636",
@@ -75905,7 +75919,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-tfstx4jy8"
+  "pid": "sn-tfstx4jy8",
+  "siteSearchAt": "2026-12-08",
+  "siteSearch": "none"
  },
  "osm:node/3143549746": {
   "id": "osm:node/3143549746",
@@ -76214,7 +76230,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-t6d5h6x7w"
+  "pid": "sn-t6d5h6x7w",
+  "siteSearchAt": "2026-12-08",
+  "siteSearch": "none"
  },
  "osm:node/3149220750": {
   "id": "osm:node/3149220750",
@@ -76329,7 +76347,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-3i7isqbb0"
+  "pid": "sn-3i7isqbb0",
+  "siteSearchAt": "2026-12-08",
+  "siteSearch": "none"
  },
  "osm:node/3152944886": {
   "id": "osm:node/3152944886",
@@ -76358,7 +76378,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-34ztiocee"
+  "pid": "sn-34ztiocee",
+  "siteSearchAt": "2026-12-08",
+  "siteSearch": "none"
  },
  "osm:node/3155747903": {
   "id": "osm:node/3155747903",
@@ -76453,7 +76475,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-5chygi75q"
+  "pid": "sn-5chygi75q",
+  "siteSearchAt": "2026-12-08",
+  "siteSearch": "none"
  },
  "osm:node/316024765": {
   "id": "osm:node/316024765",
@@ -77139,7 +77163,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-7ed90wqhn"
+  "pid": "sn-7ed90wqhn",
+  "siteSearchAt": "2026-12-08",
+  "siteSearch": "none"
  },
  "osm:node/3189902154": {
   "id": "osm:node/3189902154",
@@ -79717,7 +79743,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-er7bicumv"
+  "pid": "sn-er7bicumv",
+  "siteSearchAt": "2026-12-08",
+  "siteSearch": "none"
  },
  "osm:node/3276132959": {
   "id": "osm:node/3276132959",
@@ -89552,7 +89580,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-oy8defe8o"
+  "pid": "sn-oy8defe8o",
+  "siteSearchAt": "2026-12-08",
+  "siteSearch": "none"
  },
  "osm:node/3953835151": {
   "id": "osm:node/3953835151",
@@ -117880,7 +117910,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-5pgaav3or"
+  "pid": "sn-5pgaav3or",
+  "siteSearchAt": "2026-12-08",
+  "siteSearch": "none"
  },
  "osm:node/5318280859": {
   "id": "osm:node/5318280859",
@@ -117942,7 +117974,7 @@
   ],
   "lat": -18.7136939,
   "lng": 17.0461183,
-  "website": null,
+  "website": "https://onguma.com/onguma-tented-camp/",
   "wikidata": null,
   "country": "Namibia",
   "city": "Oshikoto",
@@ -117961,7 +117993,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-qtwh905pe"
+  "pid": "sn-qtwh905pe",
+  "siteSearchAt": "2026-12-08",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/5323301613": {
   "id": "osm:node/5323301613",
@@ -118643,7 +118678,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-1zvvti1jj"
+  "pid": "sn-1zvvti1jj",
+  "siteSearchAt": "2026-12-08",
+  "siteSearch": "none"
  },
  "osm:node/5349427408": {
   "id": "osm:node/5349427408",
@@ -118672,7 +118709,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-mvkalprko"
+  "pid": "sn-mvkalprko",
+  "siteSearchAt": "2026-12-08",
+  "siteSearch": "none"
  },
  "osm:node/5349427409": {
   "id": "osm:node/5349427409",
@@ -118701,7 +118740,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-xerpsaume"
+  "pid": "sn-xerpsaume",
+  "siteSearchAt": "2026-12-08",
+  "siteSearch": "none"
  },
  "osm:node/535076081": {
   "id": "osm:node/535076081",
@@ -121956,7 +121997,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-69snay7xr"
+  "pid": "sn-69snay7xr",
+  "siteSearchAt": "2026-12-08",
+  "siteSearch": "none"
  },
  "osm:node/5516979823": {
   "id": "osm:node/5516979823",

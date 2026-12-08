@@ -1,0 +1,22 @@
+[
+  { "id": "osm:node/1977875206", "url": null, "title": null, "why": "Only third-party listings and social links found; no own domain reached." },
+  { "id": "osm:node/2188778782", "url": null, "title": null, "why": "Only a Portfolio Collection listing for a differently named property; no official site." },
+  { "id": "osm:node/2610755724", "url": null, "title": null, "why": "mahangu.com.na appears only in third-party directories that say the data is unverified; the site itself was not reached." },
+  { "id": "osm:node/278854548", "url": "https://onguma.com/onguma-bush-camp/", "title": "onguma bush camp", "why": "Operator's own Onguma site has a page for this camp, and the path names the property." },
+  { "id": "osm:node/3059864217", "url": null, "title": null, "why": "Only booking sites and directories for Suricate Kalahari Tented Lodge; no official site confirmed." },
+  { "id": "osm:node/312396816", "url": "https://gondwana-collection.com/accommodation/etosha-safari-lodge", "title": "ETOSHA SAFARI LODGE", "why": "Gondwana Collection operator site has a page for this lodge near Andersson Gate in Etosha." },
+  { "id": "osm:node/3142134360", "url": null, "title": null, "why": "Only directory listings, which say the camp is closed; no official site." },
+  { "id": "osm:node/3147873941", "url": null, "title": null, "why": "Only a Portfolio Collection listing and travel-site pages under other names; no official site." },
+  { "id": "osm:node/3150301792", "url": null, "title": null, "why": "Only a Portfolio Collection listing for Gelbingen Lodge and Safaris; not an own site." },
+  { "id": "osm:node/3152944886", "url": null, "title": null, "why": "ndhovu.com appears only in a fact sheet and was not reached; no own site confirmed." },
+  { "id": "osm:node/3159459557", "url": null, "title": null, "why": "No result mentions Safaristop; only Hardap Camp under Namibia Wildlife Resorts." },
+  { "id": "osm:node/3177815826", "url": null, "title": null, "why": "Only third-party listings, one marked as closed; no official site." },
+  { "id": "osm:node/3273740329", "url": null, "title": null, "why": "No result matches the Garooab name; Treesleeper Camp listings are not the own site." },
+  { "id": "osm:node/3953833757", "url": null, "title": null, "why": "omatozu.com appears only in third-party listings and was not reached; no own site confirmed." },
+  { "id": "osm:node/5316588155", "url": null, "title": null, "why": "Only pitchup and directory listings; no official site." },
+  { "id": "osm:node/5322498313", "url": "https://onguma.com/onguma-tented-camp/", "title": "Tented Camp", "why": "Operator's own Onguma site has a page for this tented camp, and the path names the property." },
+  { "id": "osm:node/5349350300", "url": null, "title": null, "why": "Only Portfolio Collection and hunting-lodge listings; no own site." },
+  { "id": "osm:node/5349427408", "url": null, "title": null, "why": "Only a Portfolio Collection listing for Alpec Bushcamp & Gamepark; not an own site." },
+  { "id": "osm:node/5349427409", "url": null, "title": null, "why": "Same camp as the other Alpec entry; only the Portfolio Collection listing was found." },
+  { "id": "osm:node/5515605688", "url": null, "title": null, "why": "Only third-party travel sellers; no official site found." }
+]
