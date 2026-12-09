@@ -2,17 +2,15 @@
 
 # Otel hattı durumu
 
-Güncelleme: 2026-12-08T11:55:40.246Z. Kuyrukta 8614 aday. Sitede yayında 202 otel, 37 taslak (239 dosya).
+Güncelleme: 2026-12-09T12:59:06.014Z. Kuyrukta 8615 aday. Sitede yayında 202 otel, 37 taslak (239 dosya).
 
 ## Dikkat
 
-- ⚠️ "discover" aşaması son çalışmasında hata verdi: {"at":"2026-12-08T11:54:33.617Z","ok":false,"categories":["safari-lodges","overwater-bungalows"],"added":0,"total":8614,"noAnswerFromOverpass":["safari-lodges","overwater-bungalows"]}
-- ⚠️ Onay kuyruğunda 512 otel bekliyor ve son karar 2026-11-17 tarihli. Hattın geri kalanı bu kararları bekliyor.
-- ⚠️ Kısa liste eski (2026-W49); classifier rutini bu hafta yenisini yapmadı.
+- ⚠️ Onay kuyruğunda 514 otel bekliyor ve son karar 2026-11-17 tarihli. Hattın geri kalanı bu kararları bekliyor.
 
-## Bu haftanın kısa listesi (2026-W49): 40 otel
+## Bu haftanın kısa listesi (2026-W50): 40 otel
 
-Onaylamak istediğiniz numaraları tek mesajda yazın, ör. "1 3 5-9". Listede olup seçmedikleriniz kuyrukta kalır. Onay sayfasının en üstündeki kutuya da yazabilirsiniz. Liste 2026-12-03 tarihinde onay bekleyen 487 aday arasından sıralandı; onaylanan: 0.
+Onaylamak istediğiniz numaraları tek mesajda yazın, ör. "1 3 5-9". Listede olup seçmedikleriniz kuyrukta kalır. Onay sayfasının en üstündeki kutuya da yazabilirsiniz. Liste 2026-12-09 tarihinde onay bekleyen 490 aday arasından sıralandı; onaylanan: 0.
 
 | # | Otel | Yer | Kategori | Niş özelliği | Kaynak | Komisyonlu bağlantı | Durum |
 |---|---|---|---|---|---|---|---|
@@ -61,16 +59,16 @@ Onaylamak istediğiniz numaraları tek mesajda yazın, ör. "1 3 5-9". Listede o
 
 | Aşama | Aday | Not |
 |---|---|---|
-| Resmi sitesi bilinmiyor (site bulucu sırasında) | 4217 | aranan: 463, bulunan: 32 |
+| Resmi sitesi bilinmiyor (site bulucu sırasında) | 4217 | aranan: 483, bulunan: 33 |
 | Sitesi var, kanıt indirilecek (gece işi) | 0 |  |
-| Site okunamadı, 30 günde bir yeniden denenir (3 denemede elenir) | 756 | neden kaydedilmemiş (eski kayıt): 228; no website known: 164; website fetch failed: bağlantı yok: 158; website fetch failed: 403: 72 |
-| Kanıtı hazır, sınıflandırıcıyı bekliyor | 3 |  |
-| **Sizin kararınızı bekliyor (onay kuyruğu)** | 512 | araştırma istenen: 0; son kararınız: 2026-11-17 |
+| Site okunamadı, 30 günde bir yeniden denenir (3 denemede elenir) | 702 | neden kaydedilmemiş (eski kayıt): 173; no website known: 164; website fetch failed: bağlantı yok: 159; website fetch failed: 403: 72 |
+| Kanıtı hazır, sınıflandırıcıyı bekliyor | 1 |  |
+| **Sizin kararınızı bekliyor (onay kuyruğu)** | 514 | araştırma istenen: 0; son kararınız: 2026-11-17 |
 | Onaylı, yazarı bekliyor | 0 |  |
 | Onaylı ama yazılamadı (kanıt yetersiz) | 5 | yeni kanıt bekleyen: 0 |
 | Taslak sayfası hazır, "yayınla" bekliyor | 6 |  |
 | Yayında (bu hattan) | 129 |  |
-| Elendi / tekrar | 2986 |  |
+| Elendi / tekrar | 3041 |  |
 
 ## Yazılamayanlar
 
@@ -84,9 +82,9 @@ Onaylamak istediğiniz numaraları tek mesajda yazın, ör. "1 3 5-9". Listede o
 
 ## Otomatik ön eleme ve tekrarlar
 
-- Ön eleme (son çalışma 2026-12-08): elenen 0, araştırmaya gönderilen 0, kuyrukta kalan 0. Elenenlerin tek cümlelik nedeni onay sayfasında "Reddettiklerim" sekmesinde; isterseniz oradan yine onaylayabilirsiniz.
+- Ön eleme (son çalışma 2026-12-09): elenen 0, araştırmaya gönderilen 0, kuyrukta kalan 0. Elenenlerin tek cümlelik nedeni onay sayfasında "Reddettiklerim" sekmesinde; isterseniz oradan yine onaylayabilirsiniz.
 - Ön elemeyle toplam elenen: 1; araştırması süren: 0.
-- Tekrar kayıtlar (son çalışma 2026-12-08): bu çalışmada 2 bulundu (onay kuyruğundan 0); onay kuyruğunda olası tekrar 15. Liste: [DUPLICATES.md](DUPLICATES.md).
+- Tekrar kayıtlar (son çalışma 2026-12-09): bu çalışmada 0 bulundu (onay kuyruğundan 0); onay kuyruğunda olası tekrar 14. Liste: [DUPLICATES.md](DUPLICATES.md).
 
 ## Aylık yeniden kontrol (yayındaki oteller)
 
@@ -107,22 +105,22 @@ Son kontrol: 2026-11-17. 202 otel: sitesi açılan 194, açılmayan 8, resmi sit
 
 | Aşama | Zaman (UTC) | Sonuç |
 |---|---|---|
-| deploy | 2026-12-08 11:55 | state: live, live: 8401ca2, expected: 14fb337, ageMin: 29723 |
-| evidence | 2026-12-08 11:55 | asked: 39, packs: 3, nothingReadable: 36, errors: 0, requeuedLostPacks: 0, reasons: {"no website known":22,"website fetch failed: no connection":7,"website fetch failed: 403":3,"website fetch failed: 404":3,"website fetch failed: 409":1} |
-| prescreen | 2026-12-08 11:54 | reject: 0, research: 0, keep: 0, rules: {}, ownerTouched: 2, alreadyScreened: 510 |
-| dedupe | 2026-12-08 11:54 | properties: 8544, groupsWithSeveralRecords: 397, newIds: 0, idsMerged: 2, largeGroupsSkipped: 5, duplicates: 2, inReviewQueue: 0, ofPage: 0, ofCandidate: 2, byReason: {"same official domain":2}, alreadyHasPage: 0, possibleInReviewQueue: 15 |
-| verify | 2026-12-08 11:54 | checked: 0, stillNew: 0 |
-| discover | 2026-12-08 11:54 | ❌ categories: ["safari-lodges","overwater-bungalows"], added: 0, total: 8614, noAnswerFromOverpass: ["safari-lodges","overwater-bungalows"] |
-| apply | 2026-12-08 11:54 | applied: {"needs_review":73,"accepted":13,"rejected":6}, pruned: 1, unreadablePacks: 0 |
-| sites | 2026-12-08 10:15 | found: 3, none: 17, refused: 0 |
-| sites-todo | 2026-12-08 10:14 | withoutWebsite: 3807, taken: 20 |
-| review | 2026-12-08 10:14 | newDocs: 0, updates: 6, onPage: 743, exportGiven: true |
-| check | 2026-12-08 10:14 | decisions: 0, accepted: 0, needs_review: 0, no_evidence: 0, duplicate: 0, rejected: 0, withoutPack: 0 |
-| batches | 2026-12-08 10:14 | needDecision: 0, taken: 0, batches: 0, unreadablePacks: 0 |
-| reviews | 2026-12-08 10:14 | documents: 743, changed: {"rejected":2}, unreadable: 0 |
-| shortlist | 2026-12-06 10:15 | week: 2026-W49, items: 40, waiting: 487, approved: 0, withoutTurkish: 0, expediaConfirmed: 26 |
+| deploy | 2026-12-09 12:59 | state: live, live: 8401ca2, expected: 14fb337, ageMin: 31226 |
+| evidence | 2026-12-09 12:59 | asked: 56, packs: 1, nothingReadable: 55, errors: 0, requeuedLostPacks: 0, reasons: {"no website known":24,"website fetch failed: no connection":24,"website fetch failed: 403":5,"robots.txt disallows fetching":1,"website fetch failed: 409":1} |
+| prescreen | 2026-12-09 12:58 | reject: 0, research: 0, keep: 0, rules: {}, ownerTouched: 2, alreadyScreened: 512 |
+| dedupe | 2026-12-09 12:58 | properties: 8545, groupsWithSeveralRecords: 397, newIds: 1, idsMerged: 0, largeGroupsSkipped: 5, duplicates: 0, inReviewQueue: 0, ofPage: 0, ofCandidate: 0, byReason: {}, alreadyHasPage: 0, possibleInReviewQueue: 14 |
+| verify | 2026-12-09 12:58 | checked: 1, stillNew: 0 |
+| discover | 2026-12-09 12:58 | categories: ["lighthouse-hotels","train-hotels"], added: 1, total: 8615 |
+| apply | 2026-12-09 12:53 | applied: {"needs_review":73,"accepted":13,"rejected":6}, pruned: 1, unreadablePacks: 0 |
+| shortlist | 2026-12-09 10:17 | week: 2026-W50, items: 40, waiting: 490, approved: 0, withoutTurkish: 0, expediaConfirmed: 26 |
+| expedia-todo | 2026-12-09 10:16 | todo: 1 |
+| sites | 2026-12-09 10:16 | found: 1, none: 18, refused: 1, refusedUrls: ["Mount Kenya Safari Club: https://fairmont.com/en/hotels/nanyuki/fairmont-mount-kenya-safari-club/location-contact.html"] |
+| sites-todo | 2026-12-09 10:15 | withoutWebsite: 3787, taken: 20 |
+| review | 2026-12-09 10:15 | newDocs: 2, updates: 6, onPage: 743, exportGiven: true |
+| check | 2026-12-09 10:15 | decisions: 3, accepted: 2, needs_review: 0, no_evidence: 0, duplicate: 0, rejected: 1, withoutPack: 0 |
+| batches | 2026-12-09 10:14 | needDecision: 3, taken: 3, batches: 1, unreadablePacks: 0 |
+| reviews | 2026-12-09 10:13 | documents: 743, changed: {"rejected":2}, unreadable: 0 |
 | expedia | 2026-12-03 10:16 | confirmed: 1, not_found: 0, unconfirmed: 19, unknownId: 0, records: 80 |
-| expedia-todo | 2026-12-03 10:15 | todo: 20 |
 | recheck | 2026-11-17 20:08 | hotels: 202, siteOk: 194, siteDown: 8, noSite: 0, saysClosed: 0, parked: 0, expediaValid: 103, expediaInvalid: 0, expediaStale: 0, problems: 8 |
 | writer | 2026-11-17 12:05 | last: published Treehouse Holiday |
 | publish | 2026-11-17 12:05 | published: ["ostsee-baumhaushotel-germany","baumhaushotel-solling-germany"] |
@@ -134,14 +132,14 @@ Son kontrol: 2026-11-17. 202 otel: sitesi açılan 194, açılmayan 8, resmi sit
 | treehouse-hotels | 0 | 0 | 206 | 27 | 0 | 0 | 2 | 11 | 189 | 14 |
 | cave-hotels | 0 | 0 | 494 | 23 | 0 | 0 | 0 | 20 | 206 | 34 |
 | underwater-rooms | 0 | 0 | 6 | 0 | 0 | 0 | 0 | 0 | 4 | 3 |
-| castle-hotels | 0 | 3 | 707 | 214 | 0 | 4 | 3 | 49 | 662 | 30 |
+| castle-hotels | 0 | 3 | 689 | 214 | 0 | 4 | 3 | 49 | 680 | 30 |
 | floating-hotels | 0 | 0 | 68 | 18 | 0 | 0 | 0 | 4 | 16 | 12 |
 | bubble-hotels | 0 | 0 | 210 | 4 | 0 | 0 | 0 | 5 | 355 | 5 |
 | cliffside-hotels | 0 | 0 | 372 | 14 | 0 | 0 | 0 | 2 | 139 | 15 |
 | desert-camps | 0 | 0 | 237 | 9 | 0 | 1 | 1 | 7 | 46 | 7 |
 | jungle-lodges | 0 | 0 | 825 | 65 | 0 | 0 | 0 | 4 | 155 | 27 |
 | ice-hotels | 0 | 0 | 92 | 5 | 0 | 0 | 0 | 2 | 69 | 22 |
-| safari-lodges | 0 | 1 | 832 | 110 | 0 | 0 | 0 | 3 | 107 | 85 |
+| safari-lodges | 0 | 1 | 793 | 112 | 0 | 0 | 0 | 3 | 144 | 85 |
 | overwater-bungalows | 0 | 0 | 39 | 0 | 0 | 0 | 0 | 3 | 2 | 35 |
 | lighthouse-hotels | 0 | 0 | 425 | 13 | 0 | 0 | 0 | 11 | 539 | 9 |
-| train-hotels | 0 | 0 | 459 | 10 | 0 | 0 | 0 | 8 | 158 | 41 |
+| train-hotels | 0 | 0 | 460 | 10 | 0 | 0 | 0 | 8 | 158 | 41 |

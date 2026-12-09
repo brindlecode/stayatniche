@@ -1,14 +1,10 @@
 {
- "at": "2026-12-08T11:54:33.617Z",
- "ok": false,
+ "at": "2026-12-09T12:58:10.303Z",
+ "ok": true,
  "categories": [
-  "safari-lodges",
-  "overwater-bungalows"
+  "lighthouse-hotels",
+  "train-hotels"
  ],
- "added": 0,
- "total": 8614,
- "noAnswerFromOverpass": [
-  "safari-lodges",
-  "overwater-bungalows"
- ]
+ "added": 1,
+ "total": 8615
 }
