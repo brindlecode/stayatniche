@@ -1,0 +1,164 @@
+[
+  {
+    "id": "osm:node/13033435801",
+    "is_lodging": true,
+    "operating_status": "open",
+    "category": "safari-lodges",
+    "also_fits": [],
+    "niche_scope": "whole_property",
+    "niche_unit_count": null,
+    "niche_feature": "Lodge on a 7,300 ha private savannah reserve near Windhoek, with guided open-vehicle game drives",
+    "category_quote": "Join us on a guided drive in an open vehicle through the riverine area of Okapuka.",
+    "confidence": 0.9,
+    "red_flags": [],
+    "other_niche_type": null,
+    "official_name": "Okapuka Safari Lodge",
+    "property_type": "lodge",
+    "address": "30 km north of Windhoek on A1, Khomas Region, Namibia",
+    "room_count": {
+      "value": 21,
+      "quote": "Okapuka Safari Lodge: 21 rooms | 4 standard double rooms, 16 twin rooms"
+    },
+    "amenities": [
+      {
+        "text": "Restaurant",
+        "quote": "Relax on the restaurant terrace with culinary delights or a drink"
+      },
+      {
+        "text": "Swimming pools (2, cold water)",
+        "quote": "2 cold water swimming pools"
+      },
+      {
+        "text": "Air conditioning, en-suite bathrooms, veranda",
+        "quote": "The rooms are comfortably equipped with a queen size bed, en suite bathroom and air-conditioning."
+      }
+    ],
+    "highlights": [
+      {
+        "text": "Game drives in open vehicles; sunrise and sunset drives offered",
+        "quote": "Join us on a guided drive in an open vehicle through the riverine area of Okapuka."
+      },
+      {
+        "text": "Lodge set in 7,300 ha of savannah",
+        "quote": "Surrounded by a 7300 ha living escape of prime African savannah"
+      },
+      {
+        "text": "Wildlife sightings described on drives",
+        "quote": "you are almost guaranteed sightings of all indigenous antelope species, giraffe, ostriches and, most importantly, white rhino"
+      }
+    ],
+    "season": null,
+    "check_in": null,
+    "check_out": null,
+    "access": {
+      "text": "Booking confirmation required to enter the lodge, including for day visitors",
+      "quote": "Please note: Access to Okapuka only with booking confirmation; this also applies to day visitors"
+    },
+    "audience": "family_friendly",
+    "best_for": ["wildlife viewing near Windhoek"],
+    "reason": "Private savannah reserve lodge near Windhoek offering guided open-vehicle game drives, which fits safari-lodges; is_lodging confirmed by room offer."
+  },
+  {
+    "id": "osm:node/278854548",
+    "is_lodging": true,
+    "operating_status": "open",
+    "category": "safari-lodges",
+    "also_fits": [],
+    "niche_scope": "whole_property",
+    "niche_unit_count": null,
+    "niche_feature": "Family camp inside the private Onguma Nature Reserve bordering Etosha, with private game drives on the reserve",
+    "category_quote": "The full range of Onguma activities is available to Bush Camp guests, including private game drives on the reserve",
+    "confidence": 0.9,
+    "red_flags": [],
+    "other_niche_type": null,
+    "official_name": "Onguma Bush Camp",
+    "property_type": "camp",
+    "address": "Bordering Etosha National Park, Tsumeb, Namibia",
+    "room_count": {
+      "value": 18,
+      "quote": "Eighteen rooms, including loft and family configurations, sit within a largely fenced environment"
+    },
+    "amenities": [
+      {
+        "text": "Swimming pool",
+        "quote": "The lounge, treetop hide, and pool deck all look directly out over the water"
+      },
+      {
+        "text": "Spa",
+        "quote": "Back at camp for a swim, hot tub, or spa treatment before a late lunch."
+      },
+      {
+        "text": "Private bush dinners",
+        "quote": "Private bush dinners can be arranged for groups of two to seven guests"
+      }
+    ],
+    "highlights": [
+      {
+        "text": "Treetop hide overlooking the waterhole",
+        "quote": "Treetop hide overlooking the waterhole"
+      },
+      {
+        "text": "Child-friendly reserve camp with Young Explorers walking programme for children",
+        "quote": "the home of the Young Explorers programme, an interpretive walking experience designed specifically for children"
+      },
+      {
+        "text": "Private airstrip on site",
+        "quote": "Transfers: Private airstrip on site."
+      }
+    ],
+    "season": {
+      "text": "Best time for a safari is April to September, per the reserve FAQ",
+      "quote": "The best time for a Namibian safari is between April and September"
+    },
+    "check_in": null,
+    "check_out": null,
+    "access": {
+      "text": "About five and a half hours' drive from Windhoek, mostly tarred road",
+      "quote": "The drive is approximately five and a half hours, almost entirely on good tarred road"
+    },
+    "audience": "family_friendly",
+    "best_for": ["families", "game drives"],
+    "reason": "Family camp inside a private nature reserve that offers private game drives, which fits safari-lodges; the site describes the reserve and its rooms."
+  },
+  {
+    "id": "osm:way/1152336528",
+    "is_lodging": true,
+    "operating_status": "open",
+    "category": null,
+    "also_fits": [],
+    "niche_scope": "name_only",
+    "niche_unit_count": null,
+    "niche_feature": null,
+    "category_quote": null,
+    "confidence": 0.4,
+    "red_flags": ["theme_only"],
+    "other_niche_type": null,
+    "official_name": "Africa Safari Arusha",
+    "property_type": "hotel",
+    "address": "Arusha, Tanzania",
+    "room_count": null,
+    "amenities": [
+      {
+        "text": "Swimming pool and lush gardens",
+        "quote": "a peaceful lodge with lush gardens, a swimming pool and comfortable rooms"
+      }
+    ],
+    "highlights": [
+      {
+        "text": "Start or end point for a safari",
+        "quote": "Perfect start or end point for your safari"
+      },
+      {
+        "text": "Easy access to the northern safari circuit",
+        "quote": "Easy access to northern safari circuit"
+      }
+    ],
+    "season": null,
+    "check_in": null,
+    "check_out": null,
+    "access": null,
+    "audience": "unknown",
+    "best_for": [],
+    "reason": "Ordinary lodge-style hotel in Arusha town, not inside a reserve and with no game drives stated, so the safari-lodges fit rests only on the name; the pages are the Beach Safari operator site listing this property."
+  }
+]

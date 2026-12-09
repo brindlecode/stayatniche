@@ -1,7 +1,10 @@
 {
- "at": "2026-12-08T10:15:30.876Z",
+ "at": "2026-12-09T10:16:41.043Z",
  "ok": true,
- "found": 3,
- "none": 17,
- "refused": 0
+ "found": 1,
+ "none": 18,
+ "refused": 1,
+ "refusedUrls": [
+  "Mount Kenya Safari Club: https://fairmont.com/en/hotels/nanyuki/fairmont-mount-kenya-safari-club/location-contact.html"
+ ]
 }

@@ -5092,7 +5092,7 @@
    "stars": "5"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-11-12",
   "region": null,
@@ -8146,7 +8146,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-j2tiwmy6e"
+  "pid": "sn-j2tiwmy6e",
+  "siteSearchAt": "2026-12-09",
+  "siteSearch": "none"
  },
  "osm:node/10957047956": {
   "id": "osm:node/10957047956",
@@ -18762,7 +18764,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-crst79gwm"
+  "pid": "sn-crst79gwm",
+  "siteSearchAt": "2026-12-09",
+  "siteSearch": "none"
  },
  "osm:node/12043379624": {
   "id": "osm:node/12043379624",
@@ -28843,7 +28847,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-8qfirpbeu"
+  "pid": "sn-8qfirpbeu",
+  "siteSearchAt": "2026-12-09",
+  "siteSearch": "none"
  },
  "osm:node/12889182752": {
   "id": "osm:node/12889182752",
@@ -31010,7 +31016,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "classified",
   "firstSeen": "2026-10-06",
   "lastSeen": "2026-11-24",
   "region": "Khomas",
@@ -31025,7 +31031,25 @@
   "siteSearchAt": "2026-12-07",
   "websiteSource": "search",
   "siteSearch": "found",
-  "lastEvidence": "2026-12-08"
+  "lastEvidence": "2026-12-08",
+  "haiku": {
+   "verdict": "accepted",
+   "category": "safari-lodges",
+   "scope": "whole_property",
+   "confidence": 0.9,
+   "feature": "Lodge on a 7,300 ha private savannah reserve near Windhoek, with guided open-vehicle game drives",
+   "reason": "Private savannah reserve lodge near Windhoek offering guided open-vehicle game drives, which fits safari-lodges; is_lodging confirmed by room offer.",
+   "file": "data/pipeline/decisions/2026-12-09/checked.json",
+   "decidedAt": "2026-12-09",
+   "evidenceAt": "2026-12-08T11:54:49.554Z"
+  },
+  "prescreen": {
+   "action": "keep",
+   "rule": "pass",
+   "at": "2026-12-09T10:15:21.443Z",
+   "file": "data/pipeline/decisions/2026-12-09/checked.json",
+   "evidenceAt": "2026-12-08T11:54:49.554Z"
+  }
  },
  "osm:node/13037244146": {
   "id": "osm:node/13037244146",
@@ -34732,7 +34756,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-nyj7fe2zj"
+  "pid": "sn-nyj7fe2zj",
+  "siteSearchAt": "2026-12-09",
+  "siteSearch": "none"
  },
  "osm:node/13304578779": {
   "id": "osm:node/13304578779",
@@ -35159,7 +35185,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-rz3s7ztad"
+  "pid": "sn-rz3s7ztad",
+  "siteSearchAt": "2026-12-09",
+  "siteSearch": "none"
  },
  "osm:node/1333675531": {
   "id": "osm:node/1333675531",
@@ -35324,7 +35352,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-mqg3c8jqb"
+  "pid": "sn-mqg3c8jqb",
+  "siteSearchAt": "2026-12-09",
+  "siteSearch": "none"
  },
  "osm:node/13348192798": {
   "id": "osm:node/13348192798",
@@ -36420,7 +36450,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-14kx3mn2m"
+  "pid": "sn-14kx3mn2m",
+  "siteSearchAt": "2026-12-09",
+  "siteSearch": "none"
  },
  "osm:node/13403977201": {
   "id": "osm:node/13403977201",
@@ -37143,7 +37175,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-gog0s6oyq"
+  "pid": "sn-gog0s6oyq",
+  "siteSearchAt": "2026-12-09",
+  "siteSearch": "none"
  },
  "osm:node/13438333001": {
   "id": "osm:node/13438333001",
@@ -37201,7 +37235,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ckqbp6bm0"
+  "pid": "sn-ckqbp6bm0",
+  "siteSearchAt": "2026-12-09",
+  "siteSearch": "none"
  },
  "osm:node/13440817213": {
   "id": "osm:node/13440817213",
@@ -44492,7 +44528,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-bxbyph5gy"
+  "pid": "sn-bxbyph5gy",
+  "siteSearchAt": "2026-12-09",
+  "siteSearch": "none"
  },
  "osm:node/14015089513": {
   "id": "osm:node/14015089513",
@@ -50898,7 +50936,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-naneo4xou"
+  "pid": "sn-naneo4xou",
+  "siteSearchAt": "2026-12-09",
+  "siteSearch": "none"
  },
  "osm:node/1459895115": {
   "id": "osm:node/1459895115",
@@ -51048,7 +51088,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-vfhf7cjl1"
+  "pid": "sn-vfhf7cjl1",
+  "siteSearchAt": "2026-12-09",
+  "siteSearch": "refused"
  },
  "osm:node/1490233468": {
   "id": "osm:node/1490233468",
@@ -63228,7 +63270,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ywwodwzbo"
+  "pid": "sn-ywwodwzbo",
+  "siteSearchAt": "2026-12-09",
+  "siteSearch": "none"
  },
  "osm:node/2378179065": {
   "id": "osm:node/2378179065",
@@ -65171,7 +65215,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-7pdl3zge9"
+  "pid": "sn-7pdl3zge9",
+  "siteSearchAt": "2026-12-09",
+  "siteSearch": "none"
  },
  "osm:node/2491860595": {
   "id": "osm:node/2491860595",
@@ -69685,7 +69731,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "classified",
   "firstSeen": "2026-10-06",
   "lastSeen": "2026-11-24",
   "region": "Oshikoto",
@@ -69700,7 +69746,25 @@
   "siteSearchAt": "2026-12-08",
   "websiteSource": "search",
   "siteSearch": "found",
-  "lastEvidence": "2026-12-08"
+  "lastEvidence": "2026-12-08",
+  "haiku": {
+   "verdict": "accepted",
+   "category": "safari-lodges",
+   "scope": "whole_property",
+   "confidence": 0.9,
+   "feature": "Family camp inside the private Onguma Nature Reserve bordering Etosha, with private game drives on the reserve",
+   "reason": "Family camp inside a private nature reserve that offers private game drives, which fits safari-lodges; the site describes the reserve and its rooms.",
+   "file": "data/pipeline/decisions/2026-12-09/checked.json",
+   "decidedAt": "2026-12-09",
+   "evidenceAt": "2026-12-08T11:54:51.545Z"
+  },
+  "prescreen": {
+   "action": "keep",
+   "rule": "pass",
+   "at": "2026-12-09T10:15:21.443Z",
+   "file": "data/pipeline/decisions/2026-12-09/checked.json",
+   "evidenceAt": "2026-12-08T11:54:51.545Z"
+  }
  },
  "osm:node/278937352": {
   "id": "osm:node/278937352",
@@ -135692,7 +135756,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-0832xmror"
+  "pid": "sn-0832xmror",
+  "siteSearchAt": "2026-12-09",
+  "siteSearch": "none"
  },
  "osm:node/6466398972": {
   "id": "osm:node/6466398972",
@@ -143561,7 +143627,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-6bhcqdsk8"
+  "pid": "sn-6bhcqdsk8",
+  "siteSearchAt": "2026-12-09",
+  "siteSearch": "none"
  },
  "osm:node/7086777677": {
   "id": "osm:node/7086777677",
@@ -159243,7 +159311,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-11-12",
   "region": "Kilifi County",
@@ -182929,7 +182997,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-06",
   "lastSeen": "2026-11-24",
   "region": "Arusha",
@@ -182938,13 +183006,24 @@
   "evidence": null,
   "checkedAt": "2026-10-09",
   "reasons": [
-   "no category evidence on official website"
+   "haiku: Ordinary lodge-style hotel in Arusha town, not inside a reserve and with no game drives stated, so the safari-lodges fit rests only on the name; the pages are the Beach Safari operator site listing this property."
   ],
   "pid": "sn-1o7dzua3h",
   "siteSearchAt": "2026-12-07",
   "websiteSource": "search",
   "siteSearch": "found",
-  "lastEvidence": "2026-12-08"
+  "lastEvidence": "2026-12-08",
+  "haiku": {
+   "verdict": "rejected",
+   "category": null,
+   "scope": "name_only",
+   "confidence": 0.4,
+   "feature": null,
+   "reason": "Ordinary lodge-style hotel in Arusha town, not inside a reserve and with no game drives stated, so the safari-lodges fit rests only on the name; the pages are the Beach Safari operator site listing this property.",
+   "file": "data/pipeline/decisions/2026-12-09/checked.json",
+   "decidedAt": "2026-12-09",
+   "evidenceAt": "2026-12-08T11:54:46.447Z"
+  }
  },
  "osm:way/1153637116": {
   "id": "osm:way/1153637116",
@@ -201351,7 +201430,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-squvue9nw"
+  "pid": "sn-squvue9nw",
+  "siteSearchAt": "2026-12-09",
+  "siteSearch": "none"
  },
  "osm:way/1482029222": {
   "id": "osm:way/1482029222",
@@ -218800,7 +218881,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-3pjpuv2bi"
+  "pid": "sn-3pjpuv2bi",
+  "siteSearchAt": "2026-12-09",
+  "siteSearch": "none"
  },
  "osm:way/227908254": {
   "id": "osm:way/227908254",
@@ -233020,7 +233103,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-kxsg50lkl"
+  "pid": "sn-kxsg50lkl",
+  "siteSearchAt": "2026-12-09",
+  "siteSearch": "none"
  },
  "osm:way/309969162": {
   "id": "osm:way/309969162",
@@ -249610,7 +249695,7 @@
   ],
   "lat": -22.7191519,
   "lng": 17.237732,
-  "website": null,
+  "website": "https://waldecknamibia.lodgify.com/",
   "wikidata": null,
   "country": "Namibia",
   "city": "Khomas",
@@ -249629,7 +249714,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-auvrv761a"
+  "pid": "sn-auvrv761a",
+  "siteSearchAt": "2026-12-09",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:way/432817487": {
   "id": "osm:way/432817487",

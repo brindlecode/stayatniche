@@ -1,0 +1,22 @@
+[
+  { "id": "osm:node/6466339321", "url": null, "title": null, "why": "Only third-party listings (LekkeSlaap, Pitchup, Expedia, Trip.com) came back for Gabus; no operator site." },
+  { "id": "osm:node/7086360718", "url": null, "title": null, "why": "Results were Portfolio Collection and other operator listings; no site for Mashi River Safaris itself." },
+  { "id": "osm:way/1481589516", "url": null, "title": null, "why": "Only a directory listing names campkwando.com; not verified as the Bush Camp's own page, so left empty." },
+  { "id": "osm:way/227735146", "url": null, "title": null, "why": "Only pitchup, Tripadvisor and Portfolio Collection listings; the Ngandu name change left no official domain." },
+  { "id": "osm:way/309962351", "url": null, "title": null, "why": "Only Namibweb and Portfolio Collection listings for Kleinbegin; no operator site found." },
+  { "id": "osm:way/432145900", "url": "https://waldecknamibia.lodgify.com/", "title": "waldecknamibia.lodgify.com", "why": "The lodge's own booking site on a domain naming the property (Waldeck Namibia, Khomas); the name Waldeck Safaris itself was not found, so this is a moderate-confidence match." },
+  { "id": "osm:node/10941467816", "url": null, "title": null, "why": "No official site for a restaurant by this name; only unrelated Nairobi restaurants and hotel dining pages came back." },
+  { "id": "osm:node/12042104569", "url": null, "title": null, "why": "africanspicesafaris.com is a tour operator's site, not the lodge's; no lodge-run domain found." },
+  { "id": "osm:node/12886726952", "url": null, "title": null, "why": "Only an Airbnb listing for Ndovu House and unrelated Voi lodges came back." },
+  { "id": "osm:node/13296110713", "url": null, "title": null, "why": "Only booking-platform listings and the tsavonationalparkkenya.com operator page; no lodge-run site." },
+  { "id": "osm:node/1333664945", "url": null, "title": null, "why": "manyattabackpackers.com appears only in a directory listing and was not verified against the property." },
+  { "id": "osm:node/13346574544", "url": null, "title": null, "why": "Results were Porini and Portfolio Collection conservancy pages; no site for a camp by this name." },
+  { "id": "osm:node/13399390859", "url": null, "title": null, "why": "Only Kalacha Camp (possibly closed) and tour operator pages came back; no site for this resort name." },
+  { "id": "osm:node/13437546294", "url": null, "title": null, "why": "No results mention Nongabolo; only other Laikipia camps came back." },
+  { "id": "osm:node/13439728902", "url": null, "title": null, "why": "Only Skyscanner, easyJet and Routard booking listings came back for Retosafarismara." },
+  { "id": "osm:node/1401341951", "url": null, "title": null, "why": "oldarpoimaracamp.co.ke appears only on a third-party listing and was not verified as the camp's own site." },
+  { "id": "osm:node/1451841312", "url": null, "title": null, "why": "Only Go2Africa, Expert Africa and other operator or booking pages came back for Mbweha; no camp-owned domain." },
+  { "id": "osm:node/1486116746", "url": "https://fairmont.com/en/hotels/nanyuki/fairmont-mount-kenya-safari-club/location-contact.html", "title": "location contact", "why": "Operator Fairmont's page for the Mount Kenya Safari Club in Nanyuki; the URL names the property, though the place is Nanyuki rather than Gakawa." },
+  { "id": "osm:node/2377016416", "url": null, "title": null, "why": "Only Cvent, Kenya Hotels Ltd and Airbnb listings came back for Alliance Safari Beach Hotel." },
+  { "id": "osm:node/2489054712", "url": null, "title": null, "why": "Only booking platforms and Kwezi Safaris tour pages came back; no camp-owned site." }
+]

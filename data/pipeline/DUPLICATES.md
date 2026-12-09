@@ -1,11 +1,9 @@
 # Tekrar kayıtlar
 
-Son çalışma: 2026-12-08. Bu çalışmada bulunan: 2 (onay kuyruğundan: 0). Kurallar: `pipeline/identity.mjs`.
+Son çalışma: 2026-12-09. Bu çalışmada bulunan: 0 (onay kuyruğundan: 0). Kurallar: `pipeline/identity.mjs`.
 
 | Kayıt | Durumu | Aynısı | Neden |
 |---|---|---|---|
-| Etosha Safari Lodge (`osm:node/312396816`) | weak | Etosha Safari Camp (`osm:node/1391363516`, classified) | same official domain |
-| Onguma Tented Camp (`osm:node/5322498313`) | weak | Onguma Bush Camp (`osm:node/278854548`, weak) | same official domain |
 
 ## Olası tekrarlar (onay kuyruğunda, değiştirilmedi)
 
@@ -25,6 +23,5 @@ Yalnızca 150 m yakınlık ve ortak bir isim kelimesi var; onay sayfasında uyar
 | Lighthouse Keeper's Cottage 2 (`osm:node/9659474033`) | Lighthouse Keeper's Cottage 1 (`osm:node/9659474034`, classified) | similar name nearby |
 | Lighthouse Keeper's Cottage 1 (`osm:node/9659474034`) | Lighthouse Keeper's Cottage 2 (`osm:node/9659474033`, classified) | similar name nearby |
 | Botel (`osm:way/171606064`) | Botel (`wd:Q111410345`, weak) | same generic name nearby |
-| Ruthin Castle Hotel (`osm:way/391470305`) | Ruthin Castle Hotel (`wd:Q17742385`, weak) | same generic name nearby |
 | Treetops Lodge (`osm:way/399219094`) | Treetops Lodge (`osm:node/9048281875`, weak) | same generic name nearby |
 | Arctic SnowHotel & Glass Igloos Reception (`osm:way/773578903`) | Arctic SnowHotel & Glass Igloos Rovaniemi (`osm:way/995440409`, weak) | within 150 m |

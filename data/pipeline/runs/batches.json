@@ -1,8 +1,8 @@
 {
- "at": "2026-12-08T10:14:13.203Z",
+ "at": "2026-12-09T10:14:07.831Z",
  "ok": true,
- "needDecision": 0,
- "taken": 0,
- "batches": 0,
+ "needDecision": 3,
+ "taken": 3,
+ "batches": 1,
  "unreadablePacks": 0
 }
