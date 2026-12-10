@@ -5092,7 +5092,7 @@
    "stars": "5"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-11-12",
   "region": null,
@@ -159371,7 +159371,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-11-12",
   "region": "Kilifi County",
@@ -249773,7 +249773,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "classified",
   "firstSeen": "2026-10-06",
   "lastSeen": "2026-11-24",
   "region": "Khomas",
@@ -249788,7 +249788,25 @@
   "siteSearchAt": "2026-12-09",
   "websiteSource": "search",
   "siteSearch": "found",
-  "lastEvidence": "2026-12-09"
+  "lastEvidence": "2026-12-09",
+  "haiku": {
+   "verdict": "needs_review",
+   "category": "safari-lodges",
+   "scope": "whole_property",
+   "confidence": 0.75,
+   "feature": "Private lodge on a 16,000-hectare reserve with game drives and guided walks",
+   "reason": "The lodge is a private 16,000-hectare property in Namibia offering game drives, so it fits safari-lodges as a whole-property niche; the site is a Namibia lodge page matching the OSM record, though the name differs slightly (Waldeck Lodge vs Waldeck Safaris).",
+   "file": "data/pipeline/decisions/2026-12-10/checked.json",
+   "decidedAt": "2026-12-10",
+   "evidenceAt": "2026-12-09T12:58:56.899Z"
+  },
+  "prescreen": {
+   "action": "keep",
+   "rule": "pass",
+   "at": "2026-12-10T10:14:37.989Z",
+   "file": "data/pipeline/decisions/2026-12-10/checked.json",
+   "evidenceAt": "2026-12-09T12:58:56.899Z"
+  }
  },
  "osm:way/432817487": {
   "id": "osm:way/432817487",

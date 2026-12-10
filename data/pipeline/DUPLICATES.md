@@ -1,6 +1,6 @@
 # Tekrar kayıtlar
 
-Son çalışma: 2026-12-09. Bu çalışmada bulunan: 0 (onay kuyruğundan: 0). Kurallar: `pipeline/identity.mjs`.
+Son çalışma: 2026-12-10. Bu çalışmada bulunan: 0 (onay kuyruğundan: 0). Kurallar: `pipeline/identity.mjs`.
 
 | Kayıt | Durumu | Aynısı | Neden |
 |---|---|---|---|
@@ -14,7 +14,6 @@ Yalnızca 150 m yakınlık ve ortak bir isim kelimesi var; onay sayfasında uyar
 | Jungle River Lodge (`osm:node/10931693605`) | Jungle River Lodge (`osm:node/4220763479`, weak) | same generic name nearby |
 | Etosha Safari Camp (`osm:node/1391363516`) | Gondwana Etosha Safari Lodge (`wd:Q111413438`, weak) | within 150 m |
 | Zamek Sarny (`osm:node/14275118613`) | Zamek Sarny - Dom Kompozytorów (`osm:way/220822566`, weak) | within 150 m |
-| Madikwe Hills Private Game Lodge (`osm:node/2657732478`) | Madikwe Safari Lodge (`osm:node/2657723524`, weak) | similar name nearby |
 | Sycamore Avenue Treehouse (`osm:node/3974744059`) | Sycamore Avenue Treehouses (`wd:Q111859469`, weak) | similar name nearby |
 | Africa Safari Lodge (`osm:node/4496708401`) | Africa Safari Lodge (`wd:Q111880774`, weak) | same generic name nearby |
 | Senyati Safari Lodge (`osm:node/5274941863`) | Senyati Safari Camp (`osm:node/4162097789`, weak) | similar name nearby |

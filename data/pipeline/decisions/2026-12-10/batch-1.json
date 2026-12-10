@@ -1,0 +1,37 @@
+[
+ {
+  "id": "osm:way/432145900",
+  "is_lodging": true,
+  "operating_status": "open",
+  "category": "safari-lodges",
+  "also_fits": [],
+  "niche_scope": "whole_property",
+  "niche_unit_count": null,
+  "niche_feature": "Private lodge on a 16,000-hectare reserve with game drives and guided walks",
+  "category_quote": "Wake to an early game drive to the sight of kudu in the morning mist",
+  "confidence": 0.75,
+  "red_flags": [],
+  "other_niche_type": null,
+  "official_name": "Waldeck Lodge",
+  "property_type": "lodge",
+  "address": null,
+  "room_count": null,
+  "amenities": [
+   {"text": "Private chef", "quote": "Enjoy a private chef, a 24-hour butler, and the comforts of home."},
+   {"text": "24-hour butler", "quote": "Enjoy a private chef, a 24-hour butler, and the comforts of home."},
+   {"text": "Spa treatments", "quote": "spa treatments under open skies"},
+   {"text": "Pool area", "quote": "From our pool area overlooking the bushveld"}
+  ],
+  "highlights": [
+   {"text": "Exclusive use of a 16,000-hectare property, reserved for one group at a time", "quote": "this 16,000-hectare retreat is exclusively reserved for one group at a time"},
+   {"text": "Game drives and guided walks", "quote": "offering unforgettable game drives, guided walks, and serene moments of connection with nature"}
+  ],
+  "season": null,
+  "check_in": null,
+  "check_out": null,
+  "access": {"text": "About 60 minutes' drive from Windhoek Airport", "quote": "Only 60 minute drive away from Windhoek Airport"},
+  "audience": "unknown",
+  "best_for": ["families or friends"],
+  "reason": "The lodge is a private 16,000-hectare property in Namibia offering game drives, so it fits safari-lodges as a whole-property niche; the site is a Namibia lodge page matching the OSM record, though the name differs slightly (Waldeck Lodge vs Waldeck Safaris)."
+ }
+]

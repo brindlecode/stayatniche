@@ -1,9 +1,9 @@
 {
- "at": "2026-12-09T12:58:14.218Z",
+ "at": "2026-12-10T10:14:37.844Z",
  "ok": true,
  "properties": 8545,
  "groupsWithSeveralRecords": 397,
- "newIds": 1,
+ "newIds": 0,
  "idsMerged": 0,
  "largeGroupsSkipped": 5,
  "duplicates": 0,
@@ -12,5 +12,5 @@
  "ofCandidate": 0,
  "byReason": {},
  "alreadyHasPage": 0,
- "possibleInReviewQueue": 14
+ "possibleInReviewQueue": 13
 }
