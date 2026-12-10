@@ -78680,7 +78680,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-juopw8483"
+  "pid": "sn-juopw8483",
+  "siteSearchAt": "2026-12-10",
+  "siteSearch": "none"
  },
  "osm:node/325960206": {
   "id": "osm:node/325960206",
@@ -79776,7 +79778,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ma5zlxbmo"
+  "pid": "sn-ma5zlxbmo",
+  "siteSearchAt": "2026-12-10",
+  "siteSearch": "none"
  },
  "osm:node/3273657418": {
   "id": "osm:node/3273657418",
@@ -81294,7 +81298,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-cdqowmn97"
+  "pid": "sn-cdqowmn97",
+  "siteSearchAt": "2026-12-10",
+  "siteSearch": "none"
  },
  "osm:node/3345948868": {
   "id": "osm:node/3345948868",
@@ -81568,7 +81574,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-wz8m6xoxm"
+  "pid": "sn-wz8m6xoxm",
+  "siteSearchAt": "2026-12-10",
+  "siteSearch": "none"
  },
  "osm:node/3358913737": {
   "id": "osm:node/3358913737",
@@ -81684,7 +81692,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-zeff9h5v2"
+  "pid": "sn-zeff9h5v2",
+  "siteSearchAt": "2026-12-10",
+  "siteSearch": "none"
  },
  "osm:node/33616122": {
   "id": "osm:node/33616122",
@@ -82069,7 +82079,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ci5cfaiza"
+  "pid": "sn-ci5cfaiza",
+  "siteSearchAt": "2026-12-10",
+  "siteSearch": "none"
  },
  "osm:node/3393456063": {
   "id": "osm:node/3393456063",
@@ -87629,7 +87641,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-7h2b0rv5b"
+  "pid": "sn-7h2b0rv5b",
+  "siteSearchAt": "2026-12-10",
+  "siteSearch": "none"
  },
  "osm:node/3779357409": {
   "id": "osm:node/3779357409",
@@ -92885,7 +92899,7 @@
   ],
   "lat": -1.0921505,
   "lng": 35.2054391,
-  "website": null,
+  "website": "https://www.fairmont.com/en/hotels/masai-mara/fairmont-mara-safari-club.html",
   "wikidata": null,
   "country": "Kenya",
   "city": "Mara ward",
@@ -92905,7 +92919,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-gr8gow5p0"
+  "pid": "sn-gr8gow5p0",
+  "siteSearchAt": "2026-12-10",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/4102934737": {
   "id": "osm:node/4102934737",
@@ -93392,7 +93409,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-3omg9jd6l"
+  "pid": "sn-3omg9jd6l",
+  "siteSearchAt": "2026-12-10",
+  "siteSearch": "none"
  },
  "osm:node/4144713532": {
   "id": "osm:node/4144713532",
@@ -96496,7 +96515,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-jbrbqd5ks"
+  "pid": "sn-jbrbqd5ks",
+  "siteSearchAt": "2026-12-10",
+  "siteSearch": "none"
  },
  "osm:node/4284542755": {
   "id": "osm:node/4284542755",
@@ -96572,7 +96593,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-21fdmkv6g"
+  "pid": "sn-21fdmkv6g",
+  "siteSearchAt": "2026-12-10",
+  "siteSearch": "none"
  },
  "osm:node/4285379889": {
   "id": "osm:node/4285379889",
@@ -107182,7 +107205,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-no1oqs37c"
+  "pid": "sn-no1oqs37c",
+  "siteSearchAt": "2026-12-10",
+  "siteSearch": "none"
  },
  "osm:node/472084155": {
   "id": "osm:node/472084155",
@@ -107749,7 +107774,7 @@
   ],
   "lat": -1.2252212,
   "lng": 36.883482,
-  "website": null,
+  "website": "https://safaripark-hotel.com",
   "wikidata": null,
   "country": "Kenya",
   "city": "Nairobi",
@@ -107768,7 +107793,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-arhjga453"
+  "pid": "sn-arhjga453",
+  "siteSearchAt": "2026-12-10",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/4741525333": {
   "id": "osm:node/4741525333",
@@ -109637,7 +109665,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-akk4479ss"
+  "pid": "sn-akk4479ss",
+  "siteSearchAt": "2026-12-10",
+  "siteSearch": "none"
  },
  "osm:node/4844832135": {
   "id": "osm:node/4844832135",
@@ -115378,7 +115408,7 @@
   ],
   "lat": 0.6066075,
   "lng": 36.8332552,
-  "website": null,
+  "website": "https://minorhotels.com/en/destinations/kenya/laikipia-plateau/elewana-loisaba-tented-camp",
   "wikidata": null,
   "country": "Kenya",
   "city": "Laikipia North",
@@ -115397,7 +115427,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-1r2ukdxzn"
+  "pid": "sn-1r2ukdxzn",
+  "siteSearchAt": "2026-12-10",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/5170537879": {
   "id": "osm:node/5170537879",
@@ -116876,7 +116909,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-5cx1toof8"
+  "pid": "sn-5cx1toof8",
+  "siteSearchAt": "2026-12-10",
+  "siteSearch": "none"
  },
  "osm:node/5273631736": {
   "id": "osm:node/5273631736",
@@ -119137,7 +119172,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-3bvv7nmfi"
+  "pid": "sn-3bvv7nmfi",
+  "siteSearchAt": "2026-12-10",
+  "siteSearch": "none"
  },
  "osm:node/5361484411": {
   "id": "osm:node/5361484411",
@@ -119166,7 +119203,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-fd65sybru"
+  "pid": "sn-fd65sybru",
+  "siteSearchAt": "2026-12-10",
+  "siteSearch": "none"
  },
  "osm:node/5361660120": {
   "id": "osm:node/5361660120",
@@ -119195,7 +119234,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-i1ntrk4bm"
+  "pid": "sn-i1ntrk4bm",
+  "siteSearchAt": "2026-12-10",
+  "siteSearch": "none"
  },
  "osm:node/5363794958": {
   "id": "osm:node/5363794958",
@@ -119501,7 +119542,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-cki7fzfpx"
+  "pid": "sn-cki7fzfpx",
+  "siteSearchAt": "2026-12-10",
+  "siteSearch": "none"
  },
  "osm:node/5376815726": {
   "id": "osm:node/5376815726",

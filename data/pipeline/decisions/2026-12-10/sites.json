@@ -1,0 +1,22 @@
+[
+  { "id": "osm:node/3259511989", "url": null, "title": null, "why": "No official site in the results, only travel and background pages." },
+  { "id": "osm:node/3273650182", "url": null, "title": null, "why": "Only a tour operator listing for a differently named camp, not the property's own site." },
+  { "id": "osm:node/3341949915", "url": null, "title": null, "why": "Only a third-party tour operator page, and it places the lodge in Tsavo West, not the candidate town." },
+  { "id": "osm:node/3357878302", "url": null, "title": null, "why": "Only booking and operator listings, and the ward could not be matched." },
+  { "id": "osm:node/3361608774", "url": null, "title": null, "why": "Only booking and operator listings, with no own site." },
+  { "id": "osm:node/3392340307", "url": null, "title": null, "why": "Only aggregator and operator listings, and the location conflicts with the candidate." },
+  { "id": "osm:node/3774730721", "url": null, "title": null, "why": "Generic name, no matching property site found in the results." },
+  { "id": "osm:node/4102832096", "url": "https://www.fairmont.com/en/hotels/masai-mara/fairmont-mara-safari-club.html", "title": "Fairmont Mara Safari Club", "why": "Brand's own property page naming Fairmont Mara Safari Club in the Masai Mara, Kenya." },
+  { "id": "osm:node/413571790", "url": null, "title": null, "why": "Only booking and listing sites, no own site found." },
+  { "id": "osm:node/4284318379", "url": null, "title": null, "why": "Only a listing gives a ratpanat.com link, which was not confirmed and has no Siana location." },
+  { "id": "osm:node/4284586405", "url": null, "title": null, "why": "No property site named Balloon Safaris Camp found, only related operators." },
+  { "id": "osm:node/4717806810", "url": null, "title": null, "why": "Only a tour operator listing, not the camp's own site." },
+  { "id": "osm:node/473447881", "url": "https://safaripark-hotel.com", "title": "safaripark hotel", "why": "Domain names Safari Park Hotel, and meetings and hotel directories list it as the hotel's web address in Nairobi (page itself not opened)." },
+  { "id": "osm:node/4844012074", "url": null, "title": null, "why": "Only an operator's region page, not a page for the camp itself." },
+  { "id": "osm:node/5167739461", "url": "https://minorhotels.com/en/destinations/kenya/laikipia-plateau/elewana-loisaba-tented-camp", "title": "elewana loisaba tented camp", "why": "Operator group's property page for Elewana Loisaba Tented Camp in Laikipia, Kenya." },
+  { "id": "osm:node/5273626821", "url": null, "title": null, "why": "No hotel by this name in Kainuk found." },
+  { "id": "osm:node/5360981057", "url": null, "title": null, "why": "Blue Safari Club is on Manda Island, and the Nairobi hits are a different hotel." },
+  { "id": "osm:node/5361484411", "url": null, "title": null, "why": "Only a company directory listing for a group of camps, not a property site." },
+  { "id": "osm:node/5361660120", "url": null, "title": null, "why": "Only booking listings for Bush House and Camp, with no own site." },
+  { "id": "osm:node/5370854914", "url": null, "title": null, "why": "No hotel by this name in Nairobi found, only different properties." }
+]
