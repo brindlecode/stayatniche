@@ -1,0 +1,39 @@
+{
+ "id": "osm:way/432145900",
+ "name": "Waldeck Safaris",
+ "queueStatus": "weak",
+ "queueCategory": "safari-lodges",
+ "categories": [
+  "safari-lodges"
+ ],
+ "lat": -22.7191519,
+ "lng": 17.237732,
+ "country": "Namibia",
+ "city": "Khomas",
+ "region": "Khomas",
+ "osm": {
+  "tourism": "hotel"
+ },
+ "wikidata": null,
+ "wikidataDescription": null,
+ "website": "https://waldecknamibia.lodgify.com/",
+ "websiteSource": "search",
+ "fetchedAt": "2026-12-09T12:58:56.899Z",
+ "pages": [
+  {
+   "url": "https://waldecknamibia.lodgify.com/",
+   "kind": "home",
+   "title": "Home",
+   "description": "Home",
+   "text": "Home\nWelcome to Your Luxurious Home Away from Home\nTucked away in Namibia’s wild heartland, Waldeck Lodge is a private escape where understated luxury meets Africa’s untamed beauty. Just outside Windhoek, this 16,000-hectare retreat is exclusively reserved for one group at a time, offering complete privacy and tailor-made experiences for families or friends.\nOnly 60 minute drive away from Windhoek Airport, surrounded by mountains and savannas alive with over 6,000 animals, the lodge invites close encounters with giraffes, zebras, antelope and vibrant birdlife.\nDesigned for Rest, Reconnection & Wonder\nFrom our pool area overlooking the bushveld, spa treatments under open skies to dinners by firelight and many exciting activities in- and outdoors, every detail at Waldeck is designed to restore body and soul. Enjoy a private chef, a 24-hour butler, and the comforts of home. This is more than a getaway. It’s your African sanctuary.\nWhere Wildlife Roams Freely\nWake to an early game drive to the sight of kudu in the morning mist, watch zebras graze near your terrace and listen to the melodies of Namibia’s birdlife at sunset. The surrounding savannas and mountains are alive with wildlife, offering unforgettable game drives, guided walks, and serene moments of connection with nature - all without leaving the lodge’s peaceful embrace.\nAll yours, bookable for up to 16 people\nOur Cozy Villas",
+   "captions": []
+  }
+ ],
+ "jsonLd": [],
+ "wikipedia": null,
+ "notes": [],
+ "reviewerQuestion": null,
+ "finalUrl": "https://waldecknamibia.lodgify.com/",
+ "httpStatus": 200,
+ "htmlLang": "en"
+}
