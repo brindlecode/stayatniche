@@ -7267,7 +7267,7 @@
   "source": "osm",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-27",
+  "lastSeen": "2026-12-11",
   "region": "Maputo Province",
   "category": "underwater-rooms",
   "score": 5,
@@ -7311,7 +7311,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-09",
   "region": "Michigan",
@@ -7327,12 +7327,13 @@
   },
   "checkedAt": "2026-09-29",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 403)"
   ],
-  "lastEvidence": "2026-11-11",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-11T07:51:31.913Z",
-  "pid": "sn-d3s7lbd80"
+  "lastEvidence": "2026-12-11",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-11T16:31:13.411Z",
+  "pid": "sn-d3s7lbd80",
+  "noEvidenceWhy": "website fetch failed: 403"
  },
  "osm:node/10857875365": {
   "id": "osm:node/10857875365",
@@ -63206,7 +63207,7 @@
    "historic": "castle"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "region": "Normandy",
@@ -63222,12 +63223,13 @@
   },
   "checkedAt": "2026-10-03",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 456)"
   ],
-  "lastEvidence": "2026-11-11",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-11T07:51:31.094Z",
-  "pid": "sn-wembj3h7c"
+  "lastEvidence": "2026-12-11",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-11T16:31:14.102Z",
+  "pid": "sn-wembj3h7c",
+  "noEvidenceWhy": "website fetch failed: 456"
  },
  "osm:node/2371302888": {
   "id": "osm:node/2371302888",
@@ -75027,7 +75029,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-09",
   "region": "Georgia",
@@ -75043,12 +75045,13 @@
   },
   "checkedAt": "2026-09-29",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 403)"
   ],
-  "lastEvidence": "2026-11-11",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-11T07:51:32.012Z",
-  "pid": "sn-1l3zjd37d"
+  "lastEvidence": "2026-12-11",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-11T16:31:13.977Z",
+  "pid": "sn-1l3zjd37d",
+  "noEvidenceWhy": "website fetch failed: 403"
  },
  "osm:node/307965720": {
   "id": "osm:node/307965720",
@@ -82287,7 +82290,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-27",
+  "lastSeen": "2026-12-11",
   "region": "Lesser Poland Voivodeship",
   "category": "underwater-rooms",
   "score": 4,
@@ -94254,7 +94257,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "description": "hotel in Ireland",
@@ -94265,12 +94268,13 @@
   "evidence": null,
   "checkedAt": "2026-10-02",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-11",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-11T07:51:30.119Z",
-  "pid": "sn-jwrxqlvds"
+  "lastEvidence": "2026-12-11",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-11T16:31:12.509Z",
+  "pid": "sn-jwrxqlvds",
+  "noEvidenceWhy": "no website known"
  },
  "osm:node/4186179291": {
   "id": "osm:node/4186179291",
@@ -97904,7 +97908,7 @@
    "tourism": "hostel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "description": "building in Leeds, West Yorkshire",
@@ -97915,12 +97919,13 @@
   "evidence": null,
   "checkedAt": "2026-10-02",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-11",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-11T07:51:30.233Z",
-  "pid": "sn-xri9apmjt"
+  "lastEvidence": "2026-12-11",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-11T16:31:12.607Z",
+  "pid": "sn-xri9apmjt",
+  "noEvidenceWhy": "no website known"
  },
  "osm:node/4333195390": {
   "id": "osm:node/4333195390",
@@ -98539,7 +98544,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-27",
+  "lastSeen": "2026-12-11",
   "region": null,
   "category": "underwater-rooms",
   "score": 4,
@@ -103668,7 +103673,7 @@
   "source": "osm",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-27",
+  "lastSeen": "2026-12-11",
   "region": "Shinyanga Region",
   "category": "underwater-rooms",
   "score": 5,
@@ -104633,7 +104638,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-27",
+  "lastSeen": "2026-12-11",
   "region": "Shinyanga Region",
   "category": "underwater-rooms",
   "score": 4,
@@ -105277,7 +105282,7 @@
   "source": "osm",
   "status": "duplicate",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-27",
+  "lastSeen": "2026-12-11",
   "region": null,
   "category": "underwater-rooms",
   "score": 4,
@@ -115828,7 +115833,7 @@
   "source": "osm",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-27",
+  "lastSeen": "2026-12-11",
   "region": "Antwerp",
   "category": "underwater-rooms",
   "score": 4,
@@ -118776,7 +118781,7 @@
    "stars": "4"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "description": "hotel in Edesheim, Germany",
@@ -118787,12 +118792,13 @@
   "evidence": null,
   "checkedAt": "2026-10-02",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-11",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-11T07:51:28.920Z",
-  "pid": "sn-c8chw2z9z"
+  "lastEvidence": "2026-12-11",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-11T16:31:10.329Z",
+  "pid": "sn-c8chw2z9z",
+  "noEvidenceWhy": "no website known"
  },
  "osm:node/5344546771": {
   "id": "osm:node/5344546771",
@@ -126688,7 +126694,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "region": "Thuringia",
@@ -126701,12 +126707,13 @@
   },
   "checkedAt": "2026-10-03",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 404)"
   ],
-  "lastEvidence": "2026-11-11",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-11T07:51:30.285Z",
-  "pid": "sn-lk7kp2ryq"
+  "lastEvidence": "2026-12-11",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-11T16:31:11.499Z",
+  "pid": "sn-lk7kp2ryq",
+  "noEvidenceWhy": "website fetch failed: 404"
  },
  "osm:node/582441020": {
   "id": "osm:node/582441020",
@@ -141498,7 +141505,8 @@
   "pid": "sn-w54cqlxld",
   "siteSearchAt": "2026-12-11",
   "websiteSource": "search",
-  "siteSearch": "found"
+  "siteSearch": "found",
+  "lastEvidence": "2026-12-11"
  },
  "osm:node/6879460685": {
   "id": "osm:node/6879460685",
@@ -149269,7 +149277,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-09",
   "region": "Georgia",
@@ -149285,12 +149293,13 @@
   },
   "checkedAt": "2026-09-29",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 403)"
   ],
-  "lastEvidence": "2026-11-11",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-11T07:51:32.210Z",
-  "pid": "sn-ir8v8w8x9"
+  "lastEvidence": "2026-12-11",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-11T16:31:14.763Z",
+  "pid": "sn-ir8v8w8x9",
+  "noEvidenceWhy": "website fetch failed: 403"
  },
  "osm:node/7743462930": {
   "id": "osm:node/7743462930",
@@ -166165,7 +166174,7 @@
    "stars": "5"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "description": "hotel in Ireland",
@@ -166176,12 +166185,13 @@
   "evidence": null,
   "checkedAt": "2026-10-02",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-11",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-11T07:51:30.349Z",
-  "pid": "sn-wdzf2x6pv"
+  "lastEvidence": "2026-12-11",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-11T16:31:12.654Z",
+  "pid": "sn-wdzf2x6pv",
+  "noEvidenceWhy": "no website known"
  },
  "osm:node/9794472842": {
   "id": "osm:node/9794472842",
@@ -171799,7 +171809,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "region": "Ile-de-France",
@@ -171815,12 +171825,13 @@
   },
   "checkedAt": "2026-10-03",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 403)"
   ],
-  "lastEvidence": "2026-11-11",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-11T07:51:31.501Z",
-  "pid": "sn-yrz2gq0zp"
+  "lastEvidence": "2026-12-11",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-11T16:31:13.204Z",
+  "pid": "sn-yrz2gq0zp",
+  "noEvidenceWhy": "website fetch failed: 403"
  },
  "osm:relation/2744501": {
   "id": "osm:relation/2744501",
@@ -173056,7 +173067,7 @@
    "tourism": "motel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-09",
   "region": "California",
@@ -173069,12 +173080,13 @@
   },
   "checkedAt": "2026-09-29",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-11",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-11T07:52:11.059Z",
-  "pid": "sn-jrgskxu5p"
+  "lastEvidence": "2026-12-11",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-11T16:31:53.196Z",
+  "pid": "sn-jrgskxu5p",
+  "noEvidenceWhy": "website fetch failed: 0 fetch failed"
  },
  "osm:relation/6106988": {
   "id": "osm:relation/6106988",
@@ -190836,7 +190848,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-09",
   "region": "Georgia",
@@ -190852,12 +190864,13 @@
   },
   "checkedAt": "2026-09-29",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 403)"
   ],
-  "lastEvidence": "2026-11-11",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-11T07:51:32.514Z",
-  "pid": "sn-xwaxf38n4"
+  "lastEvidence": "2026-12-11",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-11T16:31:29.414Z",
+  "pid": "sn-xwaxf38n4",
+  "noEvidenceWhy": "website fetch failed: 403"
  },
  "osm:way/1282560330": {
   "id": "osm:way/1282560330",
@@ -191884,7 +191897,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "region": "Baden-Württemberg",
@@ -191900,12 +191913,13 @@
   },
   "checkedAt": "2026-10-03",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 404)"
   ],
-  "lastEvidence": "2026-11-11",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-11T07:51:30.010Z",
-  "pid": "sn-0i0ztsj8n"
+  "lastEvidence": "2026-12-11",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-11T16:31:12.392Z",
+  "pid": "sn-0i0ztsj8n",
+  "noEvidenceWhy": "website fetch failed: 404"
  },
  "osm:way/1301750358": {
   "id": "osm:way/1301750358",
@@ -209191,7 +209205,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-27",
+  "lastSeen": "2026-12-11",
   "region": "Queensland",
   "category": "underwater-rooms",
   "score": 4,
@@ -223301,7 +223315,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-09",
   "category": "lighthouse-hotels",
@@ -223316,12 +223330,13 @@
   },
   "checkedAt": "2026-09-29",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 403)"
   ],
-  "lastEvidence": "2026-11-11",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-11T07:51:32.665Z",
-  "pid": "sn-ree8qxdrw"
+  "lastEvidence": "2026-12-11",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-11T16:31:15.003Z",
+  "pid": "sn-ree8qxdrw",
+  "noEvidenceWhy": "website fetch failed: 403"
  },
  "osm:way/249448393": {
   "id": "osm:way/249448393",
@@ -227047,7 +227062,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-09",
   "region": "Georgia",
@@ -227063,12 +227078,13 @@
   },
   "checkedAt": "2026-09-29",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 403)"
   ],
-  "lastEvidence": "2026-11-11",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-11T07:51:32.731Z",
-  "pid": "sn-4p1g2de7g"
+  "lastEvidence": "2026-12-11",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-11T16:31:30.072Z",
+  "pid": "sn-4p1g2de7g",
+  "noEvidenceWhy": "website fetch failed: 403"
  },
  "osm:way/270463983": {
   "id": "osm:way/270463983",
@@ -228028,7 +228044,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-09",
   "region": "Georgia",
@@ -228041,12 +228057,13 @@
   },
   "checkedAt": "2026-09-29",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 403)"
   ],
-  "lastEvidence": "2026-11-11",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-11T07:51:32.757Z",
-  "pid": "sn-ok9lfsk8j"
+  "lastEvidence": "2026-12-11",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-11T16:31:29.575Z",
+  "pid": "sn-ok9lfsk8j",
+  "noEvidenceWhy": "website fetch failed: 403"
  },
  "osm:way/276947077": {
   "id": "osm:way/276947077",
@@ -235237,7 +235254,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-27",
+  "lastSeen": "2026-12-11",
   "region": "León",
   "category": "underwater-rooms",
   "score": 4,
@@ -237920,7 +237937,7 @@
   "source": "osm",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-27",
+  "lastSeen": "2026-12-11",
   "region": "Shinyanga Region",
   "category": "underwater-rooms",
   "score": 4,
@@ -241944,7 +241961,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-09",
   "region": "Georgia",
@@ -241957,12 +241974,13 @@
   },
   "checkedAt": "2026-09-29",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 403)"
   ],
-  "lastEvidence": "2026-11-11",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-11T07:51:32.758Z",
-  "pid": "sn-p3n5oj8y5"
+  "lastEvidence": "2026-12-11",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-11T16:31:29.623Z",
+  "pid": "sn-p3n5oj8y5",
+  "noEvidenceWhy": "website fetch failed: 403"
  },
  "osm:way/369170599": {
   "id": "osm:way/369170599",
@@ -249055,7 +249073,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "region": "Galicia",
@@ -249068,12 +249086,13 @@
   },
   "checkedAt": "2026-10-04",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 403)"
   ],
-  "lastEvidence": "2026-11-11",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-11T07:51:28.746Z",
-  "pid": "sn-gcohnv2y8"
+  "lastEvidence": "2026-12-11",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-11T16:31:09.794Z",
+  "pid": "sn-gcohnv2y8",
+  "noEvidenceWhy": "website fetch failed: 403"
  },
  "osm:way/421893647": {
   "id": "osm:way/421893647",
@@ -255731,7 +255750,7 @@
   "source": "osm",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-27",
+  "lastSeen": "2026-12-11",
   "category": "underwater-rooms",
   "score": 5,
   "evidence": {
@@ -256206,7 +256225,8 @@
   "pid": "sn-mnzmrlacb",
   "siteSearchAt": "2026-12-11",
   "websiteSource": "search",
-  "siteSearch": "found"
+  "siteSearch": "found",
+  "lastEvidence": "2026-12-11"
  },
  "osm:way/492799438": {
   "id": "osm:way/492799438",
@@ -260757,7 +260777,7 @@
    "tourism": "hostel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "region": "Castile and León",
@@ -260773,12 +260793,13 @@
   },
   "checkedAt": "2026-10-04",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 404)"
   ],
-  "lastEvidence": "2026-11-11",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-11T07:51:32.512Z",
-  "pid": "sn-uit63azf1"
+  "lastEvidence": "2026-12-11",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-11T16:31:12.422Z",
+  "pid": "sn-uit63azf1",
+  "noEvidenceWhy": "website fetch failed: 404"
  },
  "osm:way/539285413": {
   "id": "osm:way/539285413",
@@ -261871,7 +261892,7 @@
    "tourism": "hostel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "region": "Valencian Community",
@@ -261887,12 +261908,13 @@
   },
   "checkedAt": "2026-10-04",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 404)"
   ],
-  "lastEvidence": "2026-11-11",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-11T07:51:29.081Z",
-  "pid": "sn-8p7mnzbmu"
+  "lastEvidence": "2026-12-11",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-11T16:31:10.143Z",
+  "pid": "sn-8p7mnzbmu",
+  "noEvidenceWhy": "website fetch failed: 404"
  },
  "osm:way/549787700": {
   "id": "osm:way/549787700",
@@ -262221,7 +262243,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-09",
   "region": "Georgia",
@@ -262237,12 +262259,13 @@
   },
   "checkedAt": "2026-09-29",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 403)"
   ],
-  "lastEvidence": "2026-11-11",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-11T07:51:33.296Z",
-  "pid": "sn-bjiq7gstp"
+  "lastEvidence": "2026-12-11",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-11T16:31:30.033Z",
+  "pid": "sn-bjiq7gstp",
+  "noEvidenceWhy": "website fetch failed: 403"
  },
  "osm:way/556010612": {
   "id": "osm:way/556010612",
@@ -264368,7 +264391,7 @@
   "source": "osm",
   "status": "duplicate",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-27",
+  "lastSeen": "2026-12-11",
   "duplicateOf": "jules-undersea-lodge-florida",
   "checkedAt": "2026-09-29",
   "pid": "sn-npe7qmh68"
@@ -265200,7 +265223,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-09",
   "category": "lighthouse-hotels",
@@ -265215,12 +265238,13 @@
   },
   "checkedAt": "2026-09-29",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 526)"
   ],
-  "lastEvidence": "2026-11-11",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-11T07:51:33.537Z",
-  "pid": "sn-i09pixez6"
+  "lastEvidence": "2026-12-11",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-11T16:31:30.662Z",
+  "pid": "sn-i09pixez6",
+  "noEvidenceWhy": "website fetch failed: 526"
  },
  "osm:way/602704334": {
   "id": "osm:way/602704334",
@@ -268943,7 +268967,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-09",
   "region": "Georgia",
@@ -268959,12 +268983,13 @@
   },
   "checkedAt": "2026-09-29",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 403)"
   ],
-  "lastEvidence": "2026-11-11",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-11T07:51:33.943Z",
-  "pid": "sn-q7efp5yc6"
+  "lastEvidence": "2026-12-11",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-11T16:31:30.598Z",
+  "pid": "sn-q7efp5yc6",
+  "noEvidenceWhy": "website fetch failed: 403"
  },
  "osm:way/667342397": {
   "id": "osm:way/667342397",
@@ -268982,7 +269007,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-09",
   "region": "Georgia",
@@ -268998,12 +269023,13 @@
   },
   "checkedAt": "2026-09-29",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 403)"
   ],
-  "lastEvidence": "2026-11-11",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-11T07:51:33.765Z",
-  "pid": "sn-q6jwgb27l"
+  "lastEvidence": "2026-12-11",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-11T16:31:45.647Z",
+  "pid": "sn-q6jwgb27l",
+  "noEvidenceWhy": "website fetch failed: 403"
  },
  "osm:way/667533688": {
   "id": "osm:way/667533688",
@@ -275132,7 +275158,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "region": "North Rhine-Westphalia",
@@ -275145,12 +275171,13 @@
   },
   "checkedAt": "2026-10-04",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-11",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-11T07:52:08.060Z",
-  "pid": "sn-h4u4n8h0t"
+  "lastEvidence": "2026-12-11",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-11T16:31:51.697Z",
+  "pid": "sn-h4u4n8h0t",
+  "noEvidenceWhy": "website fetch failed: 0 fetch failed"
  },
  "osm:way/76882258": {
   "id": "osm:way/76882258",
@@ -275275,7 +275302,7 @@
    "historic": "castle"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "region": null,
@@ -275291,12 +275318,13 @@
   },
   "checkedAt": "2026-10-04",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 404)"
   ],
-  "lastEvidence": "2026-11-11",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-11T07:51:31.624Z",
-  "pid": "sn-r7180p6p6"
+  "lastEvidence": "2026-12-11",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-11T16:31:13.430Z",
+  "pid": "sn-r7180p6p6",
+  "noEvidenceWhy": "website fetch failed: 404"
  },
  "osm:way/770237833": {
   "id": "osm:way/770237833",
@@ -279057,7 +279085,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-09",
   "region": "Georgia",
@@ -279073,12 +279101,13 @@
   },
   "checkedAt": "2026-09-29",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 403)"
   ],
-  "lastEvidence": "2026-11-11",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-11T07:51:34.211Z",
-  "pid": "sn-80lsg7q70"
+  "lastEvidence": "2026-12-11",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-11T16:31:31.331Z",
+  "pid": "sn-80lsg7q70",
+  "noEvidenceWhy": "website fetch failed: 403"
  },
  "osm:way/829361463": {
   "id": "osm:way/829361463",
@@ -279183,7 +279212,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-09",
   "region": "Georgia",
@@ -279199,12 +279228,13 @@
   },
   "checkedAt": "2026-09-29",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 403)"
   ],
-  "lastEvidence": "2026-11-11",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-11T07:51:34.213Z",
-  "pid": "sn-mp3vtxwo1"
+  "lastEvidence": "2026-12-11",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-11T16:31:31.769Z",
+  "pid": "sn-mp3vtxwo1",
+  "noEvidenceWhy": "website fetch failed: 403"
  },
  "osm:way/830514260": {
   "id": "osm:way/830514260",
@@ -287914,7 +287944,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "region": "Andalusia",
@@ -287927,12 +287957,13 @@
   },
   "checkedAt": "2026-10-04",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-11",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-11T07:51:28.815Z",
-  "pid": "sn-gds93r4ll"
+  "lastEvidence": "2026-12-11",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-11T16:31:10.238Z",
+  "pid": "sn-gds93r4ll",
+  "noEvidenceWhy": "website fetch failed: 0 fetch failed"
  },
  "osm:way/973365561": {
   "id": "osm:way/973365561",
@@ -291914,7 +291945,7 @@
   "city": "Cannon Beach",
   "description": "hotel in Cannon Beach, United States",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-09",
   "hasWikiImage": false,
@@ -291924,12 +291955,13 @@
   "evidence": null,
   "checkedAt": "2026-09-29",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-11",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-11T07:51:31.605Z",
-  "pid": "sn-o26i4vq5p"
+  "lastEvidence": "2026-12-11",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-11T16:31:13.302Z",
+  "pid": "sn-o26i4vq5p",
+  "noEvidenceWhy": "no website known"
  },
  "wd:Q111399573": {
   "id": "wd:Q111399573",
@@ -294088,7 +294120,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-02",
-  "lastSeen": "2026-12-04",
+  "lastSeen": "2026-12-11",
   "hasWikiImage": false,
   "region": "England",
   "category": "castle-hotels",
@@ -301177,7 +301209,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-02",
-  "lastSeen": "2026-12-04",
+  "lastSeen": "2026-12-11",
   "hasWikiImage": true,
   "region": "Wales",
   "category": "castle-hotels",
@@ -301209,7 +301241,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-02",
-  "lastSeen": "2026-12-04",
+  "lastSeen": "2026-12-11",
   "duplicateOf": "osm:way/231253498",
   "hasWikiImage": true,
   "region": "Scotland",
@@ -301242,7 +301274,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-02",
-  "lastSeen": "2026-12-04",
+  "lastSeen": "2026-12-11",
   "duplicateOf": "osm:way/367043985",
   "hasWikiImage": true,
   "region": "Scotland",
@@ -301275,7 +301307,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-02",
-  "lastSeen": "2026-12-04",
+  "lastSeen": "2026-12-11",
   "hasWikiImage": false,
   "region": "Scotland",
   "category": "castle-hotels",
@@ -301437,7 +301469,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-02",
-  "lastSeen": "2026-12-04",
+  "lastSeen": "2026-12-11",
   "duplicateOf": "osm:way/168876332",
   "hasWikiImage": true,
   "region": "Ontario",
@@ -301484,7 +301516,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-02",
-  "lastSeen": "2026-12-04",
+  "lastSeen": "2026-12-11",
   "hasWikiImage": true,
   "region": "England",
   "category": "castle-hotels",
@@ -301516,7 +301548,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-02",
-  "lastSeen": "2026-12-04",
+  "lastSeen": "2026-12-11",
   "duplicateOf": "osm:node/2765636016",
   "hasWikiImage": true,
   "region": "England",
@@ -301608,7 +301640,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-02",
-  "lastSeen": "2026-12-04",
+  "lastSeen": "2026-12-11",
   "hasWikiImage": true,
   "region": "England",
   "category": "castle-hotels",
@@ -301654,7 +301686,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-02",
-  "lastSeen": "2026-12-04",
+  "lastSeen": "2026-12-11",
   "hasWikiImage": true,
   "region": "England",
   "category": "castle-hotels",
@@ -301686,7 +301718,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-02",
-  "lastSeen": "2026-12-04",
+  "lastSeen": "2026-12-11",
   "duplicateOf": "osm:way/144044047",
   "hasWikiImage": true,
   "region": "England",
@@ -301719,7 +301751,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-02",
-  "lastSeen": "2026-12-04",
+  "lastSeen": "2026-12-11",
   "hasWikiImage": true,
   "region": "England",
   "category": "castle-hotels",
@@ -301751,7 +301783,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-02",
-  "lastSeen": "2026-12-04",
+  "lastSeen": "2026-12-11",
   "hasWikiImage": true,
   "region": "England",
   "category": "castle-hotels",
@@ -301864,7 +301896,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-02",
-  "lastSeen": "2026-12-04",
+  "lastSeen": "2026-12-11",
   "hasWikiImage": true,
   "region": "England",
   "category": "castle-hotels",
@@ -301924,7 +301956,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-02",
-  "lastSeen": "2026-12-04",
+  "lastSeen": "2026-12-11",
   "hasWikiImage": true,
   "region": "England",
   "category": "castle-hotels",
@@ -301963,7 +301995,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-02",
-  "lastSeen": "2026-12-04",
+  "lastSeen": "2026-12-11",
   "duplicateOf": "osm:way/560054083",
   "hasWikiImage": true,
   "region": "England",
@@ -302024,7 +302056,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-02",
-  "lastSeen": "2026-12-04",
+  "lastSeen": "2026-12-11",
   "hasWikiImage": false,
   "region": "England",
   "category": "castle-hotels",
@@ -302143,7 +302175,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-02",
-  "lastSeen": "2026-12-04",
+  "lastSeen": "2026-12-11",
   "hasWikiImage": true,
   "region": "England",
   "category": "castle-hotels",
@@ -302175,7 +302207,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-02",
-  "lastSeen": "2026-12-04",
+  "lastSeen": "2026-12-11",
   "duplicateOf": "osm:way/108200004",
   "hasWikiImage": true,
   "region": "England",
@@ -302481,7 +302513,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-02",
-  "lastSeen": "2026-12-04",
+  "lastSeen": "2026-12-11",
   "duplicateOf": "osm:relation/11068596",
   "hasWikiImage": true,
   "region": "England",
@@ -302739,7 +302771,7 @@
   "source": "wikidata",
   "status": "published",
   "firstSeen": "2026-10-02",
-  "lastSeen": "2026-12-04",
+  "lastSeen": "2026-12-11",
   "hasWikiImage": true,
   "region": "Scotland",
   "category": "castle-hotels",
@@ -302782,7 +302814,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-04",
+  "lastSeen": "2026-12-11",
   "duplicateOf": "utter-inn-sweden",
   "checkedAt": "2026-09-29",
   "pid": "sn-2xfk2hqtz"
@@ -302803,7 +302835,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-02",
-  "lastSeen": "2026-12-04",
+  "lastSeen": "2026-12-11",
   "hasWikiImage": true,
   "region": "Wales",
   "category": "castle-hotels",
