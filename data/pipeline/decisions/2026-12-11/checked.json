@@ -1,0 +1,247 @@
+[
+ {
+  "id": "osm:node/4102832096",
+  "is_lodging": true,
+  "operating_status": "open",
+  "category": "safari-lodges",
+  "also_fits": [],
+  "niche_scope": "whole_property",
+  "niche_unit_count": 38,
+  "niche_feature": "Luxury tented hotel in the Olchoro Oirowua Conservancy at the Maasai Mara, with game drives",
+  "category_quote": "Book your Masai Mara adventure with Fairmont and choose from 38 exquisitely tented rooms",
+  "confidence": 0.85,
+  "red_flags": [],
+  "other_niche_type": null,
+  "official_name": "Fairmont Mara Safari Club",
+  "property_type": "hotel",
+  "address": "Masai Mara National Reserve, Aitong, Kenya",
+  "room_count": {
+   "value": 38,
+   "quote": "choose from 38 exquisitely tented rooms"
+  },
+  "amenities": [
+   {
+    "text": "Restaurant",
+    "quote": "Indulge in a luxurious dining experience. Enjoy lavish dishes and fine wine"
+   },
+   {
+    "text": "Wellness treatments",
+    "quote": "Relax and rejuvenate with holistic treatments designed to refresh your mind, body, and spirit"
+   },
+   {
+    "text": "Hot air balloon rides",
+    "quote": "Revel yourself in enchanting Mara nature trails, luxurious game drives, and majestic hot air balloon rides"
+   }
+  ],
+  "highlights": [
+   {
+    "text": "Game drives, including sunrise and night drives",
+    "quote": "Experience the wilderness with our beautiful sunrise and thrilling night game drives"
+   },
+   {
+    "text": "Private tent decks overlooking the Mara River with crocodile and hippo views",
+    "quote": "spacious private decks overlooking the river giving a vantage view of the crocodiles and hippos below"
+   }
+  ],
+  "season": null,
+  "check_in": null,
+  "check_out": null,
+  "access": null,
+  "audience": "unknown",
+  "best_for": [],
+  "reason": "Fairmont Mara Safari Club is a 38-tent 5-star lodge in a Masai Mara conservancy offering game drives, so it fits safari-lodges as a whole-property tented camp.",
+  "evidenceAt": "2026-12-10T15:30:13.943Z",
+  "verdict": "accepted",
+  "dropped": []
+ },
+ {
+  "id": "osm:node/5167739461",
+  "is_lodging": true,
+  "operating_status": "open",
+  "category": "safari-lodges",
+  "also_fits": [],
+  "niche_scope": "whole_property",
+  "niche_unit_count": 12,
+  "niche_feature": "Custom-built tented lodge in the 57,000-acre Loisaba Conservancy, with day and night game drives",
+  "category_quote": "Discover a luxury safari at Loisaba Tented Camp, featuring 12 spacious, custom-built tents furnished in Africana style",
+  "confidence": 0.92,
+  "red_flags": [],
+  "other_niche_type": null,
+  "official_name": "Elewana Loisaba Tented Camp",
+  "property_type": "camp",
+  "address": "Loisaba, Laikipia, Kenya",
+  "room_count": {
+   "value": 12,
+   "quote": "featuring 12 spacious, custom-built tents furnished in Africana style"
+  },
+  "amenities": [
+   {
+    "text": "Game drives in custom Land Rover safari vehicles",
+    "quote": "Enjoy day and night game drives in brand new, custom-designed Land Rover safari vehicles."
+   },
+   {
+    "text": "Horse riding, camel trekking, guided bush walks and mountain biking",
+    "quote": "explore through horse riding, camel trekking, guided bush walks, or mountain biking"
+   },
+   {
+    "text": "Infinity pool",
+    "quote": "And the stunning infinity pool is surely one of Africa's most picturesque."
+   },
+   {
+    "text": "Fishing",
+    "quote": "enjoy fishing for tilapia and catfish at Kiboko Dam"
+   }
+  ],
+  "highlights": [
+   {
+    "text": "Panoramic views stretching to Mount Kenya",
+    "quote": "Our privileged location offers breathtaking panoramic views stretching to Mount Kenya."
+   },
+   {
+    "text": "Tents with floor-to-ceiling windows over the Laikipia plains",
+    "quote": "All have floor-to-ceiling windows, high ceilings, and polished wood floors"
+   }
+  ],
+  "season": null,
+  "check_in": null,
+  "check_out": null,
+  "access": {
+   "text": "Fly to Loisaba Airstrip (one hour from Nairobi), then a 15-minute drive to the camp",
+   "quote": "Loisaba Airstrip is a one-hour flight from Nairobi's Wilson Airport and a 15-minute drive from Loisaba Tented Camp."
+  },
+  "audience": "unknown",
+  "best_for": [],
+  "reason": "Elewana Loisaba Tented Camp is 12 custom tents in a Laikipia conservancy offering game drives, so it is a whole-property safari lodge; check-in times conflict between the page header and FAQ, so they are left null.",
+  "evidenceAt": "2026-12-10T15:30:15.817Z",
+  "verdict": "accepted",
+  "dropped": []
+ },
+ {
+  "id": "osm:node/473447881",
+  "is_lodging": true,
+  "operating_status": "open",
+  "category": null,
+  "also_fits": [],
+  "niche_scope": "name_only",
+  "niche_unit_count": null,
+  "niche_feature": null,
+  "category_quote": null,
+  "confidence": 0.45,
+  "red_flags": [
+   "theme_only"
+  ],
+  "other_niche_type": null,
+  "official_name": "Safari Park Hotel & Casino",
+  "property_type": "hotel",
+  "address": "Thika Road, Nairobi, Kenya",
+  "room_count": {
+   "value": 203,
+   "quote": "The hotel is home to 203 luxurious rooms designed and stylishly furnished with a taste of Africa"
+  },
+  "amenities": [
+   {
+    "text": "Five specialty restaurants",
+    "quote": "a wide selection of five specialty restaurants"
+   },
+   {
+    "text": "Casino",
+    "quote": "several restaurants, a casino, reception, bars, etc."
+   }
+  ],
+  "highlights": [
+   {
+    "text": "Large conference and events venue",
+    "quote": "Safari Park Hotel is amongst the LARGEST conference & events venue in Nairobi, Kenya"
+   },
+   {
+    "text": "Dining safari concept in the restaurants (not a game-drive lodge)",
+    "quote": "it is the only hotel in Kenya in which you can enjoy a dining safari within the hotel grounds"
+   }
+  ],
+  "season": null,
+  "check_in": null,
+  "check_out": null,
+  "access": null,
+  "audience": "unknown",
+  "best_for": [],
+  "reason": "Safari Park Hotel is an ordinary 5-star city and conference hotel on Thika Road with 203 rooms in nine blocks; 'Safari' is only in the brand name and a dining theme, with no tents, reserve or game drives, so it is a name-only match with no category.",
+  "evidenceAt": "2026-12-10T15:30:14.369Z",
+  "verdict": "rejected",
+  "dropped": []
+ },
+ {
+  "id": "osm:way/1591849218",
+  "is_lodging": true,
+  "operating_status": "open",
+  "category": null,
+  "also_fits": [],
+  "niche_scope": "unclear",
+  "niche_unit_count": null,
+  "niche_feature": "Private natural cave on the estate for guided caving; guests sleep in a 19th-century masia, not in the cave",
+  "category_quote": null,
+  "confidence": 0.5,
+  "red_flags": [],
+  "other_niche_type": null,
+  "official_name": "La Cueva de Miravet",
+  "property_type": "villa",
+  "address": "La Ferradura, Cabanes, Castellón, Spain",
+  "room_count": {
+   "value": 7,
+   "quote": "Seven bedrooms, room for fifteen, the pool, the grounds and the spectacular views."
+  },
+  "amenities": [
+   {
+    "text": "Pool with sea and castle views",
+    "quote": "Pool with sea and castle views"
+   },
+   {
+    "text": "Off-grid solar power and water",
+    "quote": "Ten years of hand-built restoration: beautiful stone walls, off-grid solar power and water"
+   },
+   {
+    "text": "Free Wi-Fi",
+    "quote": "Free Wi-Fi is available throughout the house"
+   },
+   {
+    "text": "Free private parking",
+    "quote": "Yes, free private parking is available on the estate."
+   },
+   {
+    "text": "Kitchen, barbecue and paellera",
+    "quote": "The full professional kitchen is also yours to use, and there is a barbecue and gas paellera on the terrace."
+   },
+   {
+    "text": "Breakfast, lunch and dinner on request (extra cost)",
+    "quote": "Breakfast, lunch and dinner can be arranged at additional cost."
+   }
+  ],
+  "highlights": [
+   {
+    "text": "Guided caving in a private cave on the estate (extra cost)",
+    "quote": "Go caving in our own private cave with a trained guide"
+   },
+   {
+    "text": "Main terrace with sea, valley and castle views",
+    "quote": "Main terrace with sea, valley and castle views"
+   }
+  ],
+  "season": null,
+  "check_in": null,
+  "check_out": null,
+  "access": {
+   "text": "Remote mountaintop; last 1.5 km of the public road is unsurfaced",
+   "quote": "The last 1.5 km of the public road is unsurfaced, with rocky patches for the first 500 m."
+  },
+  "audience": "family_friendly",
+  "best_for": [
+   "families",
+   "groups of friends",
+   "retreats",
+   "weddings and events"
+  ],
+  "reason": "This is a whole-house exclusive ecolodge in a restored masia; the natural cave is a guided caving activity on the estate, not sleeping space, so it does not meet the cave-hotels rule and no category applies.",
+  "evidenceAt": "2026-12-10T15:30:25.687Z",
+  "verdict": "rejected",
+  "dropped": []
+ }
+]

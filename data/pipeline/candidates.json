@@ -5092,7 +5092,7 @@
    "stars": "5"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-10",
   "region": null,
@@ -92916,7 +92916,7 @@
    "stars": "5"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "classified",
   "firstSeen": "2026-10-06",
   "lastSeen": "2026-11-24",
   "region": "Narok",
@@ -92931,7 +92931,25 @@
   "siteSearchAt": "2026-12-10",
   "websiteSource": "search",
   "siteSearch": "found",
-  "lastEvidence": "2026-12-10"
+  "lastEvidence": "2026-12-10",
+  "haiku": {
+   "verdict": "accepted",
+   "category": "safari-lodges",
+   "scope": "whole_property",
+   "confidence": 0.85,
+   "feature": "Luxury tented hotel in the Olchoro Oirowua Conservancy at the Maasai Mara, with game drives",
+   "reason": "Fairmont Mara Safari Club is a 38-tent 5-star lodge in a Masai Mara conservancy offering game drives, so it fits safari-lodges as a whole-property tented camp.",
+   "file": "data/pipeline/decisions/2026-12-11/checked.json",
+   "decidedAt": "2026-12-11",
+   "evidenceAt": "2026-12-10T15:30:13.943Z"
+  },
+  "prescreen": {
+   "action": "keep",
+   "rule": "pass",
+   "at": "2026-12-11T10:15:31.238Z",
+   "file": "data/pipeline/decisions/2026-12-11/checked.json",
+   "evidenceAt": "2026-12-10T15:30:13.943Z"
+  }
  },
  "osm:node/4102934737": {
   "id": "osm:node/4102934737",
@@ -107794,7 +107812,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-06",
   "lastSeen": "2026-11-24",
   "region": "Nairobi County",
@@ -107803,13 +107821,24 @@
   "evidence": null,
   "checkedAt": "2026-10-08",
   "reasons": [
-   "no category evidence on official website"
+   "haiku: Safari Park Hotel is an ordinary 5-star city and conference hotel on Thika Road with 203 rooms in nine blocks; 'Safari' is only in the brand name and a dining theme, with no tents, reserve or game drives, so it is a name-only match with no category."
   ],
   "pid": "sn-arhjga453",
   "siteSearchAt": "2026-12-10",
   "websiteSource": "search",
   "siteSearch": "found",
-  "lastEvidence": "2026-12-10"
+  "lastEvidence": "2026-12-10",
+  "haiku": {
+   "verdict": "rejected",
+   "category": null,
+   "scope": "name_only",
+   "confidence": 0.45,
+   "feature": null,
+   "reason": "Safari Park Hotel is an ordinary 5-star city and conference hotel on Thika Road with 203 rooms in nine blocks; 'Safari' is only in the brand name and a dining theme, with no tents, reserve or game drives, so it is a name-only match with no category.",
+   "file": "data/pipeline/decisions/2026-12-11/checked.json",
+   "decidedAt": "2026-12-11",
+   "evidenceAt": "2026-12-10T15:30:14.369Z"
+  }
  },
  "osm:node/4741525333": {
   "id": "osm:node/4741525333",
@@ -115430,7 +115459,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "classified",
   "firstSeen": "2026-10-06",
   "lastSeen": "2026-11-24",
   "region": "Laikipia County",
@@ -115445,7 +115474,25 @@
   "siteSearchAt": "2026-12-10",
   "websiteSource": "search",
   "siteSearch": "found",
-  "lastEvidence": "2026-12-10"
+  "lastEvidence": "2026-12-10",
+  "haiku": {
+   "verdict": "accepted",
+   "category": "safari-lodges",
+   "scope": "whole_property",
+   "confidence": 0.92,
+   "feature": "Custom-built tented lodge in the 57,000-acre Loisaba Conservancy, with day and night game drives",
+   "reason": "Elewana Loisaba Tented Camp is 12 custom tents in a Laikipia conservancy offering game drives, so it is a whole-property safari lodge; check-in times conflict between the page header and FAQ, so they are left null.",
+   "file": "data/pipeline/decisions/2026-12-11/checked.json",
+   "decidedAt": "2026-12-11",
+   "evidenceAt": "2026-12-10T15:30:15.817Z"
+  },
+  "prescreen": {
+   "action": "keep",
+   "rule": "pass",
+   "at": "2026-12-11T10:15:31.238Z",
+   "file": "data/pipeline/decisions/2026-12-11/checked.json",
+   "evidenceAt": "2026-12-10T15:30:15.817Z"
+  }
  },
  "osm:node/5170537879": {
   "id": "osm:node/5170537879",
@@ -125525,7 +125572,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-lba53qlm3"
+  "pid": "sn-lba53qlm3",
+  "siteSearchAt": "2026-12-11",
+  "siteSearch": "none"
  },
  "osm:node/5745572213": {
   "id": "osm:node/5745572213",
@@ -127367,7 +127416,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-lxzrrcxnn"
+  "pid": "sn-lxzrrcxnn",
+  "siteSearchAt": "2026-12-11",
+  "siteSearch": "none"
  },
  "osm:node/5868323335": {
   "id": "osm:node/5868323335",
@@ -129612,7 +129663,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-w0txptepr"
+  "pid": "sn-w0txptepr",
+  "siteSearchAt": "2026-12-11",
+  "siteSearch": "none"
  },
  "osm:node/6015769302": {
   "id": "osm:node/6015769302",
@@ -130689,7 +130742,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-jidd2uc1o"
+  "pid": "sn-jidd2uc1o",
+  "siteSearchAt": "2026-12-11",
+  "siteSearch": "none"
  },
  "osm:node/6123644590": {
   "id": "osm:node/6123644590",
@@ -130892,7 +130947,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-hyih7tub9"
+  "pid": "sn-hyih7tub9",
+  "siteSearchAt": "2026-12-11",
+  "siteSearch": "none"
  },
  "osm:node/6132082685": {
   "id": "osm:node/6132082685",
@@ -131725,7 +131782,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-grvet71gh"
+  "pid": "sn-grvet71gh",
+  "siteSearchAt": "2026-12-11",
+  "siteSearch": "none"
  },
  "osm:node/6177112035": {
   "id": "osm:node/6177112035",
@@ -132330,7 +132389,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-pghyvg6gs"
+  "pid": "sn-pghyvg6gs",
+  "siteSearchAt": "2026-12-11",
+  "siteSearch": "none"
  },
  "osm:node/6219549314": {
   "id": "osm:node/6219549314",
@@ -132598,7 +132659,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-lz7vzrfeh"
+  "pid": "sn-lz7vzrfeh",
+  "siteSearchAt": "2026-12-11",
+  "siteSearch": "none"
  },
  "osm:node/6235725666": {
   "id": "osm:node/6235725666",
@@ -132906,7 +132969,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-vlvu0zbs1"
+  "pid": "sn-vlvu0zbs1",
+  "siteSearchAt": "2026-12-11",
+  "siteSearch": "none"
  },
  "osm:node/6244921194": {
   "id": "osm:node/6244921194",
@@ -132935,7 +133000,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-cbjkitm3g"
+  "pid": "sn-cbjkitm3g",
+  "siteSearchAt": "2026-12-11",
+  "siteSearch": "none"
  },
  "osm:node/6248683312": {
   "id": "osm:node/6248683312",
@@ -133196,7 +133263,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-9ttkwi4zg"
+  "pid": "sn-9ttkwi4zg",
+  "siteSearchAt": "2026-12-11",
+  "siteSearch": "none"
  },
  "osm:node/6260946086": {
   "id": "osm:node/6260946086",
@@ -141407,7 +141476,7 @@
   ],
   "lat": -2.9071173,
   "lng": 38.0611643,
-  "website": null,
+  "website": "https://www.serenahotels.com/kilaguni",
   "wikidata": null,
   "country": "Kenya",
   "city": "Wundanyi",
@@ -141426,7 +141495,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-w54cqlxld"
+  "pid": "sn-w54cqlxld",
+  "siteSearchAt": "2026-12-11",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/6879460685": {
   "id": "osm:node/6879460685",
@@ -141571,7 +141643,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-gtn6iu2ut"
+  "pid": "sn-gtn6iu2ut",
+  "siteSearchAt": "2026-12-11",
+  "siteSearch": "none"
  },
  "osm:node/6905898183": {
   "id": "osm:node/6905898183",
@@ -143911,7 +143985,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-gjobcqn6n"
+  "pid": "sn-gjobcqn6n",
+  "siteSearchAt": "2026-12-11",
+  "siteSearch": "none"
  },
  "osm:node/7095437785": {
   "id": "osm:node/7095437785",
@@ -157822,7 +157898,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-g1cnxsiry"
+  "pid": "sn-g1cnxsiry",
+  "siteSearchAt": "2026-12-11",
+  "siteSearch": "none"
  },
  "osm:node/898145473": {
   "id": "osm:node/898145473",
@@ -159435,7 +159513,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-10",
   "region": "Kilifi County",
@@ -165737,7 +165815,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-0urcsn8tn"
+  "pid": "sn-0urcsn8tn",
+  "siteSearchAt": "2026-12-11",
+  "siteSearch": "none"
  },
  "osm:node/9771291444": {
   "id": "osm:node/9771291444",
@@ -170154,7 +170234,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-meuiubqch"
+  "pid": "sn-meuiubqch",
+  "siteSearchAt": "2026-12-11",
+  "siteSearch": "none"
  },
  "osm:relation/13931906": {
   "id": "osm:relation/13931906",
@@ -195992,7 +196074,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ctlmqiszv"
+  "pid": "sn-ctlmqiszv",
+  "siteSearchAt": "2026-12-11",
+  "siteSearch": "none"
  },
  "osm:way/136385901": {
   "id": "osm:way/136385901",
@@ -207959,7 +208043,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "verified",
+  "status": "rejected",
   "firstSeen": "2026-12-10",
   "lastSeen": "2026-12-10",
   "region": "Valencian Community",
@@ -207974,9 +208058,22 @@
    "snippet": "La Cueva de Miravet — Luxury Mountaintop Ecolodge, Castellón A restored 19th-century Masia on a mountaintop above the Costa del Azahar — seven bedrooms, a natural cave, a pool and sea views. Booked exclusively, whole house only.  La Cueva de Miravet — Luxury Mountaintop Ecolodge, Castellón Stay Location Experiences Book Now Contact Us EN | ES Cabanes"
   },
   "checkedAt": "2026-12-10",
-  "reasons": [],
+  "reasons": [
+   "haiku: This is a whole-house exclusive ecolodge in a restored masia; the natural cave is a guided caving activity on the estate, not sleeping space, so it does not meet the cave-hotels rule and no category applies."
+  ],
   "pid": "sn-4x6gk15ht",
-  "lastEvidence": "2026-12-10"
+  "lastEvidence": "2026-12-10",
+  "haiku": {
+   "verdict": "rejected",
+   "category": null,
+   "scope": "unclear",
+   "confidence": 0.5,
+   "feature": "Private natural cave on the estate for guided caving; guests sleep in a 19th-century masia, not in the cave",
+   "reason": "This is a whole-house exclusive ecolodge in a restored masia; the natural cave is a guided caving activity on the estate, not sleeping space, so it does not meet the cave-hotels rule and no category applies.",
+   "file": "data/pipeline/decisions/2026-12-11/checked.json",
+   "decidedAt": "2026-12-11",
+   "evidenceAt": "2026-12-10T15:30:25.687Z"
+  }
  },
  "osm:way/159406223": {
   "id": "osm:way/159406223",
@@ -219081,7 +219178,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-7cb1o79cm"
+  "pid": "sn-7cb1o79cm",
+  "siteSearchAt": "2026-12-11",
+  "siteSearch": "none"
  },
  "osm:way/227927813": {
   "id": "osm:way/227927813",
@@ -256085,7 +256184,7 @@
   ],
   "lat": 0.0029652,
   "lng": 36.9464877,
-  "website": null,
+  "website": "https://www.serenahotels.com/sweetwaters",
   "wikidata": null,
   "country": "Kenya",
   "city": "Laikipia North",
@@ -256104,7 +256203,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-mnzmrlacb"
+  "pid": "sn-mnzmrlacb",
+  "siteSearchAt": "2026-12-11",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:way/492799438": {
   "id": "osm:way/492799438",

@@ -1,0 +1,22 @@
+[
+  { "id": "osm:node/5745194521", "url": null, "title": null, "why": "Only booking and listing sites in the results." },
+  { "id": "osm:node/586535266", "url": null, "title": null, "why": "Domain kibosafaricamp.com appears only in listing text and was never seen as a result page, so it is unverified." },
+  { "id": "osm:node/6015115787", "url": null, "title": null, "why": "Only booking and listing sites in the results." },
+  { "id": "osm:node/6123274390", "url": null, "title": null, "why": "Only booking and listing sites in the results." },
+  { "id": "osm:node/612947253", "url": null, "title": null, "why": "No result names this property; only unrelated hotels were returned." },
+  { "id": "osm:node/6176613786", "url": null, "title": null, "why": "Only booking and listing sites in the results." },
+  { "id": "osm:node/6216117618", "url": null, "title": null, "why": "Only booking and listing sites in the results." },
+  { "id": "osm:node/6232739117", "url": null, "title": null, "why": "Only booking and listing sites in the results." },
+  { "id": "osm:node/6244083309", "url": null, "title": null, "why": "Only tour-operator and booking listings; no property-owned site was found." },
+  { "id": "osm:node/6244921194", "url": null, "title": null, "why": "The only match is Fairmont Mount Kenya Safari Club in Nanyuki, a different property and town from the Nyeri candidate." },
+  { "id": "osm:node/6259798915", "url": null, "title": null, "why": "Only booking and listing sites in the results." },
+  { "id": "osm:node/687062887", "url": "https://www.serenahotels.com/kilaguni", "title": "Book your Stay", "why": "Serena Hotels' own property page for the lodge, in Tsavo West (Taita-Taveta County), though the search results do not confirm the Wundanyi town named in the input." },
+  { "id": "osm:node/6905898181", "url": null, "title": null, "why": "Only booking listings for a Naivasha property; no own site found." },
+  { "id": "osm:node/7090905597", "url": null, "title": null, "why": "Only directory listings; the one lodge-related domain (kenyahotelsltd.com) is a third-party directory, not the property's own site." },
+  { "id": "osm:node/8977337059", "url": null, "title": null, "why": "Only booking and tour-operator listings; no property-owned site was found." },
+  { "id": "osm:node/976729871", "url": null, "title": null, "why": "Results describe a different property, Baobab Sea Lodge, and no own site was found." },
+  { "id": "osm:relation/13782237", "url": null, "title": null, "why": "No result names this business; only an unrelated cafe listing was returned." },
+  { "id": "osm:way/1362825044", "url": null, "title": null, "why": "Only booking listings; the spelling differs (Kaputiei) and no own site was found." },
+  { "id": "osm:way/227908254", "url": null, "title": null, "why": "Domain sataocamp.com appears only in a third-party directory and was never seen as a result page, so it is unverified." },
+  { "id": "osm:way/492203576", "url": "https://www.serenahotels.com/sweetwaters", "title": "WELCOME TO SWEETWATERS SERENA CAMP", "why": "Serena Hotels' own page for the camp on Ol Pejeta Conservancy in Laikipia, the same property as the input under its operator name." }
+]
