@@ -1,0 +1,22 @@
+[
+  { "id": "osm:way/556010612", "url": null, "title": null, "why": "Only listing and booking sites in the results; no official site found." },
+  { "id": "osm:way/653751557", "url": null, "title": null, "why": "Only a directory's unverified domain (larsenscamp.com) and listing sites; could not confirm it as the official site." },
+  { "id": "osm:way/653755687", "url": null, "title": null, "why": "Only listing sites and the operator's group name; no official domain in the results." },
+  { "id": "osm:node/12082430740", "url": "https://daunarasafaricamp.squarespace.com", "title": "Welcome to Daunara", "why": "The camp's own Squarespace site (name spelled Daunara in the results), in the Okavango Delta near Maun." },
+  { "id": "osm:node/12328373289", "url": null, "title": null, "why": "Only third-party booking and listing sites in the results." },
+  { "id": "osm:node/13876766175", "url": null, "title": null, "why": "No matching camp in Kanye found; the only hit was a different camp in another part of Botswana." },
+  { "id": "osm:node/13990411413", "url": null, "title": null, "why": "Only an unverified domain from a third-party listing (grasslandlodge.com); not confirmed as official." },
+  { "id": "osm:node/2724702317", "url": null, "title": null, "why": "Only third-party sites; the operator's own domain was not identified." },
+  { "id": "osm:node/2760671732", "url": "https://www.chobegamelodge.com", "title": "chobegamelodge.com", "why": "The lodge's own domain, with its own pages, in Chobe National Park." },
+  { "id": "osm:node/3000024749", "url": null, "title": null, "why": "Only third-party booking and review sites in the results." },
+  { "id": "osm:node/3004879953", "url": null, "title": null, "why": "No official site found; the camp may have closed and only old listings were returned." },
+  { "id": "osm:node/3008328130", "url": "https://www.andbeyond.com/our-lodges/africa/botswana/okavango-delta/andbeyond-nxabega-okavango-tented-camp/", "title": "Located in the Okavango Delta, Botswana", "why": "The operator's (&Beyond) own lodge page for this camp, in the Okavango Delta, Botswana." },
+  { "id": "osm:node/3347708487", "url": null, "title": null, "why": "No results mention this lodge; no official site found." },
+  { "id": "osm:node/4162097789", "url": null, "title": null, "why": "Only third-party listings; the 'Visit the lodge' and website links were not resolved." },
+  { "id": "osm:node/4544371994", "url": null, "title": null, "why": "The safari.com page is a booking-style listing, not confirmed as the lodge's own site." },
+  { "id": "osm:node/5390165086", "url": null, "title": null, "why": "The Shalimpo Game Lodge listing is closed, and the Shalimpo property found is a different one with only third-party pages." },
+  { "id": "osm:node/547030282", "url": "https://www.chobegamelodge.com", "title": "chobegamelodge.com", "why": "The lodge's own domain, the same property as the other Chobe Game Lodge record, in Chobe National Park." },
+  { "id": "osm:node/5840102286", "url": null, "title": null, "why": "No official site found; results were for other Chobe camps." },
+  { "id": "osm:node/5939057684", "url": null, "title": null, "why": "Only listing sites for Thobolo's Bush Lodge; the search returned no official URL." },
+  { "id": "osm:node/706046862", "url": null, "title": null, "why": "Only third-party listings for the Chobe Safari Lodge campsite; no official site found." }
+]

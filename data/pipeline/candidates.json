@@ -5092,7 +5092,7 @@
    "stars": "5"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-10",
   "region": null,
@@ -19372,7 +19372,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ogfxde3f7"
+  "pid": "sn-ogfxde3f7",
+  "siteSearchAt": "2026-12-12",
+  "siteSearch": "refused"
  },
  "osm:node/12082467074": {
   "id": "osm:node/12082467074",
@@ -23182,7 +23184,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-oxvtspzh5"
+  "pid": "sn-oxvtspzh5",
+  "siteSearchAt": "2026-12-12",
+  "siteSearch": "none"
  },
  "osm:node/12337603901": {
   "id": "osm:node/12337603901",
@@ -42572,7 +42576,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-besi0a8xt"
+  "pid": "sn-besi0a8xt",
+  "siteSearchAt": "2026-12-12",
+  "siteSearch": "none"
  },
  "osm:node/13882102701": {
   "id": "osm:node/13882102701",
@@ -43952,7 +43958,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-rao25fg9o"
+  "pid": "sn-rao25fg9o",
+  "siteSearchAt": "2026-12-12",
+  "siteSearch": "none"
  },
  "osm:node/13991700688": {
   "id": "osm:node/13991700688",
@@ -68822,7 +68830,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-s8l7kbsxj"
+  "pid": "sn-s8l7kbsxj",
+  "siteSearchAt": "2026-12-12",
+  "siteSearch": "none"
  },
  "osm:node/2728932439": {
   "id": "osm:node/2728932439",
@@ -69293,7 +69303,7 @@
   ],
   "lat": -17.8425564,
   "lng": 25.0760944,
-  "website": null,
+  "website": "https://www.chobegamelodge.com",
   "wikidata": null,
   "country": "Botswana",
   "city": "Chobe District",
@@ -69312,7 +69322,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-fh1tg4rn5"
+  "pid": "sn-fh1tg4rn5",
+  "siteSearchAt": "2026-12-12",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/2763785709": {
   "id": "osm:node/2763785709",
@@ -73292,7 +73305,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-smn7z4qw6"
+  "pid": "sn-smn7z4qw6",
+  "siteSearchAt": "2026-12-12",
+  "siteSearch": "none"
  },
  "osm:node/3000304292": {
   "id": "osm:node/3000304292",
@@ -73459,7 +73474,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-hbbcyf1nh"
+  "pid": "sn-hbbcyf1nh",
+  "siteSearchAt": "2026-12-12",
+  "siteSearch": "none"
  },
  "osm:node/300646159": {
   "id": "osm:node/300646159",
@@ -73593,7 +73610,7 @@
   ],
   "lat": -19.4847889,
   "lng": 22.794011,
-  "website": null,
+  "website": "https://www.andbeyond.com/our-lodges/africa/botswana/okavango-delta/andbeyond-nxabega-okavango-tented-camp/",
   "wikidata": null,
   "country": "Botswana",
   "city": "North-West District",
@@ -73612,7 +73629,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-xpqxty5jq"
+  "pid": "sn-xpqxty5jq",
+  "siteSearchAt": "2026-12-12",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/3009249952": {
   "id": "osm:node/3009249952",
@@ -81375,7 +81395,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-li7d9oy3l"
+  "pid": "sn-li7d9oy3l",
+  "siteSearchAt": "2026-12-12",
+  "siteSearch": "none"
  },
  "osm:node/3347771300": {
   "id": "osm:node/3347771300",
@@ -93756,7 +93778,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-rzednpkdu"
+  "pid": "sn-rzednpkdu",
+  "siteSearchAt": "2026-12-12",
+  "siteSearch": "none"
  },
  "osm:node/4162331183": {
   "id": "osm:node/4162331183",
@@ -103356,7 +103380,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ysbmpiyaf"
+  "pid": "sn-ysbmpiyaf",
+  "siteSearchAt": "2026-12-12",
+  "siteSearch": "none"
  },
  "osm:node/4545986879": {
   "id": "osm:node/4545986879",
@@ -119811,7 +119837,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-czkxwe3cn"
+  "pid": "sn-czkxwe3cn",
+  "siteSearchAt": "2026-12-12",
+  "siteSearch": "none"
  },
  "osm:node/5393845918": {
   "id": "osm:node/5393845918",
@@ -121373,7 +121401,7 @@
   ],
   "lat": -17.8407483,
   "lng": 25.0764215,
-  "website": null,
+  "website": "https://www.chobegamelodge.com",
   "wikidata": null,
   "country": "Botswana",
   "city": "Chobe District",
@@ -121392,7 +121420,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ofsbvmwwr"
+  "pid": "sn-ofsbvmwwr",
+  "siteSearchAt": "2026-12-12",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/5470535093": {
   "id": "osm:node/5470535093",
@@ -126982,7 +127013,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-lzfm1spvt"
+  "pid": "sn-lzfm1spvt",
+  "siteSearchAt": "2026-12-12",
+  "siteSearch": "none"
  },
  "osm:node/5840181070": {
   "id": "osm:node/5840181070",
@@ -128696,7 +128729,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-axa62ewye"
+  "pid": "sn-axa62ewye",
+  "siteSearchAt": "2026-12-12",
+  "siteSearch": "none"
  },
  "osm:node/5939580867": {
   "id": "osm:node/5939580867",
@@ -141491,7 +141526,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "duplicate",
   "firstSeen": "2026-10-06",
   "lastSeen": "2026-11-24",
   "region": "Taita–Taveta",
@@ -141506,7 +141541,18 @@
   "siteSearchAt": "2026-12-11",
   "websiteSource": "search",
   "siteSearch": "found",
-  "lastEvidence": "2026-12-11"
+  "lastEvidence": "2026-12-11",
+  "haiku": {
+   "verdict": "duplicate",
+   "category": "safari-lodges",
+   "scope": "whole_property",
+   "confidence": 0.85,
+   "feature": "Lodge in Tsavo West National Park with a waterhole and wildlife viewing from the rooms",
+   "reason": "Safari lodge inside Tsavo West National Park, a protected reserve, so it fits safari-lodges as a whole property; game drives appear only as a page heading, and the site is the official Serena page found by search and matches the property.",
+   "file": "data/pipeline/decisions/2026-12-12/checked.json",
+   "decidedAt": "2026-12-12",
+   "evidenceAt": "2026-12-11T16:31:09.192Z"
+  }
  },
  "osm:node/6879460685": {
   "id": "osm:node/6879460685",
@@ -143505,7 +143551,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-czxhvg0zx"
+  "pid": "sn-czxhvg0zx",
+  "siteSearchAt": "2026-12-12",
+  "siteSearch": "none"
  },
  "osm:node/7062651886": {
   "id": "osm:node/7062651886",
@@ -159522,7 +159570,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-10",
   "region": "Kilifi County",
@@ -256211,7 +256259,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "duplicate",
   "firstSeen": "2026-10-06",
   "lastSeen": "2026-11-24",
   "region": "Laikipia County",
@@ -256226,7 +256274,18 @@
   "siteSearchAt": "2026-12-11",
   "websiteSource": "search",
   "siteSearch": "found",
-  "lastEvidence": "2026-12-11"
+  "lastEvidence": "2026-12-11",
+  "haiku": {
+   "verdict": "duplicate",
+   "category": "safari-lodges",
+   "scope": "whole_property",
+   "confidence": 0.9,
+   "feature": "Tented safari camp inside Ol Pejeta Conservancy offering Big Five game viewing",
+   "reason": "Tented safari camp within Ol Pejeta Conservancy offering game viewing, so it fits safari-lodges as a whole property; the site is the official Serena page found by search and matches the property.",
+   "file": "data/pipeline/decisions/2026-12-12/checked.json",
+   "decidedAt": "2026-12-12",
+   "evidenceAt": "2026-12-11T16:31:09.235Z"
+  }
  },
  "osm:way/492799438": {
   "id": "osm:way/492799438",
@@ -262294,7 +262353,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-y5natq1ev"
+  "pid": "sn-y5natq1ev",
+  "siteSearchAt": "2026-12-12",
+  "siteSearch": "none"
  },
  "osm:way/556173468": {
   "id": "osm:way/556173468",
@@ -268339,7 +268400,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-d4eh9usu3"
+  "pid": "sn-d4eh9usu3",
+  "siteSearchAt": "2026-12-12",
+  "siteSearch": "none"
  },
  "osm:way/653755687": {
   "id": "osm:way/653755687",
@@ -268368,7 +268431,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-czfde1b5o"
+  "pid": "sn-czfde1b5o",
+  "siteSearchAt": "2026-12-12",
+  "siteSearch": "none"
  },
  "osm:way/654442174": {
   "id": "osm:way/654442174",

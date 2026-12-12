@@ -1,0 +1,114 @@
+[
+ {
+  "id": "osm:node/687062887",
+  "is_lodging": true,
+  "operating_status": "open",
+  "category": "safari-lodges",
+  "also_fits": [],
+  "niche_scope": "whole_property",
+  "niche_unit_count": null,
+  "niche_feature": "Lodge in Tsavo West National Park with a waterhole and wildlife viewing from the rooms",
+  "category_quote": "The First IFC EDGE Advanced Certified African Safari Lodge in Tsavo West National Park",
+  "confidence": 0.85,
+  "red_flags": [],
+  "other_niche_type": null,
+  "official_name": "Kilaguni Serena Safari Lodge",
+  "property_type": "lodge",
+  "address": "Kilaguni Serena Safari Lodge, Tsavo National Park, Kenya",
+  "room_count": {
+   "value": 56,
+   "quote": "the lodge offers 56 guest rooms including five suites"
+  },
+  "amenities": [
+   {
+    "text": "Private balconies with views of the waterhole or Chyulu Hills",
+    "quote": "Private balconies with views of the waterhole or Chyulu Hills"
+   },
+   {
+    "text": "Wi-Fi and workstation",
+    "quote": "A workstation and Wi-Fi are provided, adding comfort after a day of adventure."
+   },
+   {
+    "text": "Mosquito nets and ceiling fans",
+    "quote": "Mosquito nets and ceiling fans"
+   },
+   {
+    "text": "Stone-built bar and central dining room",
+    "quote": "The central dining room and open-air, stone-built bar are styled with local design elements"
+   }
+  ],
+  "highlights": [
+   {
+    "text": "Waterhole where wildlife gathers, with views from the lodge",
+    "quote": "At the heart of the lodge lies a waterhole an ever-changing scene where wildlife gather, linger and return."
+   },
+   {
+    "text": "Sundowners at Lion Rock",
+    "quote": "evenings end with sundowners at Lion Rock"
+   }
+  ],
+  "season": null,
+  "check_in": null,
+  "check_out": null,
+  "access": null,
+  "audience": "family_friendly",
+  "best_for": [],
+  "reason": "Safari lodge inside Tsavo West National Park, a protected reserve, so it fits safari-lodges as a whole property; game drives appear only as a page heading, and the site is the official Serena page found by search and matches the property."
+ },
+ {
+  "id": "osm:way/492203576",
+  "is_lodging": true,
+  "operating_status": "open",
+  "category": "safari-lodges",
+  "also_fits": [],
+  "niche_scope": "whole_property",
+  "niche_unit_count": null,
+  "niche_feature": "Tented safari camp inside Ol Pejeta Conservancy offering Big Five game viewing",
+  "category_quote": "located within the renowned Ol Pejeta Conservancy, Sweetwaters Serena Camp blends the thrill of Big Five game viewing",
+  "confidence": 0.9,
+  "red_flags": [],
+  "other_niche_type": null,
+  "official_name": "Sweetwaters Serena Camp",
+  "property_type": "camp",
+  "address": "Ol Pejeta Conservancy, Nanyuki Town, Nanyuki Municipality, Kenya",
+  "room_count": {
+   "value": 56,
+   "quote": "our 56 ensuite tents offer a peaceful retreat within beautifully landscaped grounds"
+  },
+  "amenities": [
+   {
+    "text": "Heated swimming pool",
+    "quote": "or take a refreshing dip in the heated swimming pool"
+   },
+   {
+    "text": "Private veranda and Wi-Fi in each tent",
+    "quote": "Each en-suite tent features a private veranda, Wi-Fi, and serene views"
+   },
+   {
+    "text": "Recreation centre with table tennis, foosball, darts and pool table",
+    "quote": "Guests can engage in friendly competition with table tennis, foosball, darts, and a pool table"
+   },
+   {
+    "text": "Massage",
+    "quote": "Guests can indulge in fresh, locally inspired cuisine, enjoy a rejuvenating massage"
+   }
+  ],
+  "highlights": [
+   {
+    "text": "Front-row access to endangered species in a major wildlife sanctuary",
+    "quote": "the camp offers front-row access to endangered species, including the last two female northern white rhinos on earth"
+   },
+   {
+    "text": "Views of Mount Kenya",
+    "quote": "Framed by the snow-capped peaks of Mount Kenya"
+   }
+  ],
+  "season": null,
+  "check_in": null,
+  "check_out": null,
+  "access": null,
+  "audience": "family_friendly",
+  "best_for": [],
+  "reason": "Tented safari camp within Ol Pejeta Conservancy offering game viewing, so it fits safari-lodges as a whole property; the site is the official Serena page found by search and matches the property."
+ }
+]
