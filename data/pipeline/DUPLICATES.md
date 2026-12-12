@@ -1,9 +1,10 @@
 # Tekrar kayıtlar
 
-Son çalışma: 2026-12-12. Bu çalışmada bulunan: 0 (onay kuyruğundan: 0). Kurallar: `pipeline/identity.mjs`.
+Son çalışma: 2026-12-12. Bu çalışmada bulunan: 1 (onay kuyruğundan: 0). Kurallar: `pipeline/identity.mjs`.
 
 | Kayıt | Durumu | Aynısı | Neden |
 |---|---|---|---|
+| Chobe Game Lodge (`osm:node/547030282`) | weak | Chobe Game Lodge (`osm:node/2760671732`, weak) | same official domain |
 
 ## Olası tekrarlar (onay kuyruğunda, değiştirilmedi)
 

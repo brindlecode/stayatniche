@@ -1,13 +1,10 @@
 {
- "at": "2026-12-11T16:31:06.958Z",
+ "at": "2026-12-12T15:45:07.036Z",
  "ok": true,
  "categories": [
-  "underwater-rooms",
-  "castle-hotels"
+  "floating-hotels",
+  "bubble-hotels"
  ],
  "added": 0,
- "total": 8616,
- "noAnswerFromOverpass": [
-  "castle-hotels"
- ]
+ "total": 8616
 }
