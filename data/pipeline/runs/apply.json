@@ -1,11 +1,10 @@
 {
- "at": "2026-12-13T10:15:03.034Z",
+ "at": "2026-12-13T14:29:56.177Z",
  "ok": true,
  "applied": {
   "needs_review": 73,
-  "accepted": 14,
-  "rejected": 7,
-  "duplicate": 1
+  "accepted": 13,
+  "rejected": 6
  },
  "pruned": 2,
  "unreadablePacks": 0
