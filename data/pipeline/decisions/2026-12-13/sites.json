@@ -1,0 +1,22 @@
+[
+  { "id": "osm:node/8224187825", "url": "https://naturalselection.travel/camps/hyena-pan/", "title": "hyena pan", "why": "Operator's own site has a camp page under the Hyena Pan name, which the operator says was renamed Elephant Pan; Khwai location matches." },
+  { "id": "osm:node/9414914132", "url": null, "title": null, "why": "Only the Cresta Hotels operator subpage was found (title does not name the property); other results are listing sites." },
+  { "id": "osm:node/9534362119", "url": null, "title": null, "why": "Only tour-agent and booking listings were found, no owner or operator site." },
+  { "id": "osm:way/117368619", "url": null, "title": null, "why": "Only a Wilderness camp in Linyanti and unrelated camps were found; none is a Central District Wilderness Tented Camp." },
+  { "id": "osm:way/117368621", "url": null, "title": null, "why": "Only a Portfolio Collection listing for a differently named camp (ATC - Marula Camp) and brochure sites were found." },
+  { "id": "osm:way/192507360", "url": null, "title": null, "why": "Only booking and listing sites were found." },
+  { "id": "osm:way/306724805", "url": "https://bushtracksafrica.com/", "title": "top of page", "why": "The operator's own domain names Bushtracks and its Chobe activities match the Chobe District location." },
+  { "id": "osm:way/335237582", "url": null, "title": null, "why": "Only directory and listing sites were found; no official domain confirmed." },
+  { "id": "osm:way/395261058", "url": null, "title": null, "why": "Only directory, listing and booking sites were found." },
+  { "id": "osm:way/410537880", "url": null, "title": null, "why": "The operator domain machabasafaris.com appears only in a third-party factsheet, not in a search result, so it is not verified." },
+  { "id": "osm:way/410537902", "url": null, "title": null, "why": "Only directory listings were found, and they disagree on location." },
+  { "id": "osm:way/510365875", "url": "https://africanbushcamps.com/experiences/linyanti-bush-camp/", "title": "linyanti bush camp", "why": "Operator African Bush Camps' own domain has a camp page named for the Linyanti Bush Camp in the Chobe Enclave." },
+  { "id": "osm:way/588607949", "url": null, "title": null, "why": "Only a ten-year-old guide listing with an unconfirmed domain was found." },
+  { "id": "osm:way/593578442", "url": "https://wilderness-safaris.com/our-camps/camps/linyanti-tented-camp", "title": "linyanti tented camp", "why": "Operator Wilderness Safaris' own site has a page for Linyanti Tented Camp in the Linyanti area of North-West District." },
+  { "id": "osm:way/600205884", "url": null, "title": null, "why": "The Wilderness page is named Savuti Camp, not Savuti Bush Camp, and the operator link for this exact name was not confirmed." },
+  { "id": "osm:way/729707063", "url": null, "title": null, "why": "Only a booking listing under this name was found, with no operator site." },
+  { "id": "osm:node/1082416926", "url": null, "title": null, "why": "Only booking and listing sites were found; the official site was not in results." },
+  { "id": "osm:node/11873697296", "url": null, "title": null, "why": "Only booking sites and a tourism-board listing with an unopened link were found." },
+  { "id": "osm:node/11947386618", "url": null, "title": null, "why": "Results are for the viewpoint or unrelated hotels and tourism pages, not a property website." },
+  { "id": "osm:node/12189694359", "url": null, "title": null, "why": "Only booking and travel listings were found." }
+]

@@ -1,10 +1,9 @@
 # Tekrar kayıtlar
 
-Son çalışma: 2026-12-12. Bu çalışmada bulunan: 1 (onay kuyruğundan: 0). Kurallar: `pipeline/identity.mjs`.
+Son çalışma: 2026-12-13. Bu çalışmada bulunan: 0 (onay kuyruğundan: 0). Kurallar: `pipeline/identity.mjs`.
 
 | Kayıt | Durumu | Aynısı | Neden |
 |---|---|---|---|
-| Chobe Game Lodge (`osm:node/547030282`) | weak | Chobe Game Lodge (`osm:node/2760671732`, weak) | same official domain |
 
 ## Olası tekrarlar (onay kuyruğunda, değiştirilmedi)
 
@@ -13,7 +12,6 @@ Yalnızca 150 m yakınlık ve ortak bir isim kelimesi var; onay sayfasında uyar
 | Kayıt | Yakınındaki | Neden |
 |---|---|---|
 | Jungle River Lodge (`osm:node/10931693605`) | Jungle River Lodge (`osm:node/4220763479`, weak) | same generic name nearby |
-| Etosha Safari Camp (`osm:node/1391363516`) | Gondwana Etosha Safari Lodge (`wd:Q111413438`, weak) | within 150 m |
 | Zamek Sarny (`osm:node/14275118613`) | Zamek Sarny - Dom Kompozytorów (`osm:way/220822566`, weak) | within 150 m |
 | Sycamore Avenue Treehouse (`osm:node/3974744059`) | Sycamore Avenue Treehouses (`wd:Q111859469`, weak) | similar name nearby |
 | Senyati Safari Lodge (`osm:node/5274941863`) | Senyati Safari Camp (`osm:node/4162097789`, weak) | similar name nearby |

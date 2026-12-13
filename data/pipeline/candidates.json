@@ -5093,7 +5093,7 @@
    "stars": "5"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-10",
   "region": null,
@@ -7003,7 +7003,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-5ol14xdf8"
+  "pid": "sn-5ol14xdf8",
+  "siteSearchAt": "2026-12-13",
+  "siteSearch": "none"
  },
  "osm:node/10824478899": {
   "id": "osm:node/10824478899",
@@ -16702,7 +16704,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-jg9ueei6l"
+  "pid": "sn-jg9ueei6l",
+  "siteSearchAt": "2026-12-13",
+  "siteSearch": "none"
  },
  "osm:node/11874904270": {
   "id": "osm:node/11874904270",
@@ -17623,7 +17627,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-51knypx6t"
+  "pid": "sn-51knypx6t",
+  "siteSearchAt": "2026-12-13",
+  "siteSearch": "none"
  },
  "osm:node/11954434830": {
   "id": "osm:node/11954434830",
@@ -21513,7 +21519,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-qxyq9wu7h"
+  "pid": "sn-qxyq9wu7h",
+  "siteSearchAt": "2026-12-13",
+  "siteSearch": "none"
  },
  "osm:node/12192660304": {
   "id": "osm:node/12192660304",
@@ -69325,7 +69333,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "classified",
   "firstSeen": "2026-10-06",
   "lastSeen": "2026-11-24",
   "region": "Chobe District",
@@ -69340,7 +69348,25 @@
   "siteSearchAt": "2026-12-12",
   "websiteSource": "search",
   "siteSearch": "found",
-  "lastEvidence": "2026-12-12"
+  "lastEvidence": "2026-12-12",
+  "haiku": {
+   "verdict": "accepted",
+   "category": "safari-lodges",
+   "scope": "whole_property",
+   "confidence": 0.95,
+   "feature": "Lodge located inside Chobe National Park with guided game drives, boat safaris and a river boardwalk",
+   "reason": "The official site describes a lodge inside Chobe National Park offering guided game drives, so it fits safari-lodges as a whole property; the evidence does not describe any sleeping units with a niche design.",
+   "file": "data/pipeline/decisions/2026-12-13/checked.json",
+   "decidedAt": "2026-12-13",
+   "evidenceAt": "2026-12-12T15:45:09.981Z"
+  },
+  "prescreen": {
+   "action": "keep",
+   "rule": "pass",
+   "at": "2026-12-13T10:15:04.428Z",
+   "file": "data/pipeline/decisions/2026-12-13/checked.json",
+   "evidenceAt": "2026-12-12T15:45:09.981Z"
+  }
  },
  "osm:node/2763785709": {
   "id": "osm:node/2763785709",
@@ -73633,7 +73659,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "duplicate",
   "firstSeen": "2026-10-06",
   "lastSeen": "2026-11-24",
   "region": "North-West District",
@@ -73648,7 +73674,18 @@
   "siteSearchAt": "2026-12-12",
   "websiteSource": "search",
   "siteSearch": "found",
-  "lastEvidence": "2026-12-12"
+  "lastEvidence": "2026-12-12",
+  "haiku": {
+   "verdict": "duplicate",
+   "category": "safari-lodges",
+   "scope": "whole_property",
+   "confidence": 0.9,
+   "feature": "Tented safari camp on a private concession bordering Moremi Game Reserve, with game drives, boat trips and tents on raised wooden platforms",
+   "reason": "The official &Beyond site describes a nine-tent safari camp on a private concession with game drives, so it fits safari-lodges; the tents on raised platforms under trees were not treated as treehouses because the stay is a tented safari camp.",
+   "file": "data/pipeline/decisions/2026-12-13/checked.json",
+   "decidedAt": "2026-12-13",
+   "evidenceAt": "2026-12-12T15:45:09.983Z"
+  }
  },
  "osm:node/3009249952": {
   "id": "osm:node/3009249952",
@@ -152773,7 +152810,7 @@
   ],
   "lat": -18.9988967,
   "lng": 23.7702263,
-  "website": null,
+  "website": "https://naturalselection.travel/camps/hyena-pan/",
   "wikidata": null,
   "country": "Botswana",
   "city": "North-West District",
@@ -152792,7 +152829,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-6j2ouhi8g"
+  "pid": "sn-6j2ouhi8g",
+  "siteSearchAt": "2026-12-13",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/8231329807": {
   "id": "osm:node/8231329807",
@@ -159595,7 +159635,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-10",
   "region": "Kilifi County",
@@ -162296,7 +162336,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-5mose2orj"
+  "pid": "sn-5mose2orj",
+  "siteSearchAt": "2026-12-13",
+  "siteSearch": "none"
  },
  "osm:node/9415671009": {
   "id": "osm:node/9415671009",
@@ -163474,7 +163516,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-7heuvwo6e"
+  "pid": "sn-7heuvwo6e",
+  "siteSearchAt": "2026-12-13",
+  "siteSearch": "none"
  },
  "osm:node/9549364464": {
   "id": "osm:node/9549364464",
@@ -184441,7 +184485,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-n0f5nxydc"
+  "pid": "sn-n0f5nxydc",
+  "siteSearchAt": "2026-12-13",
+  "siteSearch": "none"
  },
  "osm:way/117368621": {
   "id": "osm:way/117368621",
@@ -184470,7 +184516,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-1r65xciqf"
+  "pid": "sn-1r65xciqf",
+  "siteSearchAt": "2026-12-13",
+  "siteSearch": "none"
  },
  "osm:way/117553393": {
   "id": "osm:way/117553393",
@@ -213266,7 +213314,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-gqnmr1t0o"
+  "pid": "sn-gqnmr1t0o",
+  "siteSearchAt": "2026-12-13",
+  "siteSearch": "none"
  },
  "osm:way/192583614": {
   "id": "osm:way/192583614",
@@ -233042,7 +233092,7 @@
   ],
   "lat": -17.7957689,
   "lng": 25.2366241,
-  "website": null,
+  "website": "https://bushtracksafrica.com/",
   "wikidata": null,
   "country": "Botswana",
   "city": "Chobe District",
@@ -233061,7 +233111,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-5swospvko"
+  "pid": "sn-5swospvko",
+  "siteSearchAt": "2026-12-13",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:way/306724941": {
   "id": "osm:way/306724941",
@@ -237642,7 +237695,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-5f6gj2k4l"
+  "pid": "sn-5f6gj2k4l",
+  "siteSearchAt": "2026-12-13",
+  "siteSearch": "none"
  },
  "osm:way/335284257": {
   "id": "osm:way/335284257",
@@ -245772,7 +245827,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-rcdepyqi7"
+  "pid": "sn-rcdepyqi7",
+  "siteSearchAt": "2026-12-13",
+  "siteSearch": "none"
  },
  "osm:way/395286356": {
   "id": "osm:way/395286356",
@@ -247768,7 +247825,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-hblxx312r"
+  "pid": "sn-hblxx312r",
+  "siteSearchAt": "2026-12-13",
+  "siteSearch": "none"
  },
  "osm:way/410537902": {
   "id": "osm:way/410537902",
@@ -247797,7 +247856,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-3reld4kfc"
+  "pid": "sn-3reld4kfc",
+  "siteSearchAt": "2026-12-13",
+  "siteSearch": "none"
  },
  "osm:way/410537931": {
   "id": "osm:way/410537931",
@@ -258256,7 +258317,7 @@
   ],
   "lat": -18.246862,
   "lng": 23.9587743,
-  "website": null,
+  "website": "https://africanbushcamps.com/experiences/linyanti-bush-camp/",
   "wikidata": null,
   "country": "Botswana",
   "city": "Chobe District",
@@ -258275,7 +258336,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-yxhbu7ajg"
+  "pid": "sn-yxhbu7ajg",
+  "siteSearchAt": "2026-12-13",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:way/510707138": {
   "id": "osm:way/510707138",
@@ -264685,7 +264749,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-xukil1yso"
+  "pid": "sn-xukil1yso",
+  "siteSearchAt": "2026-12-13",
+  "siteSearch": "none"
  },
  "osm:way/58993067": {
   "id": "osm:way/58993067",
@@ -264866,7 +264932,7 @@
   ],
   "lat": -18.354803,
   "lng": 23.8381963,
-  "website": null,
+  "website": "https://wilderness-safaris.com/our-camps/camps/linyanti-tented-camp",
   "wikidata": null,
   "country": "Botswana",
   "city": "North-West District",
@@ -264885,7 +264951,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-u46dybuid"
+  "pid": "sn-u46dybuid",
+  "siteSearchAt": "2026-12-13",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:way/594054563": {
   "id": "osm:way/594054563",
@@ -265206,7 +265275,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-c5ffibr5v"
+  "pid": "sn-c5ffibr5v",
+  "siteSearchAt": "2026-12-13",
+  "siteSearch": "none"
  },
  "osm:way/60043453": {
   "id": "osm:way/60043453",
@@ -273300,7 +273371,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-scj0ydf1s"
+  "pid": "sn-scj0ydf1s",
+  "siteSearchAt": "2026-12-13",
+  "siteSearch": "none"
  },
  "osm:way/730227386": {
   "id": "osm:way/730227386",
@@ -280537,7 +280610,7 @@
    "stars": "5"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-12",
   "region": "Occitania",
@@ -280553,12 +280626,23 @@
   },
   "checkedAt": "2026-09-29",
   "reasons": [
-   "no category evidence on official website"
+   "haiku: The queued bubble-hotels match rests only on the name Aquabulle, which the site describes as a new pool and Premium area opening in 2027, not as sleeping bubbles; the fetched pages are a general campsite, and the listed website points to a different camp page (secrets_de_camargue) than the pages fetched (les_petits_camarguais)."
   ],
   "lastEvidence": "2026-12-12",
   "noEvidence": 2,
   "noEvidenceAt": "2026-11-12T08:26:49.917Z",
-  "pid": "sn-602qy7jtf"
+  "pid": "sn-602qy7jtf",
+  "haiku": {
+   "verdict": "rejected",
+   "category": null,
+   "scope": "name_only",
+   "confidence": 0.4,
+   "feature": null,
+   "reason": "The queued bubble-hotels match rests only on the name Aquabulle, which the site describes as a new pool and Premium area opening in 2027, not as sleeping bubbles; the fetched pages are a general campsite, and the listed website points to a different camp page (secrets_de_camargue) than the pages fetched (les_petits_camarguais).",
+   "file": "data/pipeline/decisions/2026-12-13/checked.json",
+   "decidedAt": "2026-12-13",
+   "evidenceAt": "2026-12-12T15:45:17.798Z"
+  }
  },
  "osm:way/846249787": {
   "id": "osm:way/846249787",

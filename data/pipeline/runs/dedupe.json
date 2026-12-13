@@ -1,18 +1,16 @@
 {
- "at": "2026-12-12T15:45:09.489Z",
+ "at": "2026-12-13T10:15:04.338Z",
  "ok": true,
  "properties": 8545,
  "groupsWithSeveralRecords": 398,
  "newIds": 0,
- "idsMerged": 1,
+ "idsMerged": 0,
  "largeGroupsSkipped": 5,
- "duplicates": 1,
+ "duplicates": 0,
  "inReviewQueue": 0,
  "ofPage": 0,
- "ofCandidate": 1,
- "byReason": {
-  "same official domain": 1
- },
+ "ofCandidate": 0,
+ "byReason": {},
  "alreadyHasPage": 0,
- "possibleInReviewQueue": 12
+ "possibleInReviewQueue": 11
 }
