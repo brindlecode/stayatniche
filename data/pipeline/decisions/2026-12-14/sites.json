@@ -1,0 +1,22 @@
+[
+  { "id": "osm:node/12412922104", "url": null, "title": null, "why": "Only booking and travel listings in the results." },
+  { "id": "osm:node/13968211196", "url": null, "title": null, "why": "Only booking listings and a holiday-home listing; no own site." },
+  { "id": "osm:node/1831404221", "url": "https://paradores.es/en/parador-de-lorca", "title": "parador de lorca", "why": "Official Paradores chain page for the Parador de Lorca, which sits in the Lorca castle." },
+  { "id": "osm:node/2453298270", "url": null, "title": null, "why": "Only the town council's listing and pilgrim directories; the albergue has no own site." },
+  { "id": "osm:node/2523038548", "url": null, "title": null, "why": "Only a different municipality's website and tourism pages were found." },
+  { "id": "osm:node/3218416172", "url": null, "title": null, "why": "Only the town council listing and pilgrim directories; no albergue site." },
+  { "id": "osm:node/4005987737", "url": null, "title": null, "why": "Only booking and travel listings in the results." },
+  { "id": "osm:node/4073294984", "url": null, "title": null, "why": "Only rural-rental listing sites in the results." },
+  { "id": "osm:node/437534248", "url": null, "title": null, "why": "Only booking listings in the results." },
+  { "id": "osm:node/4732177929", "url": null, "title": null, "why": "Only booking and travel listings; the town hall site is not the hotel." },
+  { "id": "osm:node/4830713813", "url": null, "title": null, "why": "Only booking and listing sites in the results." },
+  { "id": "osm:node/5340857160", "url": null, "title": null, "why": "Only the municipal site and tourism pages; no castle or property site." },
+  { "id": "osm:node/5394633136", "url": null, "title": null, "why": "Only tourism and rental listing pages; no own site." },
+  { "id": "osm:node/5406320520", "url": null, "title": null, "why": "Only the regional tourism listing; no own site." },
+  { "id": "osm:node/5565297598", "url": null, "title": null, "why": "Only the town site and Spain.info pages; no castle or property site." },
+  { "id": "osm:node/5628210152", "url": null, "title": null, "why": "No matching property site; results were for other places." },
+  { "id": "osm:node/5807599575", "url": null, "title": null, "why": "Only municipal and regional pages, none specific to this property." },
+  { "id": "osm:node/6087612864", "url": null, "title": null, "why": "Only tourism and pilgrim listing pages; no own site." },
+  { "id": "osm:node/7868164017", "url": null, "title": null, "why": "Only booking listings for a Flatguest unit; no own site." },
+  { "id": "osm:relation/357404", "url": "https://www.barcelo.com/de-de/barcelo-fuerteventura-castillo/", "title": "barcelo fuerteventura castillo", "why": "Barcelo hotel group's own page for the Barcelo Fuerteventura Castillo in Caleta de Fuste, Fuerteventura." }
+]

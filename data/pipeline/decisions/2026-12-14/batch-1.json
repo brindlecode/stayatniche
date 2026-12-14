@@ -1,0 +1,196 @@
+[
+  {
+    "id": "osm:node/10308708282",
+    "is_lodging": true,
+    "operating_status": "unknown",
+    "category": "desert-camps",
+    "also_fits": [],
+    "niche_scope": "some_units",
+    "niche_unit_count": null,
+    "niche_feature": "Bedouin tented camp inside the Wadi Rum protected area, offered by a tour company",
+    "category_quote": "An authentic Bedouin camp in the heart of the Wadi Rum desert.",
+    "confidence": 0.6,
+    "red_flags": ["tour_operator"],
+    "other_niche_type": null,
+    "official_name": "Wadi Rum Eco Tours Bedouin Camp",
+    "property_type": "camp",
+    "address": null,
+    "room_count": null,
+    "amenities": [],
+    "highlights": [
+      {
+        "text": "Overnight stay inside Wadi Rum Protected Area, a UNESCO World Heritage Site",
+        "quote": "Stay overnight inside Wadi Rum Protected Area - UNESCO World Heritage Site"
+      },
+      {
+        "text": "Under-the-stars campfire stay with stargazing",
+        "quote": "Enjoy the silence around the campfire under an infinitely starry night sky and shooting stars."
+      }
+    ],
+    "season": null,
+    "check_in": null,
+    "check_out": null,
+    "access": null,
+    "audience": "unknown",
+    "best_for": [],
+    "reason": "The site is mainly a Wadi Rum tour operator, but it also offers a Bedouin camp stay in the desert, which fits desert-camps for some units; the site does not give a unit count, so scope is some_units and confidence is moderate."
+  },
+  {
+    "id": "osm:node/8224187825",
+    "is_lodging": false,
+    "operating_status": "unknown",
+    "category": null,
+    "also_fits": [],
+    "niche_scope": "unclear",
+    "niche_unit_count": null,
+    "niche_feature": null,
+    "category_quote": null,
+    "confidence": 0.1,
+    "red_flags": [],
+    "other_niche_type": null,
+    "official_name": "Hyena Pan Tented Camp",
+    "property_type": "camp",
+    "address": null,
+    "room_count": null,
+    "amenities": [],
+    "highlights": [],
+    "season": null,
+    "check_in": null,
+    "check_out": null,
+    "access": null,
+    "audience": "unknown",
+    "best_for": [],
+    "reason": "Not evidence for this property: the search-found site (naturalselection.travel) describes Elephant Pan in Khwai Private Reserve, and Hyena Pan is not mentioned on any page, so no lodging or safari-lodge fact can be taken from it."
+  },
+  {
+    "id": "osm:way/306724805",
+    "is_lodging": false,
+    "operating_status": "unknown",
+    "category": null,
+    "also_fits": [],
+    "niche_scope": "name_only",
+    "niche_unit_count": null,
+    "niche_feature": null,
+    "category_quote": null,
+    "confidence": 0.85,
+    "red_flags": ["tour_operator"],
+    "other_niche_type": null,
+    "official_name": "Bushtracks Africa",
+    "property_type": "other",
+    "address": null,
+    "room_count": null,
+    "amenities": [],
+    "highlights": [],
+    "season": null,
+    "check_in": null,
+    "check_out": null,
+    "access": null,
+    "audience": "unknown",
+    "best_for": [],
+    "reason": "The site describes a Victoria Falls destination management company and tour operator, not a place to stay; the OSM hostel tag and the safari name do not make it a lodging, so it is rejected."
+  },
+  {
+    "id": "osm:way/510365875",
+    "is_lodging": true,
+    "operating_status": "open",
+    "category": "safari-lodges",
+    "also_fits": [],
+    "niche_scope": "whole_property",
+    "niche_unit_count": 6,
+    "niche_feature": "Tented safari camp in a private concession on the Chobe National Park border, with game drives and mokoro trips",
+    "category_quote": "At Linyanti Bush Camp, embark on remarkable game drives and walking safaris.",
+    "confidence": 0.9,
+    "red_flags": [],
+    "other_niche_type": null,
+    "official_name": "Linyanti Bush Camp",
+    "property_type": "camp",
+    "address": null,
+    "room_count": {
+      "value": 6,
+      "quote": "six luxury tented suites boast private viewing decks with sweeping views"
+    },
+    "amenities": [
+      {
+        "text": "Swimming pool",
+        "quote": "Spend the afternoon basking in the sun and enjoying refreshing dips in the swimming pool."
+      },
+      {
+        "text": "Communal firepit",
+        "quote": "unwind and share stories by the communal firepit"
+      }
+    ],
+    "highlights": [
+      {
+        "text": "Mokoro safaris in the Linyanti Wetlands",
+        "quote": "Traditional mokoro safaris through the shallow waterways of the Linyanti Wetlands"
+      },
+      {
+        "text": "Helicopter scenic flights over the concession",
+        "quote": "Take in breathtaking aerial views with a helicopter ride over the concession"
+      }
+    ],
+    "season": null,
+    "check_in": null,
+    "check_out": null,
+    "access": null,
+    "audience": "unknown",
+    "best_for": [],
+    "reason": "The site (found by search, and about this camp) describes six tented suites in a private concession bordering Chobe National Park, offering game drives, so it fits safari-lodges as a whole property; no reviewer question was asked."
+  },
+  {
+    "id": "osm:way/593578442",
+    "is_lodging": true,
+    "operating_status": "open",
+    "category": "safari-lodges",
+    "also_fits": [],
+    "niche_scope": "whole_property",
+    "niche_unit_count": 4,
+    "niche_feature": "Small tented safari camp in the Linyanti Wildlife Reserve, Botswana, with game drives",
+    "category_quote": "tented accommodation styled to evoke the original spirit of safari, but amped up on comfort.",
+    "confidence": 0.9,
+    "red_flags": [],
+    "other_niche_type": null,
+    "official_name": "Wilderness Linyanti Tented Camp",
+    "property_type": "camp",
+    "address": "Linyanti Region, Botswana",
+    "room_count": {
+      "value": 4,
+      "quote": "the style of our four spacious, en-suite tents"
+    },
+    "amenities": [
+      {
+        "text": "Swimming pool",
+        "quote": "Start your morning with a refreshing dip, or cool down on a hot afternoon."
+      },
+      {
+        "text": "Wi-Fi",
+        "quote": "Stay connected with friends and family."
+      },
+      {
+        "text": "Wildlife hide",
+        "quote": "Bring a pair of binoculars and your camera, and spend time in the hide."
+      },
+      {
+        "text": "Fully inclusive rate covering meals and camp activities",
+        "quote": "The fully inclusive rate covers your accommodation, all meals, twice-daily camp activities, park fees, laundry"
+      }
+    ],
+    "highlights": [
+      {
+        "text": "Exceptional game viewing in an untouched wilderness",
+        "quote": "Revel in this untouched tract of wilderness with exceptional game viewing"
+      },
+      {
+        "text": "Remote private safari experience",
+        "quote": "Remote, exclusive and supremely charming, the camp offers an exceptional private safari experience."
+      }
+    ],
+    "season": null,
+    "check_in": null,
+    "check_out": null,
+    "access": null,
+    "audience": "unknown",
+    "best_for": [],
+    "reason": "The site (found by search, and about this camp) describes a four-tent safari camp in the Linyanti Wildlife Reserve with game viewing, so it fits safari-lodges as a whole property; no reviewer question was asked."
+  }
+]

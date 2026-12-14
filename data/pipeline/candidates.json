@@ -3581,7 +3581,7 @@
    "tourism": "camp_site"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-04",
   "lastSeen": "2026-12-13",
   "region": "Aqaba",
@@ -3594,12 +3594,23 @@
   },
   "checkedAt": "2026-10-04",
   "reasons": [
-   "no category evidence on official website"
+   "haiku: The site is mainly a Wadi Rum tour operator, but it also offers a Bedouin camp stay in the desert, which fits desert-camps for some units; the site does not give a unit count, so scope is some_units and confidence is moderate."
   ],
   "lastEvidence": "2026-12-13",
   "noEvidence": 2,
   "noEvidenceAt": "2026-11-13T08:11:26.171Z",
-  "pid": "sn-32530o7bj"
+  "pid": "sn-32530o7bj",
+  "haiku": {
+   "verdict": "rejected",
+   "category": "desert-camps",
+   "scope": "some_units",
+   "confidence": 0.6,
+   "feature": "Bedouin tented camp inside the Wadi Rum protected area, offered by a tour company",
+   "reason": "The site is mainly a Wadi Rum tour operator, but it also offers a Bedouin camp stay in the desert, which fits desert-camps for some units; the site does not give a unit count, so scope is some_units and confidence is moderate.",
+   "file": "data/pipeline/decisions/2026-12-14/checked.json",
+   "decidedAt": "2026-12-14",
+   "evidenceAt": "2026-12-13T14:34:44.849Z"
+  }
  },
  "osm:node/10314441934": {
   "id": "osm:node/10314441934",
@@ -5094,7 +5105,7 @@
    "stars": "5"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-10",
   "region": null,
@@ -24152,7 +24163,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-f7dz3ud8i"
+  "pid": "sn-f7dz3ud8i",
+  "siteSearchAt": "2026-12-14",
+  "siteSearch": "none"
  },
  "osm:node/1241640496": {
   "id": "osm:node/1241640496",
@@ -43500,7 +43513,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-2ue5a1s7x"
+  "pid": "sn-2ue5a1s7x",
+  "siteSearchAt": "2026-12-14",
+  "siteSearch": "none"
  },
  "osm:node/13968685302": {
   "id": "osm:node/13968685302",
@@ -56985,7 +57000,7 @@
   ],
   "lat": 37.6778096,
   "lng": -1.7045624,
-  "website": null,
+  "website": "https://paradores.es/en/parador-de-lorca",
   "wikidata": null,
   "country": "Spain",
   "city": "Lorca",
@@ -57004,7 +57019,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-iuioxdtzn"
+  "pid": "sn-iuioxdtzn",
+  "siteSearchAt": "2026-12-14",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/1833032040": {
   "id": "osm:node/1833032040",
@@ -64749,7 +64767,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-kd8xr8jto"
+  "pid": "sn-kd8xr8jto",
+  "siteSearchAt": "2026-12-14",
+  "siteSearch": "none"
  },
  "osm:node/2455282164": {
   "id": "osm:node/2455282164",
@@ -66181,7 +66201,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-pxfl0ixpp"
+  "pid": "sn-pxfl0ixpp",
+  "siteSearchAt": "2026-12-14",
+  "siteSearch": "none"
  },
  "osm:node/2523468190": {
   "id": "osm:node/2523468190",
@@ -77918,7 +77940,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-kj6jkjdr7"
+  "pid": "sn-kj6jkjdr7",
+  "siteSearchAt": "2026-12-14",
+  "siteSearch": "none"
  },
  "osm:node/3220431981": {
   "id": "osm:node/3220431981",
@@ -91690,7 +91714,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ppjsidul9"
+  "pid": "sn-ppjsidul9",
+  "siteSearchAt": "2026-12-14",
+  "siteSearch": "none"
  },
  "osm:node/4006589311": {
   "id": "osm:node/4006589311",
@@ -92852,7 +92878,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ua0zzw0so"
+  "pid": "sn-ua0zzw0so",
+  "siteSearchAt": "2026-12-14",
+  "siteSearch": "none"
  },
  "osm:node/4088602216": {
   "id": "osm:node/4088602216",
@@ -99528,7 +99556,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-oxj52dnj2"
+  "pid": "sn-oxj52dnj2",
+  "siteSearchAt": "2026-12-14",
+  "siteSearch": "none"
  },
  "osm:node/4377240757": {
   "id": "osm:node/4377240757",
@@ -107792,7 +107822,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-kxa7ouof1"
+  "pid": "sn-kxa7ouof1",
+  "siteSearchAt": "2026-12-14",
+  "siteSearch": "none"
  },
  "osm:node/4732235023": {
   "id": "osm:node/4732235023",
@@ -109629,7 +109661,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-0ifc0yyhu"
+  "pid": "sn-0ifc0yyhu",
+  "siteSearchAt": "2026-12-14",
+  "siteSearch": "none"
  },
  "osm:node/4833116122": {
   "id": "osm:node/4833116122",
@@ -118860,7 +118894,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-milcz7o4b"
+  "pid": "sn-milcz7o4b",
+  "siteSearchAt": "2026-12-14",
+  "siteSearch": "none"
  },
  "osm:node/534423536": {
   "id": "osm:node/534423536",
@@ -120036,7 +120072,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-thudc64rq"
+  "pid": "sn-thudc64rq",
+  "siteSearchAt": "2026-12-14",
+  "siteSearch": "none"
  },
  "osm:node/5395462003": {
   "id": "osm:node/5395462003",
@@ -120565,7 +120603,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-t25jmej0j"
+  "pid": "sn-t25jmej0j",
+  "siteSearchAt": "2026-12-14",
+  "siteSearch": "none"
  },
  "osm:node/5406569722": {
   "id": "osm:node/5406569722",
@@ -122991,7 +123031,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-csges9qi9"
+  "pid": "sn-csges9qi9",
+  "siteSearchAt": "2026-12-14",
+  "siteSearch": "none"
  },
  "osm:node/5567709522": {
   "id": "osm:node/5567709522",
@@ -123962,7 +124004,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-gvz0y6n0e"
+  "pid": "sn-gvz0y6n0e",
+  "siteSearchAt": "2026-12-14",
+  "siteSearch": "none"
  },
  "osm:node/5628630222": {
   "id": "osm:node/5628630222",
@@ -126636,7 +126680,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-lh9z1y1ul"
+  "pid": "sn-lh9z1y1ul",
+  "siteSearchAt": "2026-12-14",
+  "siteSearch": "none"
  },
  "osm:node/5811021535": {
   "id": "osm:node/5811021535",
@@ -130636,7 +130682,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-mr0kizen2"
+  "pid": "sn-mr0kizen2",
+  "siteSearchAt": "2026-12-14",
+  "siteSearch": "none"
  },
  "osm:node/6087843285": {
   "id": "osm:node/6087843285",
@@ -150493,7 +150541,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-t10chnsaz"
+  "pid": "sn-t10chnsaz",
+  "siteSearchAt": "2026-12-14",
+  "siteSearch": "none"
  },
  "osm:node/7873812993": {
   "id": "osm:node/7873812993",
@@ -152871,7 +152921,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-06",
   "lastSeen": "2026-11-24",
   "region": "North-West District",
@@ -152880,13 +152930,24 @@
   "evidence": null,
   "checkedAt": "2026-10-09",
   "reasons": [
-   "no category evidence on official website"
+   "haiku: Not evidence for this property: the search-found site (naturalselection.travel) describes Elephant Pan in Khwai Private Reserve, and Hyena Pan is not mentioned on any page, so no lodging or safari-lodge fact can be taken from it."
   ],
   "pid": "sn-6j2ouhi8g",
   "siteSearchAt": "2026-12-13",
   "websiteSource": "search",
   "siteSearch": "found",
-  "lastEvidence": "2026-12-13"
+  "lastEvidence": "2026-12-13",
+  "haiku": {
+   "verdict": "rejected",
+   "category": null,
+   "scope": "unclear",
+   "confidence": 0.1,
+   "feature": null,
+   "reason": "Not evidence for this property: the search-found site (naturalselection.travel) describes Elephant Pan in Khwai Private Reserve, and Hyena Pan is not mentioned on any page, so no lodging or safari-lodge fact can be taken from it.",
+   "file": "data/pipeline/decisions/2026-12-14/checked.json",
+   "decidedAt": "2026-12-14",
+   "evidenceAt": "2026-12-13T14:34:39.444Z"
+  }
  },
  "osm:node/8231329807": {
   "id": "osm:node/8231329807",
@@ -159689,7 +159750,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-10",
   "region": "Kilifi County",
@@ -172401,7 +172462,7 @@
   ],
   "lat": 28.3949319,
   "lng": -13.8550469,
-  "website": null,
+  "website": "https://www.barcelo.com/de-de/barcelo-fuerteventura-castillo/",
   "wikidata": null,
   "country": "Spain",
   "city": "Antigua",
@@ -172420,7 +172481,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-dxhzdp6ds"
+  "pid": "sn-dxhzdp6ds",
+  "siteSearchAt": "2026-12-14",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:relation/3690160": {
   "id": "osm:relation/3690160",
@@ -233159,7 +233223,7 @@
    "tourism": "hostel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-06",
   "lastSeen": "2026-11-24",
   "region": "Chobe District",
@@ -233168,13 +233232,24 @@
   "evidence": null,
   "checkedAt": "2026-10-10",
   "reasons": [
-   "no category evidence on official website"
+   "haiku: The site describes a Victoria Falls destination management company and tour operator, not a place to stay; the OSM hostel tag and the safari name do not make it a lodging, so it is rejected."
   ],
   "pid": "sn-5swospvko",
   "siteSearchAt": "2026-12-13",
   "websiteSource": "search",
   "siteSearch": "found",
-  "lastEvidence": "2026-12-13"
+  "lastEvidence": "2026-12-13",
+  "haiku": {
+   "verdict": "rejected",
+   "category": null,
+   "scope": "name_only",
+   "confidence": 0.85,
+   "feature": null,
+   "reason": "The site describes a Victoria Falls destination management company and tour operator, not a place to stay; the OSM hostel tag and the safari name do not make it a lodging, so it is rejected.",
+   "file": "data/pipeline/decisions/2026-12-14/checked.json",
+   "decidedAt": "2026-12-14",
+   "evidenceAt": "2026-12-13T14:34:39.481Z"
+  }
  },
  "osm:way/306724941": {
   "id": "osm:way/306724941",
@@ -258386,7 +258461,7 @@
    "tourism": "camp_site"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "classified",
   "firstSeen": "2026-10-06",
   "lastSeen": "2026-11-24",
   "region": "Chobe District",
@@ -258401,7 +258476,25 @@
   "siteSearchAt": "2026-12-13",
   "websiteSource": "search",
   "siteSearch": "found",
-  "lastEvidence": "2026-12-13"
+  "lastEvidence": "2026-12-13",
+  "haiku": {
+   "verdict": "accepted",
+   "category": "safari-lodges",
+   "scope": "whole_property",
+   "confidence": 0.9,
+   "feature": "Tented safari camp in a private concession on the Chobe National Park border, with game drives and mokoro trips",
+   "reason": "The site (found by search, and about this camp) describes six tented suites in a private concession bordering Chobe National Park, offering game drives, so it fits safari-lodges as a whole property; no reviewer question was asked.",
+   "file": "data/pipeline/decisions/2026-12-14/checked.json",
+   "decidedAt": "2026-12-14",
+   "evidenceAt": "2026-12-13T14:34:39.482Z"
+  },
+  "prescreen": {
+   "action": "keep",
+   "rule": "pass",
+   "at": "2026-12-14T10:15:15.261Z",
+   "file": "data/pipeline/decisions/2026-12-14/checked.json",
+   "evidenceAt": "2026-12-13T14:34:39.482Z"
+  }
  },
  "osm:way/510707138": {
   "id": "osm:way/510707138",
@@ -265002,7 +265095,7 @@
    "tourism": "camp_site"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "classified",
   "firstSeen": "2026-10-06",
   "lastSeen": "2026-11-24",
   "region": "North-West District",
@@ -265017,7 +265110,25 @@
   "siteSearchAt": "2026-12-13",
   "websiteSource": "search",
   "siteSearch": "found",
-  "lastEvidence": "2026-12-13"
+  "lastEvidence": "2026-12-13",
+  "haiku": {
+   "verdict": "accepted",
+   "category": "safari-lodges",
+   "scope": "whole_property",
+   "confidence": 0.9,
+   "feature": "Small tented safari camp in the Linyanti Wildlife Reserve, Botswana, with game drives",
+   "reason": "The site (found by search, and about this camp) describes a four-tent safari camp in the Linyanti Wildlife Reserve with game viewing, so it fits safari-lodges as a whole property; no reviewer question was asked.",
+   "file": "data/pipeline/decisions/2026-12-14/checked.json",
+   "decidedAt": "2026-12-14",
+   "evidenceAt": "2026-12-13T14:34:39.483Z"
+  },
+  "prescreen": {
+   "action": "keep",
+   "rule": "pass",
+   "at": "2026-12-14T10:15:15.261Z",
+   "file": "data/pipeline/decisions/2026-12-14/checked.json",
+   "evidenceAt": "2026-12-13T14:34:39.483Z"
+  }
  },
  "osm:way/594054563": {
   "id": "osm:way/594054563",
