@@ -1,18 +1,17 @@
 {
- "at": "2026-12-13T14:34:49.541Z",
+ "at": "2026-12-14T15:52:20.387Z",
  "ok": true,
- "asked": 51,
- "packs": 5,
- "nothingReadable": 46,
+ "asked": 45,
+ "packs": 6,
+ "nothingReadable": 39,
  "errors": 0,
  "requeuedLostPacks": 0,
  "reasons": {
-  "website fetch failed: 403": 4,
-  "website fetch failed: 404": 2,
-  "website fetch failed: 500": 1,
-  "website fetch failed: no connection": 17,
-  "robots.txt disallows fetching": 3,
-  "website fetch failed: 410": 1,
-  "no website known": 18
+  "website fetch failed: 403": 9,
+  "no website known": 10,
+  "website fetch failed: no connection": 12,
+  "robots.txt disallows fetching": 1,
+  "website fetch failed: 404": 5,
+  "website fetch failed: 500": 2
  }
 }
