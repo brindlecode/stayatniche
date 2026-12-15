@@ -5105,7 +5105,7 @@
    "stars": "5"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-10",
   "region": null,
@@ -50838,7 +50838,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "verified",
+  "status": "rejected",
   "firstSeen": "2026-12-14",
   "lastSeen": "2026-12-14",
   "region": null,
@@ -50853,9 +50853,22 @@
    "snippet": "▷ The Jungle Containers - Quepos Turismo I➨⭐ Ubicado a un breve trayecto del Parque Nacional Manuel Antonio, mezcla lo mejor de la naturaleza con una pincelada moderna.  ▷ The Jungle Containers - Quepos Turismo Saltar al contenido Menú Menú 🏠 Inicio 🏝️ Actividades 🐒 Parque Nacional Manuel Antonio 🏖️ Playas 🍽️ ¿Dónde comer? 🏨 ¿Dónde dormir? The Jung"
   },
   "checkedAt": "2026-12-14",
-  "reasons": [],
+  "reasons": [
+   "haiku: The name suggests a jungle lodge, but the site describes air-conditioned rooms in central Quepos and explicitly says guests should not imagine a metal container in the jungle, so it does not fit jungle-lodges."
+  ],
   "pid": "sn-rp4wo8sqm",
-  "lastEvidence": "2026-12-14"
+  "lastEvidence": "2026-12-14",
+  "haiku": {
+   "verdict": "rejected",
+   "category": null,
+   "scope": "name_only",
+   "confidence": 0.5,
+   "feature": null,
+   "reason": "The name suggests a jungle lodge, but the site describes air-conditioned rooms in central Quepos and explicitly says guests should not imagine a metal container in the jungle, so it does not fit jungle-lodges.",
+   "file": "data/pipeline/decisions/2026-12-15/checked.json",
+   "decidedAt": "2026-12-15",
+   "evidenceAt": "2026-12-14T15:51:27.806Z"
+  }
  },
  "osm:node/14429130601": {
   "id": "osm:node/14429130601",
@@ -50931,7 +50944,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "verified",
+  "status": "classified",
   "firstSeen": "2026-12-14",
   "lastSeen": "2026-12-14",
   "region": "Alajuela Province",
@@ -50948,7 +50961,25 @@
   "checkedAt": "2026-12-14",
   "reasons": [],
   "pid": "sn-jwga2l6i1",
-  "lastEvidence": "2026-12-14"
+  "lastEvidence": "2026-12-14",
+  "haiku": {
+   "verdict": "needs_review",
+   "category": "jungle-lodges",
+   "scope": "whole_property",
+   "confidence": 0.7,
+   "feature": "Lodge set in rainforest near Arenal Volcano, La Fortuna",
+   "reason": "The site describes a lodge surrounded by rainforest in La Fortuna with online booking, which meets the jungle-lodge rule; the rainforest setting is the only niche signal and no room construction is described.",
+   "file": "data/pipeline/decisions/2026-12-15/checked.json",
+   "decidedAt": "2026-12-15",
+   "evidenceAt": "2026-12-14T15:51:27.808Z"
+  },
+  "prescreen": {
+   "action": "keep",
+   "rule": "pass",
+   "at": "2026-12-15T10:15:08.956Z",
+   "file": "data/pipeline/decisions/2026-12-15/checked.json",
+   "evidenceAt": "2026-12-14T15:51:27.808Z"
+  }
  },
  "osm:node/14452176955": {
   "id": "osm:node/14452176955",
@@ -109589,7 +109620,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-11",
   "lastSeen": "2026-12-13",
   "region": "England",
@@ -109602,12 +109633,23 @@
   },
   "checkedAt": "2026-10-11",
   "reasons": [
-   "no category evidence on official website"
+   "haiku: The website returned an unrelated casino review page, so there is no evidence about the property; the cliff idea comes only from the name, and is_lodging rests on the OSM guest_house tag alone."
   ],
   "lastEvidence": "2026-12-14",
   "noEvidence": 2,
   "noEvidenceAt": "2026-11-14T07:43:59.202Z",
-  "pid": "sn-sm1n9a1br"
+  "pid": "sn-sm1n9a1br",
+  "haiku": {
+   "verdict": "rejected",
+   "category": null,
+   "scope": "name_only",
+   "confidence": 0.1,
+   "feature": null,
+   "reason": "The website returned an unrelated casino review page, so there is no evidence about the property; the cliff idea comes only from the name, and is_lodging rests on the OSM guest_house tag alone.",
+   "file": "data/pipeline/decisions/2026-12-15/checked.json",
+   "decidedAt": "2026-12-15",
+   "evidenceAt": "2026-12-14T15:51:42.804Z"
+  }
  },
  "osm:node/4822380367": {
   "id": "osm:node/4822380367",
@@ -148809,7 +148851,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-11",
   "lastSeen": "2026-12-13",
   "region": "England",
@@ -148825,12 +148867,23 @@
   },
   "checkedAt": "2026-10-11",
   "reasons": [
-   "no category evidence on official website"
+   "haiku: The website returned an unrelated casino review page instead of the guest house, so there is no evidence of any cliff-based units; rejected, and is_lodging rests on the OSM guest_house tag alone."
   ],
   "lastEvidence": "2026-12-14",
   "noEvidence": 2,
   "noEvidenceAt": "2026-11-14T07:43:57.954Z",
-  "pid": "sn-93ery6mup"
+  "pid": "sn-93ery6mup",
+  "haiku": {
+   "verdict": "rejected",
+   "category": null,
+   "scope": "unclear",
+   "confidence": 0.1,
+   "feature": null,
+   "reason": "The website returned an unrelated casino review page instead of the guest house, so there is no evidence of any cliff-based units; rejected, and is_lodging rests on the OSM guest_house tag alone.",
+   "file": "data/pipeline/decisions/2026-12-15/checked.json",
+   "decidedAt": "2026-12-15",
+   "evidenceAt": "2026-12-14T15:51:43.373Z"
+  }
  },
  "osm:node/759913127": {
   "id": "osm:node/759913127",
@@ -160050,7 +160103,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-10",
   "region": "Kilifi County",
@@ -172773,7 +172826,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "region": "Canary Islands",
@@ -172782,13 +172835,24 @@
   "evidence": null,
   "checkedAt": "2026-10-09",
   "reasons": [
-   "no category evidence on official website"
+   "haiku: A chain beach hotel with 'Castillo' in its name; the evidence describes no castle, fortress or palace building, so the castle-name false-positive rule applies and it is rejected."
   ],
   "pid": "sn-dxhzdp6ds",
   "siteSearchAt": "2026-12-14",
   "websiteSource": "search",
   "siteSearch": "found",
-  "lastEvidence": "2026-12-14"
+  "lastEvidence": "2026-12-14",
+  "haiku": {
+   "verdict": "rejected",
+   "category": null,
+   "scope": "name_only",
+   "confidence": 0.5,
+   "feature": null,
+   "reason": "A chain beach hotel with 'Castillo' in its name; the evidence describes no castle, fortress or palace building, so the castle-name false-positive rule applies and it is rejected.",
+   "file": "data/pipeline/decisions/2026-12-15/checked.json",
+   "decidedAt": "2026-12-15",
+   "evidenceAt": "2026-12-14T15:51:27.805Z"
+  }
  },
  "osm:relation/3690160": {
   "id": "osm:relation/3690160",
@@ -216360,7 +216424,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-11",
   "lastSeen": "2026-12-13",
   "region": "England",
@@ -216373,12 +216437,23 @@
   },
   "checkedAt": "2026-10-11",
   "reasons": [
-   "no category evidence on official website"
+   "haiku: The only page is a domain-for-sale listing for norcliffehotel.co.uk rather than the hotel, so there is no evidence of its units; rejected, and is_lodging rests on the OSM hotel tag alone."
   ],
   "lastEvidence": "2026-12-14",
   "noEvidence": 2,
   "noEvidenceAt": "2026-11-14T07:43:59.683Z",
-  "pid": "sn-ord7fukij"
+  "pid": "sn-ord7fukij",
+  "haiku": {
+   "verdict": "rejected",
+   "category": null,
+   "scope": "unclear",
+   "confidence": 0.1,
+   "feature": null,
+   "reason": "The only page is a domain-for-sale listing for norcliffehotel.co.uk rather than the hotel, so there is no evidence of its units; rejected, and is_lodging rests on the OSM hotel tag alone.",
+   "file": "data/pipeline/decisions/2026-12-15/checked.json",
+   "decidedAt": "2026-12-15",
+   "evidenceAt": "2026-12-14T15:51:45.583Z"
+  }
  },
  "osm:way/207187501": {
   "id": "osm:way/207187501",

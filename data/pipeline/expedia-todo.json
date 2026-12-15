@@ -1,5 +1,21 @@
 [
  {
+  "id": "osm:node/2760671732",
+  "name": "Chobe Game Lodge",
+  "town": "Chobe District",
+  "region": "Chobe District",
+  "country": "Botswana",
+  "website": "https://www.chobegamelodge.com"
+ },
+ {
+  "id": "osm:node/5167739461",
+  "name": "Loisaba Tented Camp",
+  "town": "Laikipia North",
+  "region": "Laikipia County",
+  "country": "Kenya",
+  "website": "https://minorhotels.com/en/destinations/kenya/laikipia-plateau/elewana-loisaba-tented-camp"
+ },
+ {
   "id": "osm:node/13033435801",
   "name": "Okapuka safari lodge",
   "town": "Khomas",
