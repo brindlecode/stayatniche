@@ -1,0 +1,22 @@
+[
+  { "id": "osm:way/1155322950", "url": null, "title": null, "why": "only booking and listing sites in the results" },
+  { "id": "osm:way/1272044081", "url": null, "title": null, "why": "only booking and listing sites in the results" },
+  { "id": "osm:way/144331747", "url": null, "title": null, "why": "only booking and listing sites in the results" },
+  { "id": "osm:way/164615935", "url": null, "title": null, "why": "only a directory-listed domain (castillobonavia.es) that never appeared as a result, so it is unverified" },
+  { "id": "osm:way/200581742", "url": null, "title": null, "why": "castillodepeniscola.dipcas.es is only named in spain.info text and no page from it appeared in results; unverified" },
+  { "id": "osm:way/222074710", "url": null, "title": null, "why": "only a TripAligner listing with an unrevealed official-website link" },
+  { "id": "osm:way/359550474", "url": null, "title": null, "why": "only the Campingred group's operator listing page, whose title and domain do not name the campsite" },
+  { "id": "osm:way/503167333", "url": null, "title": null, "why": "only unrelated village listings in results" },
+  { "id": "osm:way/516136614", "url": null, "title": null, "why": "only booking and listing sites in the results" },
+  { "id": "osm:way/557389822", "url": null, "title": null, "why": "only a regional tourism listing for an aparthotel, not the property's own site" },
+  { "id": "osm:way/564605003", "url": null, "title": null, "why": "only booking and listing sites, plus a regional listing that is not the property's own site" },
+  { "id": "osm:way/619546324", "url": null, "title": null, "why": "no property match in results; only an unrelated association and a restaurant listing" },
+  { "id": "osm:way/932193151", "url": null, "title": null, "why": "only booking and aggregator listings in results" },
+  { "id": "osm:node/11158975520", "url": null, "title": null, "why": "only third-party listings in results, no own domain" },
+  { "id": "osm:node/1306189678", "url": null, "title": null, "why": "schloss-ranzow.de appears only in snippet text and conflicts with another domain, and chain pages are not the operator's own site; unverified" },
+  { "id": "osm:node/349076989", "url": null, "title": null, "why": "only a third-party aggregator listing in results" },
+  { "id": "osm:node/393350782", "url": null, "title": null, "why": "only third-party listings in results for a differently named hotel" },
+  { "id": "osm:node/5272149958", "url": null, "title": null, "why": "www.schloss-thurnau.de appears only in directory text, never as a result; unverified" },
+  { "id": "osm:node/535076081", "url": null, "title": null, "why": "www.schlosshotellandstuhl.de appears only in directory text, never as a result; unverified" },
+  { "id": "osm:node/10860289835", "url": null, "title": null, "why": "no property match in results, only town and attraction sites" }
+]
