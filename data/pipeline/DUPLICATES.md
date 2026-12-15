@@ -1,9 +1,10 @@
 # Tekrar kayıtlar
 
-Son çalışma: 2026-12-15. Bu çalışmada bulunan: 0 (onay kuyruğundan: 0). Kurallar: `pipeline/identity.mjs`.
+Son çalışma: 2026-12-15. Bu çalışmada bulunan: 1 (onay kuyruğundan: 0). Kurallar: `pipeline/identity.mjs`.
 
 | Kayıt | Durumu | Aynısı | Neden |
 |---|---|---|---|
+| Mfuwe Lodge (`wd:Q6826798`) | weak | The Villas at KuKaya (`wd:Q142469669`, weak) | same official domain |
 
 ## Olası tekrarlar (onay kuyruğunda, değiştirilmedi)
 

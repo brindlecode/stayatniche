@@ -1,18 +1,18 @@
 {
- "at": "2026-11-17T20:08:05.334Z",
- "day": "2026-11-17",
+ "at": "2026-12-15T20:29:18.317Z",
+ "day": "2026-12-15",
  "summary": {
   "ok": true,
   "hotels": 202,
-  "siteOk": 194,
-  "siteDown": 8,
+  "siteOk": 195,
+  "siteDown": 7,
   "noSite": 0,
   "saysClosed": 0,
   "parked": 0,
   "expediaValid": 103,
   "expediaInvalid": 0,
   "expediaStale": 0,
-  "problems": 8
+  "problems": 7
  },
  "results": [
   {
@@ -160,6 +160,7 @@
    "site": {
     "state": "ok",
     "status": 200,
+    "finalUrl": "https://www.andbeyond.com/lodge-editorial/ngorongoro-crater-lodge/?utm_source=instagram&utm_medium=owned-social&utm_campaign=owned-social-global-bofu-ig-about-ngorongoro-crater-lodge",
     "operating": "no closure notice"
    },
    "expedia": {
@@ -269,6 +270,7 @@
    "site": {
     "state": "ok",
     "status": 200,
+    "finalUrl": "https://www.awasi.com/atacama/accommodations",
     "operating": "no closure notice"
    },
    "expedia": {
@@ -460,6 +462,7 @@
    "site": {
     "state": "ok",
     "status": 200,
+    "finalUrl": "https://www.forbestravelguide.com/hotels/bora-bora-french-polynesia/conrad-bora-bora-nui",
     "operating": "no closure notice"
    },
    "expedia": {
@@ -526,7 +529,8 @@
    "url": "https://maasai.com/resorts/campi-ya-kanzi/",
    "site": {
     "state": "ok",
-    "status": 202,
+    "status": 200,
+    "finalUrl": "https://maasai.com/campi-ya-kanzi",
     "operating": "no closure notice"
    },
    "expedia": {
@@ -624,8 +628,8 @@
    "name": "Castello di Guarene",
    "url": "https://castellodiguarene.com/",
    "site": {
-    "state": "http 503",
-    "status": 503,
+    "state": "ok",
+    "status": 200,
     "finalUrl": "https://castellodiguarene.com/it",
     "operating": "no closure notice"
    },
@@ -907,7 +911,7 @@
    "url": "https://desertluxurycamp.com/",
    "site": {
     "state": "ok",
-    "status": 202,
+    "status": 200,
     "operating": "no closure notice"
    },
    "expedia": {
@@ -1513,6 +1517,7 @@
    "site": {
     "state": "ok",
     "status": 200,
+    "finalUrl": "https://beckons.com/longitude-131/",
     "operating": "no closure notice"
    },
    "expedia": {
@@ -1541,6 +1546,7 @@
    "site": {
     "state": "ok",
     "status": 200,
+    "finalUrl": "https://www.kylmapihlaja.com/majoitus/",
     "operating": "no closure notice"
    },
    "expedia": {
@@ -1593,9 +1599,8 @@
    "name": "Melek Cave Hotel",
    "url": "https://melekcave.com/",
    "site": {
-    "state": "ok",
-    "status": 200,
-    "operating": "no closure notice"
+    "state": "error",
+    "note": "UND_ERR_CONNECT_TIMEOUT"
    },
    "expedia": {
     "state": "valid",
@@ -1706,6 +1711,7 @@
    "site": {
     "state": "ok",
     "status": 200,
+    "finalUrl": "https://nihi.com/sumba/villa/mamole-treehouse/",
     "operating": "no closure notice"
    },
    "expedia": {
@@ -1798,9 +1804,8 @@
    "name": "Ottoman Cave Suites",
    "url": "https://www.ottomancavesuites.com/",
    "site": {
-    "state": "ok",
-    "status": 200,
-    "operating": "no closure notice"
+    "state": "error",
+    "note": "The operation was aborted due to timeout"
    },
    "expedia": {
     "state": "valid",
@@ -1881,8 +1886,9 @@
    "name": "Pullman Maldives Maamutaa Resort",
    "url": "https://www.pullmanmaldivesmaamutaa.com/villas-suites/",
    "site": {
-    "state": "error",
-    "note": "fetch failed"
+    "state": "ok",
+    "status": 200,
+    "operating": "no closure notice"
    },
    "expedia": {
     "state": "valid",
@@ -1949,7 +1955,7 @@
    "url": "https://www.manurainforestperu.com/robles-tree-house.php",
    "site": {
     "state": "ok",
-    "status": 202,
+    "status": 200,
     "operating": "no closure notice"
    },
    "expedia": {
@@ -2074,7 +2080,6 @@
    "site": {
     "state": "ok",
     "status": 200,
-    "finalUrl": "https://www.schloss-hotel-korb.com/en",
     "operating": "no closure notice"
    },
    "expedia": {
@@ -2158,7 +2163,8 @@
    "url": "https://www.shintamani.com/wild/",
    "site": {
     "state": "ok",
-    "status": 202,
+    "status": 200,
+    "finalUrl": "https://shintamani.com/wild/",
     "operating": "no closure notice"
    },
    "expedia": {
@@ -2173,7 +2179,7 @@
    "site": {
     "state": "ok",
     "status": 200,
-    "finalUrl": "https://www.signaturecavecappadocia.com/",
+    "finalUrl": "https://signaturecavecappadocia.com/",
     "operating": "no closure notice"
    },
    "expedia": {
@@ -2488,6 +2494,7 @@
    "site": {
     "state": "ok",
     "status": 200,
+    "finalUrl": "https://beckons.com/tierra-patagonia/",
     "operating": "no closure notice"
    },
    "expedia": {
@@ -2526,8 +2533,8 @@
    "name": "Transfagarasan Treehouse Village",
    "url": "https://transfagarasantreehousevillage.com",
    "site": {
-    "state": "http 503",
-    "status": 503,
+    "state": "ok",
+    "status": 200,
     "finalUrl": "https://transfagarasantreehousevillage.com/",
     "operating": "no closure notice"
    },
@@ -2693,9 +2700,8 @@
    "name": "Vuurtoren van Harlingen",
    "url": "https://www.vuurtoren-harlingen.nl/",
    "site": {
-    "state": "http 503",
-    "status": 503,
-    "operating": "no closure notice"
+    "state": "error",
+    "note": "CERT_HAS_EXPIRED"
    },
    "expedia": {
     "state": "no mapping (not_found)"

@@ -2,16 +2,15 @@
 
 # Otel hattı durumu
 
-Güncelleme: 2026-12-14T15:52:21.216Z. Kuyrukta 8626 aday. Sitede yayında 202 otel, 37 taslak (239 dosya).
+Güncelleme: 2026-12-15T20:29:20.417Z. Kuyrukta 8634 aday. Sitede yayında 202 otel, 37 taslak (239 dosya).
 
 ## Dikkat
 
-- ⚠️ Onay kuyruğunda 520 otel bekliyor ve son karar 2026-11-17 tarihli. Hattın geri kalanı bu kararları bekliyor.
-- ⚠️ Kısa liste eski (2026-W50); classifier rutini bu hafta yenisini yapmadı.
+- ⚠️ Onay kuyruğunda 521 otel bekliyor ve son karar 2026-11-17 tarihli. Hattın geri kalanı bu kararları bekliyor.
 
-## Bu haftanın kısa listesi (2026-W50): 40 otel
+## Bu haftanın kısa listesi (2026-W51): 40 otel
 
-Onaylamak istediğiniz numaraları tek mesajda yazın, ör. "1 3 5-9". Listede olup seçmedikleriniz kuyrukta kalır. Onay sayfasının en üstündeki kutuya da yazabilirsiniz. Liste 2026-12-09 tarihinde onay bekleyen 490 aday arasından sıralandı; onaylanan: 0.
+Onaylamak istediğiniz numaraları tek mesajda yazın, ör. "1 3 5-9". Listede olup seçmedikleriniz kuyrukta kalır. Onay sayfasının en üstündeki kutuya da yazabilirsiniz. Liste 2026-12-15 tarihinde onay bekleyen 497 aday arasından sıralandı; onaylanan: 0.
 
 | # | Otel | Yer | Kategori | Niş özelliği | Kaynak | Komisyonlu bağlantı | Durum |
 |---|---|---|---|---|---|---|---|
@@ -44,15 +43,15 @@ Onaylamak istediğiniz numaraları tek mesajda yazın, ör. "1 3 5-9". Listede o
 | 27 | Reserva Natural Margay | Misiones, Argentina | Orman lodge | Misiones'te bir doğa rezervinde, yağmur ormanının içinde dört lüks kulübe. | [resmi site](https://www.reservamargay.com.ar/el-lodge) | kontrol edilmedi | bekliyor |
 | 28 | Iglu-Dorf Zugspitze | Garmisch-Partenkirchen, Germany | Buz / iglo | Zugspitze'de 2.600 m yükseklikte bir iglo köyünde kardan igloolarda geceleme. | [resmi site](https://www.iglu-dorf.com/de/hotel) | hayır | bekliyor |
 | 29 | Train Lodge Hostel Amsterdam | Amsterdam, Netherlands | Tren / vagon | Amsterdam Sloterdijk istasyonunun yanında, özgün tren vagonlarında (eski Zürih–Roma gece treni) kurulmuş bir hostel; konuklar kompartımanlarda uyuyor. | [resmi site](https://trainlodge.com/en/home-page/) | kontrol edilmedi | bekliyor |
-| 30 | Good Hotel London | Greater London, United Kingdom | Yüzen | Otelin tamamı, Londra’daki Royal Victoria rıhtımında yüzen bir otel; Kuzey Denizi’nden çekilerek getirilen eski bir konaklama platformundan dönüştürülmüş. | [resmi site](https://goodhotel.co/london/faq) | kontrol edilmedi | bekliyor |
-| 31 | HT Houseboats | Mielno, Poland | Yüzen | Mielno yakınında Jamno Gölü'nde saunalı, sıcak küvetli lüks yüzen ev kabinleri ve su etkinlikleri paketi. | [resmi site](https://hthouseboats.com/domki) | kontrol edilmedi | bekliyor |
-| 32 | Paolyn Houseboats | Coron, Philippines | Yüzen | Coron Adası'nda özel lagünlerde demirli eko-lüks yüzen evler. | [resmi site](https://www.paolynhouseboatscoronisland.com/) | kontrol edilmedi | bekliyor |
-| 33 | The Ritz-Carlton, Masai Mara Safari Camp | Siana ward, Kenya | Safari | Masai Mara Milli Rezervi'nde ağaç tepeleri arasında lüks çadırlı safari kampı; süitlerde özel dalma havuzu. | [resmi site](https://www.ritzcarlton.com/en/hotels/nbomr-the-ritz-carlton-masai-mara-safari-camp/rooms/) | kontrol edilmedi | bekliyor |
-| 34 | Anabezi Luxury Tented Camp | Lusaka Province, Zambia | Safari | Lower Zambezi Milli Parkı'nda özel dalma havuzlu ve safari turlu lüks çadır kampı. | [resmi site](https://www.anabezi.com/) | kontrol edilmedi | bekliyor |
-| 35 | Nid'en'Ô | Lamothe-Fénelon, France | Ağaç ev | Her birinin özel spa'sı olan beş ağaç ev tarzı kulübe (cabanes dans les arbres). | [resmi site](https://nideno46.com/) | kontrol edilmedi | bekliyor |
-| 36 | Tilenga Safari Lodge | Nwoya, Uganda | Safari | Murchison Falls Milli Parkı içinde lüks çadır odalar ve kulübeler; safari turları ve Nil tekne gezileri. | [resmi site](https://tilengasafarilodge.com/) | kontrol edilmedi | bekliyor |
-| 37 | Clifftop Cabins | Kaikōura District, New Zealand | Uçurum | Kaikoura Yarımadası'nda okyanusa bakan uçurum kenarında üç kendi mutfaklı kulübe. | [resmi site](https://www.clifftopcabins.co.nz/) | hayır | bekliyor |
-| 38 | Buffalo Rock Safari Camp | Mbombela, South Africa | Safari | Kruger'de çitsiz bir arazide ahşap teraslar üzerinde çadır süitler; her gün safari turu. | [resmi site](https://www.buffalorock.co.za/) | kontrol edilmedi | bekliyor |
+| 30 | Chobe Game Lodge | Chobe District, Botswana | Safari | Chobe Ulusal Parkı içinde yer alan, rehberli safari turları, tekne safarileri ve nehir kenarında bir yürüyüş yolu bulunan bir lodge. | [resmi site](https://www.chobegamelodge.com/the-lodge/) | kontrol edilmedi | bekliyor |
+| 31 | Good Hotel London | Greater London, United Kingdom | Yüzen | Otelin tamamı, Londra’daki Royal Victoria rıhtımında yüzen bir otel; Kuzey Denizi’nden çekilerek getirilen eski bir konaklama platformundan dönüştürülmüş. | [resmi site](https://goodhotel.co/london/faq) | kontrol edilmedi | bekliyor |
+| 32 | HT Houseboats | Mielno, Poland | Yüzen | Mielno yakınında Jamno Gölü'nde saunalı, sıcak küvetli lüks yüzen ev kabinleri ve su etkinlikleri paketi. | [resmi site](https://hthouseboats.com/domki) | kontrol edilmedi | bekliyor |
+| 33 | Paolyn Houseboats | Coron, Philippines | Yüzen | Coron Adası'nda özel lagünlerde demirli eko-lüks yüzen evler. | [resmi site](https://www.paolynhouseboatscoronisland.com/) | kontrol edilmedi | bekliyor |
+| 34 | The Ritz-Carlton, Masai Mara Safari Camp | Siana ward, Kenya | Safari | Masai Mara Milli Rezervi'nde ağaç tepeleri arasında lüks çadırlı safari kampı; süitlerde özel dalma havuzu. | [resmi site](https://www.ritzcarlton.com/en/hotels/nbomr-the-ritz-carlton-masai-mara-safari-camp/rooms/) | kontrol edilmedi | bekliyor |
+| 35 | Anabezi Luxury Tented Camp | Lusaka Province, Zambia | Safari | Lower Zambezi Milli Parkı'nda özel dalma havuzlu ve safari turlu lüks çadır kampı. | [resmi site](https://www.anabezi.com/) | kontrol edilmedi | bekliyor |
+| 36 | Elewana Loisaba Tented Camp | Laikipia North, Kenya | Safari | 57.000 dönümlük Loisaba Koruma Alanı'nda özel olarak inşa edilmiş, gündüz ve gece safari turları sunan çadırlı bir lodge. | [resmi site](https://www.minorhotels.com/en/destinations/kenya/laikipia-plateau/elewana-loisaba-tented-camp) | kontrol edilmedi | bekliyor |
+| 37 | Nid'en'Ô | Lamothe-Fénelon, France | Ağaç ev | Her birinin özel spa'sı olan beş ağaç ev tarzı kulübe (cabanes dans les arbres). | [resmi site](https://nideno46.com/) | kontrol edilmedi | bekliyor |
+| 38 | Clifftop Cabins | Kaikōura District, New Zealand | Uçurum | Kaikoura Yarımadası'nda okyanusa bakan uçurum kenarında üç kendi mutfaklı kulübe. | [resmi site](https://www.clifftopcabins.co.nz/) | hayır | bekliyor |
 | 39 | Lighthouse Keeper's Cottage 1 | South Tyneside, United Kingdom | Deniz feneri | Souter Deniz Feneri'nin kara tarafında, fener bekçisinin ailesi için yapılmış tatil evi. | [resmi site](https://www.nationaltrust.org.uk/holidays/northumberland-north-east/lighthouse-keepers-cottage-1) | kontrol edilmedi | bekliyor |
 | 40 | Ferien im Leuchtturm | Glowe, DE | Deniz feneri | Rügen'de dönüştürülmüş bir deniz fenerinin içinde, 4 kata yayılan tatil evi. | [resmi site](https://www.ferien-im-leuchtturm.de/) | kontrol edilmedi | bekliyor |
 
@@ -60,16 +59,16 @@ Onaylamak istediğiniz numaraları tek mesajda yazın, ör. "1 3 5-9". Listede o
 
 | Aşama | Aday | Not |
 |---|---|---|
-| Resmi sitesi bilinmiyor (site bulucu sırasında) | 4210 | aranan: 583, bulunan: 47 |
+| Resmi sitesi bilinmiyor (site bulucu sırasında) | 4214 | aranan: 603, bulunan: 47 |
 | Sitesi var, kanıt indirilecek (gece işi) | 0 |  |
-| Site okunamadı, 30 günde bir yeniden denenir (3 denemede elenir) | 534 | no website known: 164; website fetch failed: bağlantı yok: 160; website fetch failed: 403: 73; website fetch failed: 404: 49 |
-| Kanıtı hazır, sınıflandırıcıyı bekliyor | 6 |  |
-| **Sizin kararınızı bekliyor (onay kuyruğu)** | 520 | araştırma istenen: 0; son kararınız: 2026-11-17 |
+| Site okunamadı, 30 günde bir yeniden denenir (3 denemede elenir) | 495 | no website known: 157; website fetch failed: bağlantı yok: 152; website fetch failed: 403: 56; website fetch failed: 404: 45 |
+| Kanıtı hazır, sınıflandırıcıyı bekliyor | 3 |  |
+| **Sizin kararınızı bekliyor (onay kuyruğu)** | 521 | araştırma istenen: 0; son kararınız: 2026-11-17 |
 | Onaylı, yazarı bekliyor | 0 |  |
 | Onaylı ama yazılamadı (kanıt yetersiz) | 5 | yeni kanıt bekleyen: 0 |
 | Taslak sayfası hazır, "yayınla" bekliyor | 6 |  |
 | Yayında (bu hattan) | 129 |  |
-| Elendi / tekrar | 3219 |  |
+| Elendi / tekrar | 3261 |  |
 
 ## Yazılamayanlar
 
@@ -83,46 +82,45 @@ Onaylamak istediğiniz numaraları tek mesajda yazın, ör. "1 3 5-9". Listede o
 
 ## Otomatik ön eleme ve tekrarlar
 
-- Ön eleme (son çalışma 2026-12-14): elenen 0, araştırmaya gönderilen 0, kuyrukta kalan 0. Elenenlerin tek cümlelik nedeni onay sayfasında "Reddettiklerim" sekmesinde; isterseniz oradan yine onaylayabilirsiniz.
+- Ön eleme (son çalışma 2026-12-15): elenen 0, araştırmaya gönderilen 0, kuyrukta kalan 0. Elenenlerin tek cümlelik nedeni onay sayfasında "Reddettiklerim" sekmesinde; isterseniz oradan yine onaylayabilirsiniz.
 - Ön elemeyle toplam elenen: 1; araştırması süren: 0.
-- Tekrar kayıtlar (son çalışma 2026-12-14): bu çalışmada 0 bulundu (onay kuyruğundan 0); onay kuyruğunda olası tekrar 11. Liste: [DUPLICATES.md](DUPLICATES.md).
+- Tekrar kayıtlar (son çalışma 2026-12-15): bu çalışmada 1 bulundu (onay kuyruğundan 0); onay kuyruğunda olası tekrar 11. Liste: [DUPLICATES.md](DUPLICATES.md).
 
 ## Aylık yeniden kontrol (yayındaki oteller)
 
-Son kontrol: 2026-11-17. 202 otel: sitesi açılan 194, açılmayan 8, resmi sitesi yazılı olmayan 0; kapanış notu 0, satılık alan adı 0; Expedia bağlantısı geçerli 103, geçersiz 0, eskimiş 0. Hiçbir otel otomatik olarak yayından kaldırılmaz; aşağıdakilere bir kişi bakmalı.
+Son kontrol: 2026-12-15. 202 otel: sitesi açılan 195, açılmayan 7, resmi sitesi yazılı olmayan 0; kapanış notu 0, satılık alan adı 0; Expedia bağlantısı geçerli 103, geçersiz 0, eskimiş 0. Hiçbir otel otomatik olarak yayından kaldırılmaz; aşağıdakilere bir kişi bakmalı.
 
 | Otel | Sorun |
 |---|---|
 | Archipelago Igloos (`archipelago-igloos-finland`) | site http 403 veriyor |
-| Castello di Guarene (`castello-di-guarene-italy`) | site http 503 veriyor |
 | Cavo Tagoo Mykonos (`cavo-tagoo-mykonos-greece`) | site http 403 veriyor |
+| Melek Cave Hotel (`melek-cave-hotel-turkey`) | site açılmıyor (UND_ERR_CONNECT_TIMEOUT) |
 | Otterburn Castle Country House Hotel (`otterburn-castle-country-house-hotel-united-kingdom`) | site http 401 veriyor |
-| Pullman Maldives Maamutaa Resort (`pullman-maldives-maamutaa-resort-maldives`) | site açılmıyor (fetch failed) |
-| Transfagarasan Treehouse Village (`transfagarasan-treehouse-village-romania`) | site http 503 veriyor |
-| Vuurtoren van Harlingen (`vuurtoren-van-harlingen-netherlands`) | site http 503 veriyor |
+| Ottoman Cave Suites (`ottoman-cave-suites-turkey`) | site açılmıyor (The operation was aborted due to timeout) |
+| Vuurtoren van Harlingen (`vuurtoren-van-harlingen-netherlands`) | site açılmıyor (CERT_HAS_EXPIRED) |
 | YHA St Briavels Castle (`yha-st-briavels-castle-united-kingdom`) | site http 403 veriyor |
 
 ## Son çalışmalar
 
 | Aşama | Zaman (UTC) | Sonuç |
 |---|---|---|
-| deploy | 2026-12-14 15:52 | state: live, live: 8401ca2, expected: 14fb337, ageMin: 38600 |
-| evidence | 2026-12-14 15:52 | asked: 45, packs: 6, nothingReadable: 39, errors: 0, requeuedLostPacks: 0, reasons: {"website fetch failed: 403":9,"no website known":10,"website fetch failed: no connection":12,"robots.txt disallows fetching":1,"website fetch failed: 404":5,"website fetch failed: 500":2} |
-| prescreen | 2026-12-14 15:51 | reject: 0, research: 0, keep: 0, rules: {}, ownerTouched: 2, alreadyScreened: 518 |
-| dedupe | 2026-12-14 15:51 | properties: 8555, groupsWithSeveralRecords: 398, newIds: 9, idsMerged: 0, largeGroupsSkipped: 5, duplicates: 0, inReviewQueue: 0, ofPage: 0, ofCandidate: 0, byReason: {}, alreadyHasPage: 0, possibleInReviewQueue: 11 |
-| verify | 2026-12-14 15:51 | checked: 9, stillNew: 0 |
-| discover | 2026-12-14 15:51 | categories: ["jungle-lodges","ice-hotels"], added: 9, total: 8626 |
-| apply | 2026-12-14 15:46 | applied: {"needs_review":73,"accepted":13,"rejected":6}, pruned: 3, unreadablePacks: 0 |
-| sites | 2026-12-14 10:16 | found: 2, none: 18, refused: 0 |
-| sites-todo | 2026-12-14 10:15 | withoutWebsite: 3689, taken: 20 |
-| review | 2026-12-14 10:15 | newDocs: 2, updates: 6, onPage: 749, exportGiven: true |
-| check | 2026-12-14 10:15 | decisions: 5, accepted: 2, needs_review: 0, no_evidence: 0, duplicate: 0, rejected: 3, withoutPack: 0 |
-| batches | 2026-12-14 10:14 | needDecision: 5, taken: 5, batches: 1, unreadablePacks: 0 |
-| reviews | 2026-12-14 10:13 | documents: 749, changed: {"rejected":2}, unreadable: 0 |
-| shortlist | 2026-12-13 10:15 | week: 2026-W50, items: 40, waiting: 490, approved: 0, withoutTurkish: 0, expediaConfirmed: 26 |
-| expedia-todo | 2026-12-09 10:16 | todo: 1 |
+| deploy | 2026-12-15 20:29 | state: live, live: 8401ca2, expected: 14fb337, ageMin: 40317 |
+| recheck | 2026-12-15 20:29 | hotels: 202, siteOk: 195, siteDown: 7, noSite: 0, saysClosed: 0, parked: 0, expediaValid: 103, expediaInvalid: 0, expediaStale: 0, problems: 7 |
+| evidence | 2026-12-15 20:28 | asked: 39, packs: 3, nothingReadable: 36, errors: 0, requeuedLostPacks: 0, reasons: {"website fetch failed: no connection":8,"website fetch failed: 404":4,"website fetch failed: 403":17,"no website known":7} |
+| prescreen | 2026-12-15 20:27 | reject: 0, research: 0, keep: 0, rules: {}, ownerTouched: 2, alreadyScreened: 519 |
+| dedupe | 2026-12-15 20:27 | properties: 8562, groupsWithSeveralRecords: 399, newIds: 8, idsMerged: 0, largeGroupsSkipped: 5, duplicates: 1, inReviewQueue: 0, ofPage: 0, ofCandidate: 1, byReason: {"same official domain":1}, alreadyHasPage: 0, possibleInReviewQueue: 11 |
+| verify | 2026-12-15 20:27 | checked: 8, stillNew: 0 |
+| discover | 2026-12-15 20:27 | categories: ["safari-lodges","overwater-bungalows"], added: 8, total: 8634 |
+| apply | 2026-12-15 20:23 | applied: {"needs_review":73,"accepted":13,"rejected":6}, pruned: 5, unreadablePacks: 0 |
+| sites | 2026-12-15 10:16 | found: 0, none: 20, refused: 0 |
+| shortlist | 2026-12-15 10:15 | week: 2026-W51, items: 40, waiting: 497, approved: 0, withoutTurkish: 0, expediaConfirmed: 26 |
+| expedia-todo | 2026-12-15 10:15 | todo: 3 |
+| sites-todo | 2026-12-15 10:15 | withoutWebsite: 3675, taken: 20 |
+| review | 2026-12-15 10:15 | newDocs: 1, updates: 6, onPage: 751, exportGiven: true |
+| check | 2026-12-15 10:15 | decisions: 6, accepted: 0, needs_review: 1, no_evidence: 0, duplicate: 0, rejected: 5, withoutPack: 0 |
+| batches | 2026-12-15 10:14 | needDecision: 6, taken: 6, batches: 1, unreadablePacks: 0 |
+| reviews | 2026-12-15 10:13 | documents: 751, changed: {"rejected":2}, unreadable: 0 |
 | expedia | 2026-12-03 10:16 | confirmed: 1, not_found: 0, unconfirmed: 19, unknownId: 0, records: 80 |
-| recheck | 2026-11-17 20:08 | hotels: 202, siteOk: 194, siteDown: 8, noSite: 0, saysClosed: 0, parked: 0, expediaValid: 103, expediaInvalid: 0, expediaStale: 0, problems: 8 |
 | writer | 2026-11-17 12:05 | last: published Treehouse Holiday |
 | publish | 2026-11-17 12:05 | published: ["ostsee-baumhaushotel-germany","baumhaushotel-solling-germany"] |
 
@@ -131,16 +129,16 @@ Son kontrol: 2026-11-17. 202 otel: sitesi açılan 194, açılmayan 8, resmi sit
 | Kategori | new | verified | weak | classified | approved | blocked | drafted | published | rejected | duplicate |
 |---|---|---|---|---|---|---|---|---|---|---|
 | treehouse-hotels | 0 | 0 | 203 | 27 | 0 | 0 | 2 | 11 | 192 | 14 |
-| cave-hotels | 0 | 0 | 481 | 23 | 0 | 0 | 0 | 20 | 220 | 34 |
+| cave-hotels | 0 | 0 | 477 | 23 | 0 | 0 | 0 | 20 | 224 | 34 |
 | underwater-rooms | 0 | 0 | 6 | 0 | 0 | 0 | 0 | 0 | 4 | 3 |
-| castle-hotels | 0 | 2 | 661 | 214 | 0 | 4 | 3 | 49 | 709 | 30 |
+| castle-hotels | 0 | 2 | 650 | 214 | 0 | 4 | 3 | 49 | 720 | 30 |
 | floating-hotels | 0 | 0 | 68 | 18 | 0 | 0 | 0 | 4 | 16 | 12 |
 | bubble-hotels | 0 | 0 | 201 | 4 | 0 | 0 | 0 | 5 | 364 | 5 |
-| cliffside-hotels | 0 | 0 | 356 | 14 | 0 | 0 | 0 | 2 | 156 | 15 |
+| cliffside-hotels | 0 | 0 | 346 | 14 | 0 | 0 | 0 | 2 | 166 | 15 |
 | desert-camps | 0 | 0 | 222 | 9 | 0 | 1 | 1 | 7 | 61 | 7 |
-| jungle-lodges | 0 | 2 | 807 | 65 | 0 | 0 | 0 | 4 | 180 | 27 |
+| jungle-lodges | 0 | 0 | 799 | 66 | 0 | 0 | 0 | 4 | 189 | 27 |
 | ice-hotels | 0 | 0 | 92 | 5 | 0 | 0 | 0 | 2 | 69 | 22 |
-| safari-lodges | 0 | 1 | 757 | 118 | 0 | 0 | 0 | 3 | 170 | 89 |
+| safari-lodges | 0 | 2 | 757 | 118 | 0 | 0 | 0 | 3 | 176 | 90 |
 | overwater-bungalows | 0 | 0 | 37 | 0 | 0 | 0 | 0 | 3 | 4 | 35 |
-| lighthouse-hotels | 0 | 0 | 396 | 13 | 0 | 0 | 0 | 11 | 568 | 9 |
+| lighthouse-hotels | 0 | 0 | 395 | 13 | 0 | 0 | 0 | 11 | 569 | 9 |
 | train-hotels | 0 | 0 | 455 | 10 | 0 | 0 | 0 | 8 | 163 | 41 |
