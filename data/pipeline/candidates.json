@@ -5105,7 +5105,7 @@
    "stars": "5"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-10",
   "region": null,
@@ -51332,7 +51332,7 @@
    "tourism": "camp_site"
   },
   "source": "osm",
-  "status": "verified",
+  "status": "classified",
   "firstSeen": "2026-12-15",
   "lastSeen": "2026-12-15",
   "region": "Matabeleland North Province",
@@ -51349,7 +51349,25 @@
   "checkedAt": "2026-12-15",
   "reasons": [],
   "pid": "sn-87j8fhrw6",
-  "lastEvidence": "2026-12-15"
+  "lastEvidence": "2026-12-15",
+  "haiku": {
+   "verdict": "needs_review",
+   "category": "safari-lodges",
+   "scope": "whole_property",
+   "confidence": 0.85,
+   "feature": "Safari tented camp in Hwange region with 13 safari tents, next to the railway line",
+   "reason": "Tented safari camp in Hwange with game drives, so the safari-lodges fit holds; the site says it opens January 2027, so status is unknown, and the Victoria Falls Bayete sister-lodge pages were not used.",
+   "file": "data/pipeline/decisions/2026-12-16/checked.json",
+   "decidedAt": "2026-12-16",
+   "evidenceAt": "2026-12-15T20:27:48.087Z"
+  },
+  "prescreen": {
+   "action": "keep",
+   "rule": "pass",
+   "at": "2026-12-16T10:15:10.334Z",
+   "file": "data/pipeline/decisions/2026-12-16/checked.json",
+   "evidenceAt": "2026-12-15T20:27:48.087Z"
+  }
  },
  "osm:node/1448923069": {
   "id": "osm:node/1448923069",
@@ -160268,7 +160286,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-10",
   "region": "Kilifi County",
@@ -302088,7 +302106,7 @@
   "city": "Muchinga Province",
   "description": "safari lodge in the Luangwa Valley, Zambia",
   "source": "wikidata",
-  "status": "weak",
+  "status": "classified",
   "firstSeen": "2026-12-15",
   "lastSeen": "2026-12-15",
   "hasWikiImage": false,
@@ -302108,7 +302126,25 @@
    "low confidence"
   ],
   "pid": "sn-92l86bmr9",
-  "lastEvidence": "2026-12-15"
+  "lastEvidence": "2026-12-15",
+  "haiku": {
+   "verdict": "accepted",
+   "category": "safari-lodges",
+   "scope": "whole_property",
+   "confidence": 0.93,
+   "feature": "Luxury safari lodge with 10 thatch-and-canvas suites on elevated walkways in South Luangwa National Park, on the site of the first walking safaris",
+   "reason": "Ten-suite safari lodge in South Luangwa National Park offering game drives and walking safaris, open late May to October; the lodge is a safari lodge, not a special structure, so the niche is the safari lodge itself and no review question was raised.",
+   "file": "data/pipeline/decisions/2026-12-16/checked.json",
+   "decidedAt": "2026-12-16",
+   "evidenceAt": "2026-12-15T20:27:50.499Z"
+  },
+  "prescreen": {
+   "action": "keep",
+   "rule": "pass",
+   "at": "2026-12-16T10:15:10.334Z",
+   "file": "data/pipeline/decisions/2026-12-16/checked.json",
+   "evidenceAt": "2026-12-15T20:27:50.499Z"
+  }
  },
  "wd:Q142469669": {
   "id": "wd:Q142469669",
@@ -302124,7 +302160,7 @@
   "city": "Muchinga Province",
   "description": "safari lodge in the Luangwa Valley, Zambia",
   "source": "wikidata",
-  "status": "weak",
+  "status": "classified",
   "firstSeen": "2026-12-15",
   "lastSeen": "2026-12-15",
   "hasWikiImage": false,
@@ -302144,7 +302180,25 @@
    "low confidence"
   ],
   "pid": "sn-4dto2cfns",
-  "lastEvidence": "2026-12-15"
+  "lastEvidence": "2026-12-15",
+  "haiku": {
+   "verdict": "accepted",
+   "category": "safari-lodges",
+   "scope": "whole_property",
+   "confidence": 0.88,
+   "feature": "Six private thatched safari villas just inside South Luangwa National Park, each with its own guide, vehicle and plunge pool",
+   "reason": "Private safari villas inside South Luangwa National Park with a dedicated guide and vehicle per villa and game drives, open all year per the site; no review question was raised.",
+   "file": "data/pipeline/decisions/2026-12-16/checked.json",
+   "decidedAt": "2026-12-16",
+   "evidenceAt": "2026-12-15T20:27:51.348Z"
+  },
+  "prescreen": {
+   "action": "keep",
+   "rule": "pass",
+   "at": "2026-12-16T10:15:10.334Z",
+   "file": "data/pipeline/decisions/2026-12-16/checked.json",
+   "evidenceAt": "2026-12-15T20:27:51.348Z"
+  }
  },
  "wd:Q14684389": {
   "id": "wd:Q14684389",

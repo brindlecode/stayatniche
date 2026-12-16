@@ -1,0 +1,208 @@
+[
+ {
+  "id": "wd:Q142469625",
+  "is_lodging": true,
+  "operating_status": "seasonal",
+  "category": "safari-lodges",
+  "also_fits": [],
+  "niche_scope": "whole_property",
+  "niche_unit_count": 10,
+  "niche_feature": "Luxury safari lodge with 10 thatch-and-canvas suites on elevated walkways in South Luangwa National Park, on the site of the first walking safaris",
+  "category_quote": "Lion Camp offers guided walking safaris, game drives, and photography safaris in the quietest part of the park",
+  "confidence": 0.93,
+  "red_flags": [],
+  "other_niche_type": null,
+  "official_name": "Lion Camp",
+  "property_type": "lodge",
+  "address": null,
+  "room_count": {
+   "value": 10,
+   "quote": "Lion Camp is an intimately private lodge, offering 10 individual thatch and canvas suites"
+  },
+  "amenities": [
+   {
+    "text": "Pool, fire pit, dining and bar",
+    "quote": "A raised walkway links the suites to the arrival and communal area, with the pool, fire pit, dining and bar"
+   },
+   {
+    "text": "Private deck and outdoor shower in each suite",
+    "quote": "Each suite features an en-suite bathroom, cooling breezes, a private deck and an outdoor shower"
+   },
+   {
+    "text": "Outdoor bathtub in Deluxe Suites",
+    "quote": "Each suite includes a private outdoor shower, while the Deluxe Suites also feature an outdoor bathtub"
+   }
+  ],
+  "highlights": [
+   {
+    "text": "Guided walking safaris and game drives",
+    "quote": "Lion Camp offers guided walking safaris, game drives, and photography safaris in the quietest part of the park"
+   },
+   {
+    "text": "On the ground where the walking safari began",
+    "quote": "Lion Camp is rooted in a deep connection to South Luangwa National Park and to the ground where the walking safari began"
+   },
+   {
+    "text": "Winner, World Luxury Hotel Awards 2026",
+    "quote": "Lion Camp is a winner at the 2026 World Luxury Hotel Awards, for a third consecutive year."
+   }
+  ],
+  "season": {
+   "text": "Open late May to October",
+   "quote": "Open from late May to October"
+  },
+  "check_in": null,
+  "check_out": null,
+  "access": {
+   "text": "Most guests fly into Mfuwe Airport",
+   "quote": "Most guests fly into Mfuwe Airport, the gateway to the park."
+  },
+  "audience": "family_friendly",
+  "best_for": [
+   "safari enthusiasts",
+   "walking safaris",
+   "photographers"
+  ],
+  "reason": "Ten-suite safari lodge in South Luangwa National Park offering game drives and walking safaris, open late May to October; the lodge is a safari lodge, not a special structure, so the niche is the safari lodge itself and no review question was raised.",
+  "evidenceAt": "2026-12-15T20:27:50.499Z",
+  "verdict": "accepted",
+  "dropped": []
+ },
+ {
+  "id": "wd:Q142469669",
+  "is_lodging": true,
+  "operating_status": "open",
+  "category": "safari-lodges",
+  "also_fits": [],
+  "niche_scope": "whole_property",
+  "niche_unit_count": 6,
+  "niche_feature": "Six private thatched safari villas just inside South Luangwa National Park, each with its own guide, vehicle and plunge pool",
+  "category_quote": "Private villas just inside the park gate, each with its own guide, vehicle and plunge pool",
+  "confidence": 0.88,
+  "red_flags": [],
+  "other_niche_type": null,
+  "official_name": "The Villas at KuKaya",
+  "property_type": "villa",
+  "address": null,
+  "room_count": {
+   "value": 6,
+   "quote": "an exclusive retreat of six spacious thatched villas, five of them with two bedrooms"
+  },
+  "amenities": [
+   {
+    "text": "Private plunge pool per villa",
+    "quote": "Designed for privacy and flexibility, each villa features generous living space, indoor and outdoor showers, and a private plunge pool"
+   },
+   {
+    "text": "Firepit, with guide and vehicle for each villa",
+    "quote": "Private plunge pool, firepit, guide and vehicle with each villa"
+   },
+   {
+    "text": "Wi-Fi",
+    "quote": "Wi-Fi is available in all units."
+   },
+   {
+    "text": "Air conditioning and fans",
+    "quote": "Air con : Yes; plus floor and ceiling fans in all rooms"
+   },
+   {
+    "text": "Game drives",
+    "quote": "Explore the rich diversity and incredible wildlife of the South Luangwa on a game drive"
+   }
+  ],
+  "highlights": [
+   {
+    "text": "Former private residence of Zambia’s first president, Kenneth Kaunda",
+    "quote": "is home to the former private family residence of Zambia’s first president, Kenneth Kaunda, which still stands"
+   },
+   {
+    "text": "Waterhole in front of the deck, with a sunken wildlife hide",
+    "quote": "The waterhole draws animals in all through the dry season, so even the quiet hours between game drives are part of the safari"
+   }
+  ],
+  "season": {
+   "text": "Open all year, including the green season",
+   "quote": "Including the green season, when the valley is lush, the birdlife extraordinary, and the crowds nonexistent."
+  },
+  "check_in": null,
+  "check_out": null,
+  "access": {
+   "text": "About 40 minutes' transfer from Mfuwe Airport",
+   "quote": "Transfer : 40 minutes from Mfuwe Airport"
+  },
+  "audience": "family_friendly",
+  "best_for": [
+   "families",
+   "couples",
+   "small groups"
+  ],
+  "reason": "Private safari villas inside South Luangwa National Park with a dedicated guide and vehicle per villa and game drives, open all year per the site; no review question was raised.",
+  "evidenceAt": "2026-12-15T20:27:51.348Z",
+  "verdict": "accepted",
+  "dropped": []
+ },
+ {
+  "id": "osm:node/14489074335",
+  "is_lodging": true,
+  "operating_status": "unknown",
+  "category": "safari-lodges",
+  "also_fits": [],
+  "niche_scope": "whole_property",
+  "niche_unit_count": 13,
+  "niche_feature": "Safari tented camp in Hwange region with 13 safari tents, next to the railway line",
+  "category_quote": "Rail & Teak is a family-owned and run safari camp set in Zimbabwe’s Hwange region",
+  "confidence": 0.85,
+  "red_flags": [],
+  "other_niche_type": null,
+  "official_name": "Rail & Teak Tented Camp",
+  "property_type": "camp",
+  "address": null,
+  "room_count": {
+   "value": 13,
+   "quote": "With 13 beautifully appointed safari tents, comprising 11 en-suite tents and two spacious family tents"
+  },
+  "amenities": [
+   {
+    "text": "Pool and bar",
+    "quote": "Back at camp, afternoons can be spent beside the swimming pool, sharing stories over a drink at the bar"
+   },
+   {
+    "text": "Solar power with backup generator, off-grid",
+    "quote": "The camp is completely off the grid, running on solar power with a backup generator"
+   },
+   {
+    "text": "All inclusive",
+    "quote": "13 ensuite tents right next to the railway line, all inclusive"
+   }
+  ],
+  "highlights": [
+   {
+    "text": "Inspired by Hwange’s railway history and teak woodlands",
+    "quote": "Inspired by Hwange’s rich railway history and surrounding teak woodlands"
+   },
+   {
+    "text": "Game drives in Hwange National Park",
+    "quote": "an early morning game drive, a golden African sunset, good conversation around the campfire"
+   }
+  ],
+  "season": {
+   "text": "Not yet open; opening January 2027",
+   "quote": "Rail & Teak Tented Camp opening in January 2027"
+  },
+  "check_in": null,
+  "check_out": null,
+  "access": {
+   "text": "Ideally positioned for exploring Hwange National Park",
+   "quote": "Ideally positioned for exploring Hwange National Park, guests can spend their days discovering its incredible wildlife"
+  },
+  "audience": "family_friendly",
+  "best_for": [
+   "families",
+   "safari travellers"
+  ],
+  "reason": "Tented safari camp in Hwange with game drives, so the safari-lodges fit holds; the site says it opens January 2027, so status is unknown, and the Victoria Falls Bayete sister-lodge pages were not used.",
+  "evidenceAt": "2026-12-15T20:27:48.087Z",
+  "verdict": "needs_review",
+  "dropped": []
+ }
+]
