@@ -35609,7 +35609,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-upt3a0vrr"
+  "pid": "sn-upt3a0vrr",
+  "siteSearchAt": "2026-12-16",
+  "siteSearch": "none"
  },
  "osm:node/13362466431": {
   "id": "osm:node/13362466431",
@@ -50855,7 +50857,9 @@
   "reasons": [
    "no website known"
   ],
-  "pid": "sn-2n0byvbsy"
+  "pid": "sn-2n0byvbsy",
+  "siteSearchAt": "2026-12-16",
+  "siteSearch": "none"
  },
  "osm:node/14425153609": {
   "id": "osm:node/14425153609",
@@ -51019,7 +51023,9 @@
   "reasons": [
    "no website known"
   ],
-  "pid": "sn-ev6sv04o0"
+  "pid": "sn-ev6sv04o0",
+  "siteSearchAt": "2026-12-16",
+  "siteSearch": "none"
  },
  "osm:node/14441519070": {
   "id": "osm:node/14441519070",
@@ -64192,7 +64198,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-9bb3u298j"
+  "pid": "sn-9bb3u298j",
+  "siteSearchAt": "2026-12-16",
+  "siteSearch": "none"
  },
  "osm:node/2400422187": {
   "id": "osm:node/2400422187",
@@ -73135,7 +73143,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-kczw31oga"
+  "pid": "sn-kczw31oga",
+  "siteSearchAt": "2026-12-16",
+  "siteSearch": "none"
  },
  "osm:node/2937171042": {
   "id": "osm:node/2937171042",
@@ -73983,7 +73993,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-i5wu28cbg"
+  "pid": "sn-i5wu28cbg",
+  "siteSearchAt": "2026-12-16",
+  "siteSearch": "none"
  },
  "osm:node/3004879953": {
   "id": "osm:node/3004879953",
@@ -106367,7 +106379,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-61oz42zn7"
+  "pid": "sn-61oz42zn7",
+  "siteSearchAt": "2026-12-16",
+  "siteSearch": "none"
  },
  "osm:node/4644402990": {
   "id": "osm:node/4644402990",
@@ -112051,7 +112065,7 @@
   ],
   "lat": 53.7956068,
   "lng": -7.2921743,
-  "website": null,
+  "website": "https://ross-castle.com/",
   "wikidata": null,
   "country": "Ireland",
   "city": "County Meath",
@@ -112070,7 +112084,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ty2xzk391"
+  "pid": "sn-ty2xzk391",
+  "siteSearchAt": "2026-12-16",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/4911217221": {
   "id": "osm:node/4911217221",
@@ -119760,7 +119777,7 @@
   ],
   "lat": 53.046504,
   "lng": -9.3380303,
-  "website": null,
+  "website": "https://ballinalackencastle.com",
   "wikidata": null,
   "country": "Ireland",
   "city": "West Clare Municipal District",
@@ -119779,7 +119796,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-47yieu1e8"
+  "pid": "sn-47yieu1e8",
+  "siteSearchAt": "2026-12-16",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/5357543681": {
   "id": "osm:node/5357543681",
@@ -129409,7 +129429,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-l349mwqnq"
+  "pid": "sn-l349mwqnq",
+  "siteSearchAt": "2026-12-16",
+  "siteSearch": "none"
  },
  "osm:node/5939775086": {
   "id": "osm:node/5939775086",
@@ -149266,7 +149288,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-t9viwxx32"
+  "pid": "sn-t9viwxx32",
+  "siteSearchAt": "2026-12-16",
+  "siteSearch": "none"
  },
  "osm:node/765282658": {
   "id": "osm:node/765282658",
@@ -149944,7 +149968,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-1kxm4kcnu"
+  "pid": "sn-1kxm4kcnu",
+  "siteSearchAt": "2026-12-16",
+  "siteSearch": "none"
  },
  "osm:node/7731927264": {
   "id": "osm:node/7731927264",
@@ -153682,7 +153708,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-eg36mcxfm"
+  "pid": "sn-eg36mcxfm",
+  "siteSearchAt": "2026-12-16",
+  "siteSearch": "none"
  },
  "osm:node/8261143266": {
   "id": "osm:node/8261143266",
@@ -169407,7 +169435,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-j0w5z5kqv"
+  "pid": "sn-j0w5z5kqv",
+  "siteSearchAt": "2026-12-16",
+  "siteSearch": "none"
  },
  "osm:node/9942026361": {
   "id": "osm:node/9942026361",
@@ -170717,7 +170747,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ago8b4axf"
+  "pid": "sn-ago8b4axf",
+  "siteSearchAt": "2026-12-16",
+  "siteSearch": "refused"
  },
  "osm:relation/13437313": {
   "id": "osm:relation/13437313",
@@ -211838,7 +211870,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-mj8szeezl"
+  "pid": "sn-mj8szeezl",
+  "siteSearchAt": "2026-12-16",
+  "siteSearch": "none"
  },
  "osm:way/177305474": {
   "id": "osm:way/177305474",
@@ -213006,7 +213040,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-57qsly8bc"
+  "pid": "sn-57qsly8bc",
+  "siteSearchAt": "2026-12-16",
+  "siteSearch": "none"
  },
  "osm:way/186004561": {
   "id": "osm:way/186004561",
@@ -229941,7 +229977,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-bnz9ez18h"
+  "pid": "sn-bnz9ez18h",
+  "siteSearchAt": "2026-12-16",
+  "siteSearch": "none"
  },
  "osm:way/283404951": {
   "id": "osm:way/283404951",
@@ -256166,7 +256204,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-vkt1mebav"
+  "pid": "sn-vkt1mebav",
+  "siteSearchAt": "2026-12-16",
+  "siteSearch": "none"
  },
  "osm:way/484107977": {
   "id": "osm:way/484107977",
@@ -265986,7 +266026,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-5vjepzvst"
+  "pid": "sn-5vjepzvst",
+  "siteSearchAt": "2026-12-16",
+  "siteSearch": "none"
  },
  "osm:way/599362871": {
   "id": "osm:way/599362871",

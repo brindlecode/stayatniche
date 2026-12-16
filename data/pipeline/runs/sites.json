@@ -1,7 +1,10 @@
 {
- "at": "2026-12-15T10:16:32.462Z",
+ "at": "2026-12-16T10:16:26.148Z",
  "ok": true,
- "found": 0,
- "none": 20,
- "refused": 0
+ "found": 2,
+ "none": 17,
+ "refused": 1,
+ "refusedUrls": [
+  "Lighthouse Cottages: https://www.lighthouselodgecottages.com/amp"
+ ]
 }

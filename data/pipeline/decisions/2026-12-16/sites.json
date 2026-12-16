@@ -1,0 +1,22 @@
+[
+  { "id": "osm:node/14432530340", "url": null, "title": null, "why": "No result for this camp in Albert Luthuli Local Municipality; only unrelated tented camps." },
+  { "id": "osm:node/14423320610", "url": null, "title": null, "why": "Only tour-operator and booking listings in the results, no property-owned site." },
+  { "id": "osm:node/1336101625", "url": null, "title": null, "why": "Results only show county tourism pages and unrelated castles; no site for a property called The Castle." },
+  { "id": "osm:node/300466135", "url": null, "title": null, "why": "Only booking and listing pages; the hotel's own site was not in the results." },
+  { "id": "osm:node/4910576222", "url": "https://ross-castle.com/", "title": "ross castle", "why": "Domain ross-castle.com is the Lough Sheelin castle accommodation in County Meath, matching name and place." },
+  { "id": "osm:node/535634595", "url": "https://ballinalackencastle.com", "title": "Discover the Past, Live the Moment", "why": "Domain ballinalackencastle.com appears as its own page for the castle country house near Doolin, County Clare." },
+  { "id": "osm:node/5939580867", "url": null, "title": null, "why": "Only directory and booking listings; the Malahide guest house's own URL was not shown." },
+  { "id": "osm:node/7651404497", "url": null, "title": null, "why": "castleviewhouse.com appears only in a third-party listing, and results mix several Castle View Houses." },
+  { "id": "osm:node/8255323787", "url": null, "title": null, "why": "The only Kilkenny match is Kytelers Inn, a different name, and no site for a Castle Inn." },
+  { "id": "osm:way/177052247", "url": null, "title": null, "why": "ardtarmoncastle.com is named only in third-party directories and was not seen directly." },
+  { "id": "osm:way/185958418", "url": null, "title": null, "why": "Only a Castle Farm B&B in Ballymacoda turned up, with no site link, and the name does not match." },
+  { "id": "osm:way/283347334", "url": null, "title": null, "why": "finnstowncastlehotel.com appears only in a third-party venue directory, not on a property-owned page." },
+  { "id": "osm:way/483785575", "url": null, "title": null, "why": "Results give only Castle Grove Country House Hotel listings and booking pages, with no own site." },
+  { "id": "osm:way/599046676", "url": null, "title": null, "why": "Only a TripAligner listing with an unshown official link; no own site found." },
+  { "id": "osm:node/2398935348", "url": null, "title": null, "why": "No property called Lighthouse Bungalow in Olympia; only unrelated vacation rentals." },
+  { "id": "osm:node/2933695029", "url": null, "title": null, "why": "cblighthouseinn.com appears only in directory listings and was not seen as the inn's own page." },
+  { "id": "osm:node/4643888736", "url": null, "title": null, "why": "Only the funlake.com tourism listing and booking pages; no property-owned site." },
+  { "id": "osm:node/7728618700", "url": null, "title": null, "why": "erielighthouseinn.com appears only in a business directory that warns the listing may be stale." },
+  { "id": "osm:node/9938237767", "url": null, "title": null, "why": "No own site found; the park's URL was not in the results, only directory listings." },
+  { "id": "osm:relation/13437312", "url": "https://www.lighthouselodgecottages.com/amp", "title": "A Charming Hotel in Pacific Grove CA", "why": "Page on lighthouselodgecottages.com, the property's own domain, describing the Pacific Grove hotel." }
+]
