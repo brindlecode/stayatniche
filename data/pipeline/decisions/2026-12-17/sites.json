@@ -1,0 +1,22 @@
+[
+  { "id": "osm:relation/13437313", "url": null, "title": null, "why": "Only a third-party meeting-venue listing names lighthouselodgecottages.com; the domain itself never appeared in results." },
+  { "id": "osm:relation/3347095", "url": null, "title": null, "why": "No inn or lodging business by this name in Brooklyn appeared in results, only restaurants and booking pages." },
+  { "id": "osm:relation/6820720", "url": null, "title": null, "why": "farolito.com appears only in a third-party directory and was not confirmed as the inn's own site." },
+  { "id": "osm:way/1016512728", "url": "https://www.hilton.com/en/hotels/atlctqq-the-hamilton-alpharetta", "title": "atlctqq the hamilton alpharetta", "why": "Hilton's own hotel page for The Hamilton Alpharetta, Curio Collection by Hilton, in Alpharetta, GA." },
+  { "id": "osm:way/1059789338", "url": "https://lighthousebb.org/stay", "title": "lighthousebb.org", "why": "The domain names Lighthouse Bed and Breakfast and its pages are on the property's own site, run by the Lake County Historical Society, in Two Harbors, MN." },
+  { "id": "osm:way/1088792027", "url": null, "title": null, "why": "Only third-party booking and tourism listings appeared; no property-owned domain was found." },
+  { "id": "osm:way/1108594099", "url": null, "title": null, "why": "No Lighthouse Cottage in Newport, Oregon appeared in results, only vacation rentals." },
+  { "id": "osm:way/1160107101", "url": null, "title": null, "why": "fagers.com was named only in a directory listing and was not verified as the hotel's own site." },
+  { "id": "osm:way/1205676847", "url": null, "title": null, "why": "Only IHG hotel pages came up, and their titles do not name the property; other results were booking sites." },
+  { "id": "osm:way/1340914005", "url": null, "title": null, "why": "lhinn.com appears only in a third-party directory and was not confirmed as the inn's own site." },
+  { "id": "osm:way/220388697", "url": null, "title": null, "why": "lighthouse101.com appears only in a meetings-venue directory and was not confirmed as the motel's own site." },
+  { "id": "osm:way/274317619", "url": null, "title": null, "why": "Only booking and tourism listings appeared; the official Extended Stay America page was not found." },
+  { "id": "osm:way/345147545", "url": "https://www.bigbaylighthouse.com/home2.html", "title": "Big Bay Point Lighthouse", "why": "The property's own site, named in its domain and page title, for Big Bay Point Lighthouse on Lake Superior in Michigan's Upper Peninsula." },
+  { "id": "osm:way/368296244", "url": null, "title": null, "why": "Only IHG hotel pages came up, and their titles do not name the property; other results were booking sites." },
+  { "id": "osm:way/39083795", "url": "https://marriott.com/en-us/hotels/atlaw-atlanta-marriott-alpharetta", "title": "Welcome to Atlanta Marriott Alpharetta", "why": "Marriott's own hotel page, with the property name in the title, for Atlanta Marriott Alpharetta in Alpharetta, GA." },
+  { "id": "osm:way/412858875", "url": null, "title": null, "why": "Only booking and tourism listings appeared; the official Extended Stay America page was not found." },
+  { "id": "osm:way/420034761", "url": "https://hecetalighthouse.com/", "title": "hecetalighthouse.com", "why": "The domain names Heceta Lighthouse Bed and Breakfast, and several sources list it as the official site, in Yachats, OR." },
+  { "id": "osm:way/456448064", "url": null, "title": null, "why": "Only tourism and booking listings appeared; no property-owned site was found." },
+  { "id": "osm:way/672129445", "url": null, "title": null, "why": "No business named The Lighthouse in Bayfield appeared; results were NPS and Apostle Islands pages, not this property." },
+  { "id": "osm:way/673790158", "url": null, "title": null, "why": "Only booking and tourism listings appeared; no property-owned site was found." }
+]

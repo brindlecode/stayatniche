@@ -5105,7 +5105,7 @@
    "stars": "5"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-10",
   "region": null,
@@ -23080,7 +23080,7 @@
    "tourism": "chalet"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-07",
   "lastSeen": "2026-12-16",
   "region": "England",
@@ -23096,13 +23096,24 @@
   },
   "checkedAt": "2026-10-07",
   "reasons": [
-   "no category evidence on official website"
+   "haiku: Cottage beside the North York Moors Railway, not a sleeping unit in a railway carriage, so train-hotels does not fit; the railway is a view, not the stay format, and the name alone suggests a train theme."
   ],
   "lastEvidence": "2026-12-16",
   "noEvidence": 2,
   "noEvidenceAt": "2026-11-16T08:07:24.900Z",
   "noEvidenceWhy": "pages had no readable text",
-  "pid": "sn-zi1m5mdpz"
+  "pid": "sn-zi1m5mdpz",
+  "haiku": {
+   "verdict": "rejected",
+   "category": null,
+   "scope": "name_only",
+   "confidence": 0.4,
+   "feature": "Holiday cottage beside a heritage steam railway line; the evidence does not show a railway carriage or any train-based sleeping unit",
+   "reason": "Cottage beside the North York Moors Railway, not a sleeping unit in a railway carriage, so train-hotels does not fit; the railway is a view, not the stay format, and the name alone suggests a train theme.",
+   "file": "data/pipeline/decisions/2026-12-17/checked.json",
+   "decidedAt": "2026-12-17",
+   "evidenceAt": "2026-12-16T12:33:05.358Z"
+  }
  },
  "osm:node/12317281601": {
   "id": "osm:node/12317281601",
@@ -51191,7 +51202,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-12-16",
   "lastSeen": "2026-12-16",
   "region": "England",
@@ -51207,10 +51218,21 @@
   },
   "checkedAt": "2026-12-16",
   "reasons": [
-   "no category evidence on official website"
+   "haiku: Modern city-centre hotel in Bloomsbury, London, with no sleeper-train or railway-carriage accommodation in the evidence; the name alone is the only train link, so category is null."
   ],
   "pid": "sn-j5vn9u3c2",
-  "lastEvidence": "2026-12-16"
+  "lastEvidence": "2026-12-16",
+  "haiku": {
+   "verdict": "rejected",
+   "category": null,
+   "scope": "name_only",
+   "confidence": 0.4,
+   "feature": null,
+   "reason": "Modern city-centre hotel in Bloomsbury, London, with no sleeper-train or railway-carriage accommodation in the evidence; the name alone is the only train link, so category is null.",
+   "file": "data/pipeline/decisions/2026-12-17/checked.json",
+   "decidedAt": "2026-12-17",
+   "evidenceAt": "2026-12-16T12:33:05.419Z"
+  }
  },
  "osm:node/14477105301": {
   "id": "osm:node/14477105301",
@@ -62466,7 +62488,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "category": "castle-hotels",
@@ -62478,13 +62500,24 @@
   },
   "checkedAt": "2026-10-03",
   "reasons": [
-   "no category evidence on official website"
+   "haiku: The only page fetched is a German online casino comparison (catchys.de) with no connection to this property, so it is not evidence; is_lodging rests only on the OSM hotel tag and the castle fit only on the name 'Schloss', and the case needs a real property site."
   ],
   "lastEvidence": "2026-12-16",
   "noEvidence": 2,
   "noEvidenceAt": "2026-11-16T08:07:23.317Z",
   "noEvidenceWhy": "website fetch failed: 0 fetch failed",
-  "pid": "sn-86i7pl0gb"
+  "pid": "sn-86i7pl0gb",
+  "haiku": {
+   "verdict": "rejected",
+   "category": "castle-hotels",
+   "scope": "name_only",
+   "confidence": 0.2,
+   "feature": "Name suggests a castle (Schloss); the evidence has no description of the building or rooms",
+   "reason": "The only page fetched is a German online casino comparison (catchys.de) with no connection to this property, so it is not evidence; is_lodging rests only on the OSM hotel tag and the castle fit only on the name 'Schloss', and the case needs a real property site.",
+   "file": "data/pipeline/decisions/2026-12-17/checked.json",
+   "decidedAt": "2026-12-17",
+   "evidenceAt": "2026-12-16T12:33:03.574Z"
+  }
  },
  "osm:node/2257971049": {
   "id": "osm:node/2257971049",
@@ -92695,7 +92728,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "verified",
+  "status": "classified",
   "firstSeen": "2026-10-06",
   "lastSeen": "2026-12-15",
   "region": "Ntoroko",
@@ -92715,7 +92748,25 @@
   "noEvidence": 2,
   "noEvidenceAt": "2026-11-16T08:07:13.357Z",
   "noEvidenceWhy": "pages had no readable text",
-  "pid": "sn-93nj41pe4"
+  "pid": "sn-93nj41pe4",
+  "haiku": {
+   "verdict": "needs_review",
+   "category": "safari-lodges",
+   "scope": "whole_property",
+   "confidence": 0.9,
+   "feature": "Lodge in the Toro-Semliki Wildlife Reserve, Uganda, offering game drives, walking and boat trips; the site says it is the only lodge in the reserve",
+   "reason": "Safari lodge inside a wildlife reserve offering game drives, matching safari-lodges; the lodge units are described as 2 safari suites and 6 luxury tents, but no total room count is given for the lodge.",
+   "file": "data/pipeline/decisions/2026-12-17/checked.json",
+   "decidedAt": "2026-12-17",
+   "evidenceAt": "2026-12-16T12:32:59.305Z"
+  },
+  "prescreen": {
+   "action": "keep",
+   "rule": "pass",
+   "at": "2026-12-17T10:15:41.361Z",
+   "file": "data/pipeline/decisions/2026-12-17/checked.json",
+   "evidenceAt": "2026-12-16T12:32:59.305Z"
+  }
  },
  "osm:node/4017874886": {
   "id": "osm:node/4017874886",
@@ -112139,7 +112190,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "classified",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "region": null,
@@ -112154,7 +112205,25 @@
   "siteSearchAt": "2026-12-16",
   "websiteSource": "search",
   "siteSearch": "found",
-  "lastEvidence": "2026-12-16"
+  "lastEvidence": "2026-12-16",
+  "haiku": {
+   "verdict": "needs_review",
+   "category": "castle-hotels",
+   "scope": "whole_property",
+   "confidence": 0.85,
+   "feature": "Whole historic 1520 Norman tower house castle on Lough Sheelin, rented to one group at a time, with cottages in the grounds",
+   "reason": "Matches castle-hotels because guests sleep inside a historic castle, but it is exclusive group hire, not a B&B or nightly hotel as the OSM name suggests; the site says it 'does not operate as a traditional hotel or nightly bed and breakfast'.",
+   "file": "data/pipeline/decisions/2026-12-17/checked.json",
+   "decidedAt": "2026-12-17",
+   "evidenceAt": "2026-12-16T12:32:57.087Z"
+  },
+  "prescreen": {
+   "action": "keep",
+   "rule": "pass",
+   "at": "2026-12-17T10:15:41.361Z",
+   "file": "data/pipeline/decisions/2026-12-17/checked.json",
+   "evidenceAt": "2026-12-16T12:32:57.087Z"
+  }
  },
  "osm:node/4911217221": {
   "id": "osm:node/4911217221",
@@ -119852,7 +119921,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "classified",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "region": null,
@@ -119867,7 +119936,25 @@
   "siteSearchAt": "2026-12-16",
   "websiteSource": "search",
   "siteSearch": "found",
-  "lastEvidence": "2026-12-16"
+  "lastEvidence": "2026-12-16",
+  "haiku": {
+   "verdict": "needs_review",
+   "category": "castle-hotels",
+   "scope": "whole_property",
+   "confidence": 0.7,
+   "feature": "Country hotel named after and sited beside a 15th-century tower-house castle ruin on a hilltop in County Clare, with castle views from rooms; the rooms are in the hotel building, not the castle",
+   "reason": "Historic country hotel named after the 15th-century castle on its site, with castle views from the rooms, which fits castle-hotels as a whole property; the OSM and JSON-LD room count is 12 but the site text says 15 bedrooms, so the site figure is used.",
+   "file": "data/pipeline/decisions/2026-12-17/checked.json",
+   "decidedAt": "2026-12-17",
+   "evidenceAt": "2026-12-16T12:32:57.142Z"
+  },
+  "prescreen": {
+   "action": "keep",
+   "rule": "pass",
+   "at": "2026-12-17T10:15:41.361Z",
+   "file": "data/pipeline/decisions/2026-12-17/checked.json",
+   "evidenceAt": "2026-12-16T12:32:57.142Z"
+  }
  },
  "osm:node/5357543681": {
   "id": "osm:node/5357543681",
@@ -160382,7 +160469,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-10",
   "region": "Kilifi County",
@@ -170846,7 +170933,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-6qrrhzi9t"
+  "pid": "sn-6qrrhzi9t",
+  "siteSearchAt": "2026-12-17",
+  "siteSearch": "none"
  },
  "osm:relation/1352452": {
   "id": "osm:relation/1352452",
@@ -172992,7 +173081,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-2541459i1"
+  "pid": "sn-2541459i1",
+  "siteSearchAt": "2026-12-17",
+  "siteSearch": "none"
  },
  "osm:relation/3363432": {
   "id": "osm:relation/3363432",
@@ -174221,7 +174312,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-vb2p7e0tx"
+  "pid": "sn-vb2p7e0tx",
+  "siteSearchAt": "2026-12-17",
+  "siteSearch": "none"
  },
  "osm:relation/6923604": {
   "id": "osm:relation/6923604",
@@ -175638,7 +175731,7 @@
   ],
   "lat": 34.076102,
   "lng": -84.2954662,
-  "website": null,
+  "website": "https://www.hilton.com/en/hotels/atlctqq-the-hamilton-alpharetta",
   "wikidata": null,
   "country": "United States",
   "city": "Alpharetta",
@@ -175657,7 +175750,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-nsyn1d3jj"
+  "pid": "sn-nsyn1d3jj",
+  "siteSearchAt": "2026-12-17",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:way/1016608536": {
   "id": "osm:way/1016608536",
@@ -178471,7 +178567,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-8dt05za1w"
+  "pid": "sn-8dt05za1w",
+  "siteSearchAt": "2026-12-17",
+  "siteSearch": "refused"
  },
  "osm:way/1060397749": {
   "id": "osm:way/1060397749",
@@ -180417,7 +180515,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-g8og263mn"
+  "pid": "sn-g8og263mn",
+  "siteSearchAt": "2026-12-17",
+  "siteSearch": "none"
  },
  "osm:way/1089900243": {
   "id": "osm:way/1089900243",
@@ -181399,7 +181499,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-nkat14efq"
+  "pid": "sn-nkat14efq",
+  "siteSearchAt": "2026-12-17",
+  "siteSearch": "none"
  },
  "osm:way/1109125437": {
   "id": "osm:way/1109125437",
@@ -184554,7 +184656,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-f06p3iv2g"
+  "pid": "sn-f06p3iv2g",
+  "siteSearchAt": "2026-12-17",
+  "siteSearch": "none"
  },
  "osm:way/1161621031": {
   "id": "osm:way/1161621031",
@@ -187198,7 +187302,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-65ya1trq7"
+  "pid": "sn-65ya1trq7",
+  "siteSearchAt": "2026-12-17",
+  "siteSearch": "none"
  },
  "osm:way/120582281": {
   "id": "osm:way/120582281",
@@ -195880,7 +195986,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-56dpgbu3y"
+  "pid": "sn-56dpgbu3y",
+  "siteSearchAt": "2026-12-17",
+  "siteSearch": "none"
  },
  "osm:way/1341215674": {
   "id": "osm:way/1341215674",
@@ -218293,7 +218401,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-26lw3zejf"
+  "pid": "sn-26lw3zejf",
+  "siteSearchAt": "2026-12-17",
+  "siteSearch": "none"
  },
  "osm:way/220590023": {
   "id": "osm:way/220590023",
@@ -228437,7 +228547,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-kc9teippv"
+  "pid": "sn-kc9teippv",
+  "siteSearchAt": "2026-12-17",
+  "siteSearch": "none"
  },
  "osm:way/274363533": {
   "id": "osm:way/274363533",
@@ -239717,7 +239829,7 @@
   ],
   "lat": 46.8414044,
   "lng": -87.6803848,
-  "website": null,
+  "website": "https://www.bigbaylighthouse.com/home2.html",
   "wikidata": null,
   "country": "United States",
   "city": "Powell Township",
@@ -239736,7 +239848,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-k3zjf8zz1"
+  "pid": "sn-k3zjf8zz1",
+  "siteSearchAt": "2026-12-17",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:way/346581107": {
   "id": "osm:way/346581107",
@@ -242697,7 +242812,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ee1zz9loz"
+  "pid": "sn-ee1zz9loz",
+  "siteSearchAt": "2026-12-17",
+  "siteSearch": "none"
  },
  "osm:way/368296246": {
   "id": "osm:way/368296246",
@@ -246053,7 +246170,7 @@
   ],
   "lat": 34.089996,
   "lng": -84.2587057,
-  "website": null,
+  "website": "https://marriott.com/en-us/hotels/atlaw-atlanta-marriott-alpharetta",
   "wikidata": null,
   "country": "US",
   "city": "Alpharetta",
@@ -246071,7 +246188,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-e0g7r9erz"
+  "pid": "sn-e0g7r9erz",
+  "siteSearchAt": "2026-12-17",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:way/391470305": {
   "id": "osm:way/391470305",
@@ -249020,7 +249140,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-4ytko563l"
+  "pid": "sn-4ytko563l",
+  "siteSearchAt": "2026-12-17",
+  "siteSearch": "none"
  },
  "osm:way/413435393": {
   "id": "osm:way/413435393",
@@ -249821,7 +249943,7 @@
   ],
   "lat": 44.1364612,
   "lng": -124.125068,
-  "website": null,
+  "website": "https://hecetalighthouse.com/",
   "wikidata": null,
   "country": "United States",
   "city": "Yachats",
@@ -249840,7 +249962,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-meyuivb8g"
+  "pid": "sn-meyuivb8g",
+  "siteSearchAt": "2026-12-17",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:way/420067281": {
   "id": "osm:way/420067281",
@@ -253747,7 +253872,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-dgqjxt8dx"
+  "pid": "sn-dgqjxt8dx",
+  "siteSearchAt": "2026-12-17",
+  "siteSearch": "none"
  },
  "osm:way/458184669": {
   "id": "osm:way/458184669",
@@ -270281,7 +270408,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-82cwj8fxf"
+  "pid": "sn-82cwj8fxf",
+  "siteSearchAt": "2026-12-17",
+  "siteSearch": "none"
  },
  "osm:way/672148575": {
   "id": "osm:way/672148575",
@@ -270486,7 +270615,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-c654l6jxq"
+  "pid": "sn-c654l6jxq",
+  "siteSearchAt": "2026-12-17",
+  "siteSearch": "none"
  },
  "osm:way/673839089": {
   "id": "osm:way/673839089",
