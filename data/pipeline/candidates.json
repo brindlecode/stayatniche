@@ -4200,7 +4200,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-05",
   "lastSeen": "2026-12-14",
   "region": "Aceh",
@@ -4213,11 +4213,11 @@
   },
   "checkedAt": "2026-10-05",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:56.877Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:40.353Z",
   "noEvidenceWhy": "website fetch failed: 0 fetch failed",
   "pid": "sn-p64ick9qg"
  },
@@ -15610,7 +15610,7 @@
    "tourism": "apartment"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-09",
   "region": "Mecklenburg-Vorpommern",
@@ -15623,11 +15623,11 @@
   },
   "checkedAt": "2026-09-29",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:57.134Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:40.273Z",
   "noEvidenceWhy": "website fetch failed: 0 fetch failed",
   "pid": "sn-oyfma0gud"
  },
@@ -16146,7 +16146,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-05",
   "lastSeen": "2026-12-14",
   "region": "Magdalena",
@@ -16162,11 +16162,11 @@
   },
   "checkedAt": "2026-10-05",
   "reasons": [
-   "no official website (listing/social/builder page)"
+   "no readable website after 3 tries (robots.txt disallows fetching)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:58.886Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:41.968Z",
   "noEvidenceWhy": "robots.txt disallows fetching",
   "pid": "sn-z4bdrnmqa"
  },
@@ -18715,7 +18715,7 @@
    "tourism": "camp_site"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-09",
   "region": "Campania",
@@ -18731,11 +18731,11 @@
   },
   "checkedAt": "2026-09-29",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (robots.txt disallows fetching)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:55.895Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:39.288Z",
   "noEvidenceWhy": "robots.txt disallows fetching",
   "pid": "sn-hv859sqqv"
  },
@@ -22546,7 +22546,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-05",
   "lastSeen": "2026-12-14",
   "region": "Rio de Janeiro",
@@ -22562,11 +22562,11 @@
   },
   "checkedAt": "2026-10-05",
   "reasons": [
-   "no official website (listing/social/builder page)"
+   "no readable website after 3 tries (robots.txt disallows fetching)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:56.731Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:40.376Z",
   "noEvidenceWhy": "robots.txt disallows fetching",
   "pid": "sn-ojoheppqq"
  },
@@ -27766,7 +27766,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-05",
   "lastSeen": "2026-12-14",
   "region": "Quindío",
@@ -27782,11 +27782,11 @@
   },
   "checkedAt": "2026-10-05",
   "reasons": [
-   "no official website (listing/social/builder page)"
+   "no readable website after 3 tries (robots.txt disallows fetching)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:58.886Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:41.968Z",
   "noEvidenceWhy": "robots.txt disallows fetching",
   "pid": "sn-2xq95q1fw"
  },
@@ -52598,7 +52598,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-11",
   "lastSeen": "2026-12-13",
   "region": "Tasmania",
@@ -52611,11 +52611,11 @@
   },
   "checkedAt": "2026-10-11",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:57.519Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:40.487Z",
   "noEvidenceWhy": "website fetch failed: 0 fetch failed",
   "pid": "sn-s2lprjz11"
  },
@@ -58638,7 +58638,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-05",
   "lastSeen": "2026-12-14",
   "region": "North Sumatra",
@@ -58651,11 +58651,11 @@
   },
   "checkedAt": "2026-10-05",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:57.021Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:40.377Z",
   "noEvidenceWhy": "website fetch failed: 0 fetch failed",
   "pid": "sn-1n0xjlsnz"
  },
@@ -75346,7 +75346,7 @@
    "tourism": "chalet"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-12-10",
   "region": "Pays de la Loire",
@@ -75359,11 +75359,11 @@
   },
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:56.217Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:40.029Z",
   "noEvidenceWhy": "website fetch failed: 0 fetch failed",
   "pid": "sn-4bkmtik62"
  },
@@ -76034,7 +76034,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "region": "Peloponnese Region",
@@ -76047,11 +76047,11 @@
   },
   "checkedAt": "2026-10-03",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:57.914Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:40.406Z",
   "noEvidenceWhy": "website fetch failed: 0 fetch failed",
   "pid": "sn-ul6rfxwec"
  },
@@ -79706,7 +79706,7 @@
    "stars": "2"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-12-10",
   "region": "Bourgogne – Franche-Comté",
@@ -79719,11 +79719,11 @@
   },
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:56.285Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:40.063Z",
   "noEvidenceWhy": "website fetch failed: 0 fetch failed",
   "pid": "sn-mp8el1g13"
  },
@@ -96571,7 +96571,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-10",
   "category": "treehouse-hotels",
@@ -96583,11 +96583,11 @@
   },
   "checkedAt": "2026-09-29",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:55.155Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:39.092Z",
   "noEvidenceWhy": "website fetch failed: 0 fetch failed",
   "pid": "sn-d8392fwca"
  },
@@ -96832,7 +96832,7 @@
    "tourism": "apartment"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "region": "Region of Crete",
@@ -96845,11 +96845,11 @@
   },
   "checkedAt": "2026-10-03",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:57.300Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:40.452Z",
   "noEvidenceWhy": "website fetch failed: 0 fetch failed",
   "pid": "sn-rn3xl8wbb"
  },
@@ -107144,7 +107144,7 @@
    "tourism": "apartment"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-07",
   "lastSeen": "2026-12-16",
   "region": "Bavaria",
@@ -107160,11 +107160,11 @@
   },
   "checkedAt": "2026-10-07",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 404)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:55.843Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:41.012Z",
   "noEvidenceWhy": "website fetch failed: 404",
   "pid": "sn-j8gorl139"
  },
@@ -116278,7 +116278,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-05",
   "lastSeen": "2026-12-14",
   "region": "Mato Grosso do Sul",
@@ -116291,11 +116291,11 @@
   },
   "checkedAt": "2026-10-05",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:56.797Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:40.319Z",
   "noEvidenceWhy": "website fetch failed: 0 fetch failed",
   "pid": "sn-0z8yewhgl"
  },
@@ -118433,7 +118433,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-05",
   "lastSeen": "2026-12-14",
   "region": "Lombardy",
@@ -118446,11 +118446,11 @@
   },
   "checkedAt": "2026-10-05",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:55.953Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:39.318Z",
   "noEvidenceWhy": "website fetch failed: 0 fetch failed",
   "pid": "sn-vzjrc18zf"
  },
@@ -125478,7 +125478,7 @@
    "tourism": "camp_site"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-11",
   "lastSeen": "2026-12-13",
   "region": "Western Australia",
@@ -125494,11 +125494,11 @@
   },
   "checkedAt": "2026-10-11",
   "reasons": [
-   "no official website (listing/social/builder page)"
+   "no readable website after 3 tries (robots.txt disallows fetching)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:57.473Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:40.476Z",
   "noEvidenceWhy": "robots.txt disallows fetching",
   "pid": "sn-fz117f4wc"
  },
@@ -126208,7 +126208,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-09",
   "region": "Espírito Santo",
@@ -126221,11 +126221,11 @@
   },
   "checkedAt": "2026-09-29",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:59.037Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:41.968Z",
   "noEvidenceWhy": "website fetch failed: 0 fetch failed",
   "pid": "sn-j021sr63c"
  },
@@ -128350,7 +128350,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-05",
   "lastSeen": "2026-12-14",
   "region": "Southern Province",
@@ -128366,11 +128366,11 @@
   },
   "checkedAt": "2026-10-05",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 404)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:58.531Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:41.529Z",
   "noEvidenceWhy": "website fetch failed: 404",
   "pid": "sn-lyyc0j0p8"
  },
@@ -129880,7 +129880,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-09",
   "region": "Córdoba",
@@ -129893,11 +129893,11 @@
   },
   "checkedAt": "2026-09-29",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:20:01.234Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:42.274Z",
   "noEvidenceWhy": "website fetch failed: 0 fetch failed",
   "pid": "sn-elkchktuz"
  },
@@ -138551,7 +138551,7 @@
    "tourism": "camp_site"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-05",
   "lastSeen": "2026-12-14",
   "region": "Chocó",
@@ -138567,11 +138567,11 @@
   },
   "checkedAt": "2026-10-05",
   "reasons": [
-   "no official website (listing/social/builder page)"
+   "no readable website after 3 tries (robots.txt disallows fetching)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:58.886Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:41.968Z",
   "noEvidenceWhy": "robots.txt disallows fetching",
   "pid": "sn-ui57p3jgh"
  },
@@ -139448,7 +139448,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-05",
   "lastSeen": "2026-12-14",
   "region": "North Sumatra",
@@ -139461,11 +139461,11 @@
   },
   "checkedAt": "2026-10-05",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:57.159Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:40.410Z",
   "noEvidenceWhy": "website fetch failed: 0 fetch failed",
   "pid": "sn-j7bedtfiy"
  },
@@ -141981,7 +141981,7 @@
    "tourism": "alpine_hut"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-05",
   "lastSeen": "2026-12-14",
   "region": "Antioquia",
@@ -141994,11 +141994,11 @@
   },
   "checkedAt": "2026-10-05",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:59.087Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:42.021Z",
   "noEvidenceWhy": "website fetch failed: 0 fetch failed",
   "pid": "sn-c6izykqm3"
  },
@@ -145963,7 +145963,7 @@
    "tourism": "chalet"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-11",
   "lastSeen": "2026-12-13",
   "region": "New South Wales",
@@ -145979,11 +145979,11 @@
   },
   "checkedAt": "2026-10-11",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 404)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:57.666Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:40.632Z",
   "noEvidenceWhy": "website fetch failed: 404",
   "pid": "sn-e7jjm3vkg"
  },
@@ -153240,7 +153240,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-11",
   "lastSeen": "2026-12-13",
   "region": "New South Wales",
@@ -153253,11 +153253,11 @@
   },
   "checkedAt": "2026-10-11",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:57.703Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:40.612Z",
   "noEvidenceWhy": "website fetch failed: 0 fetch failed",
   "pid": "sn-eui3sj2lw"
  },
@@ -159126,7 +159126,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-05",
   "lastSeen": "2026-12-14",
   "region": "Abruzzo",
@@ -159139,11 +159139,11 @@
   },
   "checkedAt": "2026-10-05",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 404)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:57.351Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:40.826Z",
   "noEvidenceWhy": "website fetch failed: 404",
   "pid": "sn-ehtteoi9i"
  },
@@ -162610,7 +162610,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-05",
   "lastSeen": "2026-12-14",
   "region": "Central Province",
@@ -162626,11 +162626,11 @@
   },
   "checkedAt": "2026-10-05",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 405)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:58.886Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:41.595Z",
   "noEvidenceWhy": "website fetch failed: 405",
   "pid": "sn-mtbbskgcq"
  },
@@ -167951,7 +167951,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-07",
   "lastSeen": "2026-12-16",
   "region": "North Rhine-Westphalia",
@@ -167967,11 +167967,11 @@
   },
   "checkedAt": "2026-10-07",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 404)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:55.037Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:40.293Z",
   "noEvidenceWhy": "website fetch failed: 404",
   "pid": "sn-7c53vec9x"
  },
@@ -171516,7 +171516,7 @@
    "tourism": "hostel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-11",
   "lastSeen": "2026-12-13",
   "region": null,
@@ -171532,11 +171532,11 @@
   },
   "checkedAt": "2026-10-11",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 403)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:58.276Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:41.064Z",
   "noEvidenceWhy": "website fetch failed: 403",
   "pid": "sn-3rotyrh8n"
  },
@@ -176764,7 +176764,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-05",
   "lastSeen": "2026-12-14",
   "region": "Eastern Province",
@@ -176780,11 +176780,11 @@
   },
   "checkedAt": "2026-10-05",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 405)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:59.977Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:42.549Z",
   "noEvidenceWhy": "website fetch failed: 405",
   "pid": "sn-z1abeuoy1"
  },
@@ -177138,7 +177138,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-11",
   "lastSeen": "2026-12-13",
   "region": null,
@@ -177151,11 +177151,11 @@
   },
   "checkedAt": "2026-10-11",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:20:37.853Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:23:20.882Z",
   "noEvidenceWhy": "website fetch failed: 0 fetch failed",
   "pid": "sn-sh1ol1zb9"
  },
@@ -177484,7 +177484,7 @@
    "tourism": "hostel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-11",
   "lastSeen": "2026-12-13",
   "region": "Victoria",
@@ -177497,12 +177497,12 @@
   },
   "checkedAt": "2026-10-11",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:58.648Z",
-  "noEvidenceWhy": "website fetch failed: 403",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:50.725Z",
+  "noEvidenceWhy": "website fetch failed: 0 fetch failed",
   "pid": "sn-40wyjgutr"
  },
  "osm:way/1044468047": {
@@ -192185,7 +192185,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-10",
   "region": "England",
@@ -192198,12 +192198,12 @@
   },
   "checkedAt": "2026-09-29",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 403)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:56.597Z",
-  "noEvidenceWhy": "website fetch failed: 0 fetch failed",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:40.018Z",
+  "noEvidenceWhy": "website fetch failed: 403",
   "pid": "sn-318i3wz8b"
  },
  "osm:way/129108032": {
@@ -211856,7 +211856,7 @@
    "tourism": "chalet"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-12-10",
   "region": "New South Wales",
@@ -211872,11 +211872,11 @@
   },
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 404)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:59.648Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:43.001Z",
   "noEvidenceWhy": "website fetch failed: 404",
   "pid": "sn-e4a9vo8gi"
  },
@@ -223702,7 +223702,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-10",
   "description": "house in Rye, Rother, East Sussex, England, UK",
@@ -223713,11 +223713,11 @@
   "evidence": null,
   "checkedAt": "2026-09-29",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:55.100Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:39.258Z",
   "noEvidenceWhy": "no website known",
   "pid": "sn-ahht8qf0j"
  },
@@ -239497,7 +239497,7 @@
    "tourism": "apartment"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-11",
   "lastSeen": "2026-12-13",
   "category": "cliffside-hotels",
@@ -239509,11 +239509,11 @@
   },
   "checkedAt": "2026-10-11",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:58.772Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:41.939Z",
   "noEvidenceWhy": "website fetch failed: 0 fetch failed",
   "pid": "sn-r1r7wqm57"
  },
@@ -242088,7 +242088,7 @@
    "tourism": "camp_site"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-11-20",
   "region": "Central Macedonia",
@@ -242104,11 +242104,11 @@
   },
   "checkedAt": "2026-10-04",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 403)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:57.558Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:40.553Z",
   "noEvidenceWhy": "website fetch failed: 403",
   "pid": "sn-c3o6s3c8b"
  },
@@ -245136,7 +245136,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-12-10",
   "region": "New South Wales",
@@ -245152,11 +245152,11 @@
   },
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 404)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:59.779Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:43.022Z",
   "noEvidenceWhy": "website fetch failed: 404",
   "pid": "sn-i7moy8082"
  },
@@ -262986,7 +262986,7 @@
    "tourism": "chalet"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-12-10",
   "region": "Centre-Val de Loire",
@@ -262999,11 +262999,11 @@
   },
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:56.432Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:40.087Z",
   "noEvidenceWhy": "website fetch failed: 0 fetch failed",
   "pid": "sn-oamuxx9cd"
  },
@@ -267734,7 +267734,7 @@
    "tourism": "motel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-11",
   "lastSeen": "2026-12-13",
   "region": "New South Wales",
@@ -267747,11 +267747,11 @@
   },
   "checkedAt": "2026-10-11",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (robots.txt disallows fetching)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:58.320Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:41.491Z",
   "noEvidenceWhy": "robots.txt disallows fetching",
   "pid": "sn-6ax023lim"
  },
@@ -277113,7 +277113,7 @@
    "tourism": "hostel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-05",
   "lastSeen": "2026-12-14",
   "region": "Antioquia",
@@ -277126,11 +277126,11 @@
   },
   "checkedAt": "2026-10-05",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:59.166Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:42.083Z",
   "noEvidenceWhy": "website fetch failed: 0 fetch failed",
   "pid": "sn-1gem8oth6"
  },
@@ -281218,7 +281218,7 @@
    "tourism": "chalet"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-01",
   "lastSeen": "2026-12-10",
   "region": "South Australia",
@@ -281231,11 +281231,11 @@
   },
   "checkedAt": "2026-10-01",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (website fetch failed: 0 fetch failed)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:59.868Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:43.057Z",
   "noEvidenceWhy": "website fetch failed: 0 fetch failed",
   "pid": "sn-moel363ej"
  },
@@ -290751,7 +290751,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Haryana",
   "category": "treehouse-hotels",
@@ -290779,7 +290779,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Haryana",
   "reasons": [
@@ -290832,7 +290832,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Kerala",
   "category": "treehouse-hotels",
@@ -290892,7 +290892,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Delhi",
   "category": "cave-hotels",
@@ -290924,7 +290924,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Tennessee",
   "category": "treehouse-hotels",
@@ -291016,7 +291016,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Uttar Pradesh",
   "category": "treehouse-hotels",
@@ -291044,7 +291044,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Uttar Pradesh",
   "category": "treehouse-hotels",
@@ -291100,7 +291100,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Uttar Pradesh",
   "reasons": [
@@ -291185,7 +291185,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Madhya Pradesh",
   "reasons": [
@@ -291242,7 +291242,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Madhya Pradesh",
   "reasons": [
@@ -291267,7 +291267,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Madhya Pradesh",
   "reasons": [
@@ -291292,7 +291292,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Uttarakhand",
   "reasons": [
@@ -291765,7 +291765,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Andhra Pradesh",
   "category": "treehouse-hotels",
@@ -291793,7 +291793,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Andhra Pradesh",
   "category": "treehouse-hotels",
@@ -291821,7 +291821,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Telangana",
   "category": "treehouse-hotels",
@@ -291849,7 +291849,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Odisha",
   "category": "treehouse-hotels",
@@ -291877,7 +291877,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Uttar Pradesh",
   "reasons": [
@@ -291902,7 +291902,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Uttar Pradesh",
   "category": "cave-hotels",
@@ -292364,7 +292364,7 @@
   "city": "Ko Chang District",
   "description": "hotel in Koh Chang",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-04",
   "lastSeen": "2026-12-13",
   "hasWikiImage": false,
@@ -292374,11 +292374,11 @@
   "evidence": null,
   "checkedAt": "2026-10-04",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:58.589Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:41.682Z",
   "noEvidenceWhy": "no website known",
   "pid": "sn-2valwqm1j"
  },
@@ -292482,7 +292482,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "South Sulawesi",
   "category": "treehouse-hotels",
@@ -292510,7 +292510,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Bali",
   "category": "cave-hotels",
@@ -293145,7 +293145,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-11-19",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -293178,7 +293178,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -293211,7 +293211,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -293244,7 +293244,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -293277,7 +293277,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -293310,7 +293310,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "duplicateOf": "osm:node/316697720",
   "hasWikiImage": false,
   "region": null,
@@ -293344,7 +293344,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-11-26",
-  "lastSeen": "2026-11-26",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -293374,7 +293374,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -293407,7 +293407,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -293440,7 +293440,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -293473,7 +293473,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -293506,7 +293506,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -293539,7 +293539,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -293572,7 +293572,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -293605,7 +293605,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -294133,7 +294133,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-08",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Jammu and Kashmir",
   "reasons": [
@@ -294223,7 +294223,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Rajasthan",
   "reasons": [
@@ -294248,7 +294248,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Madhya Pradesh",
   "reasons": [
@@ -294323,7 +294323,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "duplicateOf": "osm:node/10749422582",
   "hasWikiImage": false,
   "region": "Chandigarh",
@@ -294409,7 +294409,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Rajasthan",
   "category": "treehouse-hotels",
@@ -294441,7 +294441,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "duplicateOf": "osm:node/4171737576",
   "pid": "sn-g6411lx97"
  },
@@ -294542,7 +294542,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Tamil Nadu",
   "reasons": [
@@ -294565,7 +294565,7 @@
   "city": "Pattaya City",
   "description": "hotel in Pattaya, Thailand",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-04",
   "lastSeen": "2026-12-13",
   "hasWikiImage": false,
@@ -294575,11 +294575,11 @@
   "evidence": null,
   "checkedAt": "2026-10-04",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:58.645Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:41.793Z",
   "noEvidenceWhy": "no website known",
   "pid": "sn-ruhlf35f3"
  },
@@ -294599,7 +294599,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "treehouse-hotels",
@@ -295036,7 +295036,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "treehouse-hotels",
@@ -295671,7 +295671,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Maan",
   "category": "treehouse-hotels",
@@ -295828,7 +295828,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "duplicateOf": "osm:node/370134843",
   "hasWikiImage": false,
   "region": null,
@@ -295862,7 +295862,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "duplicateOf": "osm:node/5395462005",
   "hasWikiImage": false,
   "region": null,
@@ -295996,7 +295996,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-08",
-  "lastSeen": "2026-10-15",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -296030,7 +296030,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -296063,7 +296063,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "duplicateOf": "osm:node/2923441089",
   "hasWikiImage": false,
   "region": null,
@@ -296097,7 +296097,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -296130,7 +296130,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -296163,7 +296163,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "duplicateOf": "osm:node/316644693",
   "hasWikiImage": false,
   "region": null,
@@ -296197,7 +296197,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -296230,7 +296230,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "duplicateOf": "osm:node/2962837634",
   "hasWikiImage": false,
   "region": null,
@@ -296264,7 +296264,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -296297,7 +296297,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "duplicateOf": "osm:node/2145554387",
   "hasWikiImage": false,
   "region": null,
@@ -296331,7 +296331,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -296364,7 +296364,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -296397,7 +296397,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "duplicateOf": "osm:node/5113620621",
   "pid": "sn-ldg3yh669"
  },
@@ -296417,7 +296417,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -296450,7 +296450,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -296483,7 +296483,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -296516,7 +296516,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "duplicateOf": "osm:node/9796097940",
   "hasWikiImage": false,
   "region": null,
@@ -296550,7 +296550,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-08",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -296583,7 +296583,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -296616,7 +296616,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -296649,7 +296649,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -296714,7 +296714,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -296747,7 +296747,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -296969,7 +296969,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "KwaZulu-Natal",
   "category": "treehouse-hotels",
@@ -297549,7 +297549,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Jammu and Kashmir",
   "reasons": [
@@ -297574,7 +297574,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Uttar Pradesh",
   "reasons": [
@@ -297659,7 +297659,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Maharashtra",
   "category": "treehouse-hotels",
@@ -297687,7 +297687,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Uttar Pradesh",
   "reasons": [
@@ -297776,7 +297776,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "West Bengal",
   "category": "treehouse-hotels",
@@ -297836,7 +297836,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Himachal Pradesh",
   "category": "treehouse-hotels",
@@ -297893,7 +297893,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-15",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "West Bengal",
   "reasons": [
@@ -297975,7 +297975,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Goa",
   "category": "treehouse-hotels",
@@ -298007,7 +298007,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Goa",
   "category": "treehouse-hotels",
@@ -298067,7 +298067,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Punjab",
   "reasons": [
@@ -298092,7 +298092,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-11-26",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Jammu and Kashmir",
   "reasons": [
@@ -298280,7 +298280,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "treehouse-hotels",
@@ -298364,7 +298364,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Penang",
   "reasons": [
@@ -298642,7 +298642,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "duplicateOf": "osm:way/99845090",
   "pid": "sn-skkmer617"
  },
@@ -298950,7 +298950,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Corozal",
   "category": "treehouse-hotels",
@@ -299564,7 +299564,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -299597,7 +299597,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -299630,7 +299630,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -299717,7 +299717,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -299750,7 +299750,7 @@
   "source": "wikidata",
   "status": "duplicate",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -299784,7 +299784,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -299817,7 +299817,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -299850,7 +299850,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-10-01",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": null,
   "category": "cave-hotels",
@@ -300384,7 +300384,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Goa",
   "category": "treehouse-hotels",
@@ -300448,7 +300448,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Punjab",
   "category": "treehouse-hotels",
@@ -300538,7 +300538,7 @@
   "city": "Pattaya City",
   "description": "hotel in Pattaya, Thailand",
   "source": "wikidata",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-04",
   "lastSeen": "2026-12-13",
   "hasWikiImage": false,
@@ -300548,11 +300548,11 @@
   "evidence": null,
   "checkedAt": "2026-10-04",
   "reasons": [
-   "no category evidence on official website"
+   "no readable website after 3 tries (no website known)"
   ],
-  "lastEvidence": "2026-11-17",
-  "noEvidence": 2,
-  "noEvidenceAt": "2026-11-17T09:19:58.708Z",
+  "lastEvidence": "2026-12-17",
+  "noEvidence": 3,
+  "noEvidenceAt": "2026-12-17T07:22:41.799Z",
   "noEvidenceWhy": "no website known",
   "pid": "sn-yuvkhezoz"
  },
@@ -300604,7 +300604,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Siquijor",
   "category": "treehouse-hotels",
@@ -301222,7 +301222,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Pichincha",
   "category": "treehouse-hotels",
@@ -301254,7 +301254,7 @@
   "source": "wikidata",
   "status": "weak",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Magallanes and Chilean Antarctica Region",
   "category": "treehouse-hotels",
@@ -301545,7 +301545,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "Malé Atoll",
   "category": "treehouse-hotels",
@@ -302002,7 +302002,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": true,
   "region": "England",
   "category": "treehouse-hotels",
@@ -302772,7 +302772,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": true,
   "region": "England",
   "category": "treehouse-hotels",
@@ -303007,7 +303007,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": false,
   "region": "England",
   "reasons": [
@@ -303032,7 +303032,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": true,
   "region": "England",
   "reasons": [
@@ -303121,7 +303121,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": true,
   "region": "England",
   "category": "treehouse-hotels",
@@ -303221,7 +303221,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": true,
   "region": "England",
   "category": "treehouse-hotels",
@@ -303341,7 +303341,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": true,
   "region": "England",
   "category": "treehouse-hotels",
@@ -303434,7 +303434,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": true,
   "region": "England",
   "reasons": [
@@ -303491,7 +303491,7 @@
   "source": "wikidata",
   "status": "rejected",
   "firstSeen": "2026-09-29",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-17",
   "hasWikiImage": true,
   "region": "England",
   "reasons": [

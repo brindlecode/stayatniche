@@ -1,13 +1,14 @@
 {
- "at": "2026-12-16T12:32:51.213Z",
- "ok": true,
+ "at": "2026-12-17T07:22:36.944Z",
+ "ok": false,
  "categories": [
-  "lighthouse-hotels",
-  "train-hotels"
+  "treehouse-hotels",
+  "cave-hotels"
  ],
- "added": 2,
+ "added": 0,
  "total": 8636,
  "noAnswerFromOverpass": [
-  "lighthouse-hotels"
+  "treehouse-hotels",
+  "cave-hotels"
  ]
 }
