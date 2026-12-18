@@ -1,9 +1,10 @@
 # Tekrar kayıtlar
 
-Son çalışma: 2026-12-17. Bu çalışmada bulunan: 0 (onay kuyruğundan: 0). Kurallar: `pipeline/identity.mjs`.
+Son çalışma: 2026-12-18. Bu çalışmada bulunan: 1 (onay kuyruğundan: 0). Kurallar: `pipeline/identity.mjs`.
 
 | Kayıt | Durumu | Aynısı | Neden |
 |---|---|---|---|
+| Dona Castle (`osm:node/14441975129`) | weak | Dona Castle (`osm:way/410454765`, weak) | same name |
 
 ## Olası tekrarlar (onay kuyruğunda, değiştirilmedi)
 

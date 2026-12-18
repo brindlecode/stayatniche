@@ -1,14 +1,10 @@
 {
- "at": "2026-12-17T07:22:36.944Z",
- "ok": false,
+ "at": "2026-12-18T06:47:57.628Z",
+ "ok": true,
  "categories": [
-  "treehouse-hotels",
-  "cave-hotels"
+  "underwater-rooms",
+  "castle-hotels"
  ],
- "added": 0,
- "total": 8636,
- "noAnswerFromOverpass": [
-  "treehouse-hotels",
-  "cave-hotels"
- ]
+ "added": 11,
+ "total": 8647
 }
