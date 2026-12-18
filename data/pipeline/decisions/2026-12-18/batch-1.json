@@ -1,0 +1,266 @@
+[
+  {
+    "id": "osm:node/14453687551",
+    "is_lodging": true,
+    "operating_status": "open",
+    "category": null,
+    "also_fits": [],
+    "niche_scope": "name_only",
+    "niche_unit_count": null,
+    "niche_feature": null,
+    "category_quote": null,
+    "confidence": 0.4,
+    "red_flags": ["theme_only"],
+    "other_niche_type": null,
+    "official_name": "Sandcastle Villa & Beach House",
+    "property_type": "villa",
+    "address": "Limestone Bay Road, West End, Anguilla",
+    "room_count": {
+      "value": 9,
+      "quote": "Two villas. One quiet beach. Nine bedrooms in total."
+    },
+    "amenities": [
+      {
+        "text": "Concierge, housekeeping and beach attendant",
+        "quote": "Full-time concierge, housekeeping, and a dedicated beach attendant come with every booking."
+      },
+      {
+        "text": "Swimming pool and jacuzzi",
+        "quote": "5-bedroom luxury retreat with pool & jacuzzi, direct beach access, and stunning ocean views."
+      },
+      {
+        "text": "Private chefs, boat charters and island excursions (access)",
+        "quote": "Exclusive access to private chefs, boat charters, and island excursions."
+      }
+    ],
+    "highlights": [
+      {
+        "text": "Private beachfront estate on Limestone Bay",
+        "quote": "Private beachfront estate on Limestone Bay, Anguilla."
+      },
+      {
+        "text": "Direct beach access with no road or public path between the gate and the sand",
+        "quote": "Sandcastle is one of a small handful on the island where the property line meets the water"
+      },
+      {
+        "text": "Minimum stay of 5 nights",
+        "quote": "Minimum stay: 5 nights. Festive season: minimum stay applies, please enquire."
+      }
+    ],
+    "season": {
+      "text": "Rates vary by season; peak season Dec 15 to Apr 15",
+      "quote": "Peak season (Dec 15 - Apr 15) and holiday periods may differ."
+    },
+    "check_in": null,
+    "check_out": null,
+    "access": null,
+    "audience": "family_friendly",
+    "best_for": ["families", "groups"],
+    "reason": "The category castle-hotels is a false positive: 'Sandcastle' is a name for a beachfront villa estate on Anguilla with no castle building or castle feature in the evidence, so category is null and niche_scope name_only; no reviewer question was raised."
+  },
+  {
+    "id": "osm:way/1593677689",
+    "is_lodging": true,
+    "operating_status": "unknown",
+    "category": null,
+    "also_fits": [],
+    "niche_scope": "name_only",
+    "niche_unit_count": null,
+    "niche_feature": null,
+    "category_quote": null,
+    "confidence": 0.3,
+    "red_flags": ["theme_only"],
+    "other_niche_type": null,
+    "official_name": "Castle Camping",
+    "property_type": "camp",
+    "address": null,
+    "room_count": null,
+    "amenities": [],
+    "highlights": [
+      {
+        "text": "Beachside campsite at New Pantelaimonas",
+        "quote": "Το CASTLE CAMPING βρίσκεται στην Παραλία του Νέου Παντελεήμονα δίπλα στην θάλασσα."
+      },
+      {
+        "text": "Sits near a Venetian castle and the foot of Mount Olympus (location only, not a castle stay)",
+        "quote": "Κάτω από την σκιά του Βενετσιάνικου Κάστρου, στους πρόποδες του μυθικού βουνού Ολύμπου"
+      }
+    ],
+    "season": null,
+    "check_in": null,
+    "check_out": null,
+    "access": {
+      "text": "Various access routes depending on whether visitors come from Athens or Thessaloniki",
+      "quote": "υπάρχουν διάφοροι τρόποι πρόσβασης ανάλογα με την προέλευση του επισκέπτη (Αθήνα ή Θεσσαλονίκη)."
+    },
+    "audience": "unknown",
+    "best_for": ["campers"],
+    "reason": "The castle-hotels queue is a false positive: this is a campsite near a Venetian castle, not a stay inside or on a castle, and the site has no castle-hotel feature; the site is dated 2019 with no current status, so operating_status is unknown."
+  },
+  {
+    "id": "osm:way/345147545",
+    "is_lodging": true,
+    "operating_status": "open",
+    "category": "lighthouse-hotels",
+    "also_fits": [],
+    "niche_scope": "whole_property",
+    "niche_unit_count": 7,
+    "niche_feature": "Bed and breakfast in a converted lighthouse keeper's building with an adjoining 60-foot tower; guests have access to the lighthouse tower",
+    "category_quote": "In 1986, the two story brick building and its adjoining 60-foot-high, square tower were converted into a bed-and-breakfast.",
+    "confidence": 0.85,
+    "red_flags": [],
+    "other_niche_type": null,
+    "official_name": "Big Bay Point Lighthouse Bed and Breakfast",
+    "property_type": "B&B",
+    "address": "4674 County Rd KCB P. O. Box: 3, Big Bay, Michigan",
+    "room_count": {
+      "value": 7,
+      "quote": "from five of our seven guest rooms, which have all been recently updated."
+    },
+    "amenities": [
+      {
+        "text": "High-speed wireless Internet",
+        "quote": "high-speed wireless Internet access is available for your devices."
+      },
+      {
+        "text": "Breakfast",
+        "quote": "Start your morning with a delicious and filling breakfast before you begin your day"
+      }
+    ],
+    "highlights": [
+      {
+        "text": "Climb to the lighthouse lantern",
+        "quote": "Climb to the lighthouse lantern, 120 feet above the lake surface."
+      },
+      {
+        "text": "Sunsets over Lake Superior from the light tower",
+        "quote": "end your day with the beautiful sunsets on Lake Superior from the light tower"
+      }
+    ],
+    "season": null,
+    "check_in": null,
+    "check_out": null,
+    "access": null,
+    "audience": "adults_only",
+    "best_for": ["couples", "lighthouse fans"],
+    "reason": "The inn is a bed and breakfast in a converted lighthouse building with a tower, which fits lighthouse-hotels with whole_property scope; the site says guests are 21 and older, and the 'five' versus 'seven' guest room counts conflict across pages, so the room count uses the accommodations page."
+  },
+  {
+    "id": "osm:way/420034761",
+    "is_lodging": true,
+    "operating_status": "open",
+    "category": "lighthouse-hotels",
+    "also_fits": [],
+    "niche_scope": "whole_property",
+    "niche_unit_count": 6,
+    "niche_feature": "Bed and breakfast in a historic lightkeeper's cottage beside the Heceta Head lighthouse; rooms are inside the keeper's home",
+    "category_quote": "Nestle into one of 6 rooms at one of the last remaining lightkeeper's cottages on the Pacific Coast.",
+    "confidence": 0.9,
+    "red_flags": [],
+    "other_niche_type": null,
+    "official_name": "Heceta Lighthouse B&B",
+    "property_type": "B&B",
+    "address": "92072 US-101 South, Yachats, OR, 97498",
+    "room_count": {
+      "value": 6,
+      "quote": "6 rooms accommodating up to 15 guests"
+    },
+    "amenities": [
+      {
+        "text": "Fully equipped guest kitchen",
+        "quote": "fully equipped guest kitchen intimate parlors for relaxing with amazing ocean views"
+      },
+      {
+        "text": "Private parking behind the B&B",
+        "quote": "one acre fenced lawn for activities and private parking behind the B&B"
+      },
+      {
+        "text": "Locally sourced multi-course breakfast",
+        "quote": "Wake to a decadent locally sourced multi-course breakfast and taste the riches of Oregon and the Northwest."
+      }
+    ],
+    "highlights": [
+      {
+        "text": "Night walk to the lighthouse",
+        "quote": "Dream about a lightkeeper's life on your nighttime walk to the lighthouse."
+      },
+      {
+        "text": "Lightkeeper's Room with a view of the lighthouse from the bed",
+        "quote": "One of our more popular rooms because of the exclusive view of the Lighthouse from the bed and the porcelain claw-foot tub."
+      },
+      {
+        "text": "Perched on a cliff above the Pacific",
+        "quote": "The Heceta Lighthouse B&B, in the Lightkeeper's Home, is perched on a cliff with a magnificent view of the Pacific Ocean and the beach below."
+      }
+    ],
+    "season": {
+      "text": "Open year-round",
+      "quote": "Year-round, the Heceta Head Lightstation offers a boutique bed and breakfast for the romantic and adventurous traveler."
+    },
+    "check_in": null,
+    "check_out": null,
+    "access": null,
+    "audience": "unknown",
+    "best_for": ["romantic getaway"],
+    "reason": "A bed and breakfast with six rooms inside the historic lightkeeper's home at Heceta Head, which fits lighthouse-hotels as whole_property; the site also notes a roof and porch construction project with services uninterrupted, so the property is open."
+  },
+  {
+    "id": "osm:way/498556548",
+    "is_lodging": true,
+    "operating_status": "open",
+    "category": null,
+    "also_fits": [],
+    "niche_scope": "name_only",
+    "niche_unit_count": null,
+    "niche_feature": null,
+    "category_quote": null,
+    "confidence": 0.4,
+    "red_flags": ["theme_only"],
+    "other_niche_type": null,
+    "official_name": "New Castle Motor Lodge",
+    "property_type": "hotel",
+    "address": null,
+    "room_count": {
+      "value": 16,
+      "quote": "We have 16 guest rooms over 2 floors."
+    },
+    "amenities": [
+      {
+        "text": "Free WiFi",
+        "quote": "All our rooms/units offer free WIFI Internet services , DTV programs."
+      },
+      {
+        "text": "Free parking",
+        "quote": "motel in Rotorua, with free WIFI & parking"
+      },
+      {
+        "text": "Kitchenette and private bathroom in studio units",
+        "quote": "Kitchenette facilities, 32-inch LCD TV and private bathroom with shower"
+      },
+      {
+        "text": "Small balcony or patio for each room",
+        "quote": "all rooms have a small balcony or patio for you to enjoy the afternoon sunshine"
+      }
+    ],
+    "highlights": [
+      {
+        "text": "Family-friendly motel in Rotorua",
+        "quote": "We welcome you to a clean, affordable, comfortable and family-friendly motel in Rotorua"
+      },
+      {
+        "text": "Near Whakarewarewa and Te Puia geothermal sights",
+        "quote": "It is conveniently situated near the southern end of Fenton street near Whakarewarewa and Te Puia"
+      }
+    ],
+    "season": null,
+    "check_in": null,
+    "check_out": null,
+    "access": {
+      "text": "About 10 to 15 minutes walk to the city centre",
+      "quote": "our Motel is an easy 10 to 15 minutes walk to the City Center."
+    },
+    "audience": "family_friendly",
+    "best_for": ["families", "budget travellers"],
+    "reason": "The castle-hotels queue is a false positive: this is an ordinary motel in Rotorua with no castle or other niche feature, so category is null and niche_scope name_only."
+  }
+]

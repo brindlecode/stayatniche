@@ -1,10 +1,7 @@
 {
- "at": "2026-12-17T10:17:17.556Z",
+ "at": "2026-12-18T10:17:08.342Z",
  "ok": true,
- "found": 4,
+ "found": 5,
  "none": 15,
- "refused": 1,
- "refusedUrls": [
-  "Lighthouse Bed and Breakfast: https://lighthousebb.org/stay"
- ]
+ "refused": 0
 }

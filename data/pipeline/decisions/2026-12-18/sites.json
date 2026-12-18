@@ -1,0 +1,22 @@
+[
+  { "id": "osm:node/14453929601", "url": null, "title": null, "why": "Only tourism pages and booking listings in the results, no property site." },
+  { "id": "osm:node/14484411801", "url": null, "title": null, "why": "Only booking and rental listings in the results, no property site." },
+  { "id": "osm:way/817414314", "url": null, "title": null, "why": "Only third-party booking and listing sites in the results." },
+  { "id": "osm:way/829361463", "url": "https://sonesta.com/us/georgia/alpharetta/sonesta-es-suites-atlanta-alpharetta-windward", "title": "hotel banner", "why": "The hotel's own page on the Sonesta brand site, with the property name in the URL and the Alpharetta, Georgia location matching." },
+  { "id": "osm:way/829363344", "url": "https://marriott.com/ATLLA", "title": "Welcome to Aloft Alpharetta", "why": "Marriott's property page for Aloft Alpharetta, Georgia, which is the operator's official page for this hotel." },
+  { "id": "osm:way/877682789", "url": null, "title": null, "why": "The only candidate is highpointmarina.com, which names the marina rather than the inn and was not confirmed as the inn's own site." },
+  { "id": "osm:way/899896120", "url": null, "title": null, "why": "Only booking and listing sites in the results, no confirmed property site." },
+  { "id": "osm:way/929291594", "url": null, "title": null, "why": "Only hotel booking and listing sites in the results." },
+  { "id": "osm:way/930614710", "url": null, "title": null, "why": "Only listing sites in the results, no property site." },
+  { "id": "osm:node/12698742743", "url": null, "title": null, "why": "No official site found; the only leads are a pharmacy and an unrelated business, plus a listing with no website." },
+  { "id": "osm:node/13728197769", "url": "https://hotelcotepharecontis.com/", "title": "1662866 hotel cote phare", "why": "Website given in a directory listing (Cirkwi) for Hôtel Côté Phare in Contis, Saint-Julien-en-Born; the domain names the property, but the site itself was not opened." },
+  { "id": "osm:node/1870149463", "url": "https://www.theoriginalshotels.com/en/hotels/du-phare-bordeaux-west", "title": "Hotel du Phare The Originals City", "why": "The hotel's page on The Originals hotel group site, which now operates this Mérignac property (formerly Inter-Hôtel du Phare)." },
+  { "id": "osm:node/3644951278", "url": null, "title": null, "why": "Only booking listings, with an official-website link that was not shown." },
+  { "id": "osm:node/9994760968", "url": null, "title": null, "why": "Only tourism and booking pages for a different gîte, no site for this property." },
+  { "id": "osm:way/112229854", "url": null, "title": null, "why": "Only booking and tourism listings, no confirmed property site." },
+  { "id": "osm:way/149393897", "url": null, "title": null, "why": "Only a directory listing naming the operator, with no website found." },
+  { "id": "osm:way/484424985", "url": "https://www.maeva.com/fr-fr/le-phare-de-trescadec-maeva-home_71161.html", "title": "Le Phare de Trescadec - maeva Home", "why": "The residence's page on the maeva Home operator site, which names the property and places it in Audierne, Finistère." },
+  { "id": "osm:node/603069319", "url": null, "title": null, "why": "The only domain mentioned (fyresdalkl.no) appeared in a wiki table and was not confirmed as current." },
+  { "id": "osm:node/6695813223", "url": null, "title": null, "why": "Only Visit Norway and Wikipedia pages in the results, no property site." },
+  { "id": "osm:node/6697969904", "url": null, "title": null, "why": "Operator domain bragdoya.no appeared only in an email address, not a confirmed property site." }
+]

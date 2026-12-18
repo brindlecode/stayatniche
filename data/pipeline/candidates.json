@@ -5105,7 +5105,7 @@
    "stars": "5"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-10",
   "region": null,
@@ -27278,7 +27278,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ljvcgrs2c"
+  "pid": "sn-ljvcgrs2c",
+  "siteSearchAt": "2026-12-18",
+  "siteSearch": "none"
  },
  "osm:node/12703610415": {
   "id": "osm:node/12703610415",
@@ -41358,7 +41360,7 @@
   ],
   "lat": 44.0900972,
   "lng": -1.3188033,
-  "website": null,
+  "website": "https://hotelcotepharecontis.com/",
   "wikidata": null,
   "country": "France",
   "city": "Saint-Julien-en-Born",
@@ -41378,7 +41380,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-lwyf99ul1"
+  "pid": "sn-lwyf99ul1",
+  "siteSearchAt": "2026-12-18",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/13728811557": {
   "id": "osm:node/13728811557",
@@ -51225,7 +51230,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-12-18",
   "lastSeen": "2026-12-18",
   "region": null,
@@ -51241,10 +51246,21 @@
   },
   "checkedAt": "2026-12-18",
   "reasons": [
-   "no category evidence on official website"
+   "haiku: The category castle-hotels is a false positive: 'Sandcastle' is a name for a beachfront villa estate on Anguilla with no castle building or castle feature in the evidence, so category is null and niche_scope name_only; no reviewer question was raised."
   ],
   "pid": "sn-7yzapgg0o",
-  "lastEvidence": "2026-12-18"
+  "lastEvidence": "2026-12-18",
+  "haiku": {
+   "verdict": "rejected",
+   "category": null,
+   "scope": "name_only",
+   "confidence": 0.4,
+   "feature": null,
+   "reason": "The category castle-hotels is a false positive: 'Sandcastle' is a name for a beachfront villa estate on Anguilla with no castle building or castle feature in the evidence, so category is null and niche_scope name_only; no reviewer question was raised.",
+   "file": "data/pipeline/decisions/2026-12-18/checked.json",
+   "decidedAt": "2026-12-18",
+   "evidenceAt": "2026-12-18T06:48:31.094Z"
+  }
  },
  "osm:node/14453929601": {
   "id": "osm:node/14453929601",
@@ -51273,7 +51289,9 @@
   "reasons": [
    "no website known"
   ],
-  "pid": "sn-pjeo2tfmy"
+  "pid": "sn-pjeo2tfmy",
+  "siteSearchAt": "2026-12-18",
+  "siteSearch": "none"
  },
  "osm:node/14456740702": {
   "id": "osm:node/14456740702",
@@ -51627,7 +51645,9 @@
   "reasons": [
    "no website known"
   ],
-  "pid": "sn-65fsom3ar"
+  "pid": "sn-65fsom3ar",
+  "siteSearchAt": "2026-12-18",
+  "siteSearch": "none"
  },
  "osm:node/14488138801": {
   "id": "osm:node/14488138801",
@@ -58254,7 +58274,7 @@
   ],
   "lat": 44.8420312,
   "lng": -0.6714423,
-  "website": null,
+  "website": "https://www.theoriginalshotels.com/en/hotels/du-phare-bordeaux-west",
   "wikidata": null,
   "country": "France",
   "city": "Mérignac",
@@ -58273,7 +58293,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-sgc6b6xkq"
+  "pid": "sn-sgc6b6xkq",
+  "siteSearchAt": "2026-12-18",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/1871317012": {
   "id": "osm:node/1871317012",
@@ -86471,7 +86494,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-8vi0vghad"
+  "pid": "sn-8vi0vghad",
+  "siteSearchAt": "2026-12-18",
+  "siteSearch": "none"
  },
  "osm:node/3646409793": {
   "id": "osm:node/3646409793",
@@ -131049,7 +131074,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-gq3us4g4z"
+  "pid": "sn-gq3us4g4z",
+  "siteSearchAt": "2026-12-18",
+  "siteSearch": "none"
  },
  "osm:node/6033617940": {
   "id": "osm:node/6033617940",
@@ -140059,7 +140086,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-6lewa48cu"
+  "pid": "sn-6lewa48cu",
+  "siteSearchAt": "2026-12-18",
+  "siteSearch": "none"
  },
  "osm:node/6697969890": {
   "id": "osm:node/6697969890",
@@ -140111,7 +140140,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-7rrmwq8x6"
+  "pid": "sn-7rrmwq8x6",
+  "siteSearchAt": "2026-12-18",
+  "siteSearch": "none"
  },
  "osm:node/6698031055": {
   "id": "osm:node/6698031055",
@@ -160748,7 +160779,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-10",
   "region": "Kilifi County",
@@ -170403,7 +170434,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-pw3bv6wti"
+  "pid": "sn-pw3bv6wti",
+  "siteSearchAt": "2026-12-18",
+  "siteSearch": "none"
  },
  "osm:node/9995029293": {
   "id": "osm:node/9995029293",
@@ -183608,7 +183641,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-59x4o0kso"
+  "pid": "sn-59x4o0kso",
+  "siteSearchAt": "2026-12-18",
+  "siteSearch": "none"
  },
  "osm:way/112518829": {
   "id": "osm:way/112518829",
@@ -205315,7 +205350,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-i67hn566u"
+  "pid": "sn-i67hn566u",
+  "siteSearchAt": "2026-12-18",
+  "siteSearch": "none"
  },
  "osm:way/1494768208": {
   "id": "osm:way/1494768208",
@@ -209407,7 +209444,7 @@
    "tourism": "camp_site"
   },
   "source": "osm",
-  "status": "verified",
+  "status": "rejected",
   "firstSeen": "2026-12-18",
   "lastSeen": "2026-12-18",
   "region": "Central Macedonia",
@@ -209422,9 +209459,22 @@
    "snippet": "www.castlecamping.gr &#8211; www.castlecamping.gr CASTLE CAMPING Το CASTLE CAMPING βρίσκεται στην Παραλία του Νέου Παντελεήμονα δίπλα στην θάλασσα. Απέχει περίπου 1500 μ. από την Παλιά Εθνική οδό Αθηνών – Θεσσαλονίκης και υπάρχουν διάφοροι τρόποι πρόσβασης ανάλογα με την προέλευση του επισκέπτη (Αθήνα ή Θεσσαλονίκη). Κάτω από την σκιά του Βενετσιάνικου Κάστρου, στους πρόποδες του μυθικού  www.cast"
   },
   "checkedAt": "2026-12-18",
-  "reasons": [],
+  "reasons": [
+   "haiku: The castle-hotels queue is a false positive: this is a campsite near a Venetian castle, not a stay inside or on a castle, and the site has no castle-hotel feature; the site is dated 2019 with no current status, so operating_status is unknown."
+  ],
   "pid": "sn-2tiiqlkon",
-  "lastEvidence": "2026-12-18"
+  "lastEvidence": "2026-12-18",
+  "haiku": {
+   "verdict": "rejected",
+   "category": null,
+   "scope": "name_only",
+   "confidence": 0.3,
+   "feature": null,
+   "reason": "The castle-hotels queue is a false positive: this is a campsite near a Venetian castle, not a stay inside or on a castle, and the site has no castle-hotel feature; the site is dated 2019 with no current status, so operating_status is unknown.",
+   "file": "data/pipeline/decisions/2026-12-18/checked.json",
+   "decidedAt": "2026-12-18",
+   "evidenceAt": "2026-12-18T06:48:20.206Z"
+  }
  },
  "osm:way/159406223": {
   "id": "osm:way/159406223",
@@ -240155,7 +240205,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-09",
   "region": "Michigan",
@@ -240170,7 +240220,25 @@
   "siteSearchAt": "2026-12-17",
   "websiteSource": "search",
   "siteSearch": "found",
-  "lastEvidence": "2026-12-18"
+  "lastEvidence": "2026-12-18",
+  "haiku": {
+   "verdict": "accepted",
+   "category": "lighthouse-hotels",
+   "scope": "whole_property",
+   "confidence": 0.85,
+   "feature": "Bed and breakfast in a converted lighthouse keeper's building with an adjoining 60-foot tower; guests have access to the lighthouse tower",
+   "reason": "The inn is a bed and breakfast in a converted lighthouse building with a tower, which fits lighthouse-hotels with whole_property scope; the site says guests are 21 and older, and the 'five' versus 'seven' guest room counts conflict across pages, so the room count uses the accommodations page.",
+   "file": "data/pipeline/decisions/2026-12-18/checked.json",
+   "decidedAt": "2026-12-18",
+   "evidenceAt": "2026-12-18T06:48:19.856Z"
+  },
+  "prescreen": {
+   "action": "keep",
+   "rule": "pass",
+   "at": "2026-12-18T10:15:53.931Z",
+   "file": "data/pipeline/decisions/2026-12-18/checked.json",
+   "evidenceAt": "2026-12-18T06:48:19.856Z"
+  }
  },
  "osm:way/346581107": {
   "id": "osm:way/346581107",
@@ -250274,7 +250342,7 @@
    "tourism": "guest_house"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-09",
   "region": "Oregon",
@@ -250289,7 +250357,25 @@
   "siteSearchAt": "2026-12-17",
   "websiteSource": "search",
   "siteSearch": "found",
-  "lastEvidence": "2026-12-18"
+  "lastEvidence": "2026-12-18",
+  "haiku": {
+   "verdict": "accepted",
+   "category": "lighthouse-hotels",
+   "scope": "whole_property",
+   "confidence": 0.9,
+   "feature": "Bed and breakfast in a historic lightkeeper's cottage beside the Heceta Head lighthouse; rooms are inside the keeper's home",
+   "reason": "A bed and breakfast with six rooms inside the historic lightkeeper's home at Heceta Head, which fits lighthouse-hotels as whole_property; the site also notes a roof and porch construction project with services uninterrupted, so the property is open.",
+   "file": "data/pipeline/decisions/2026-12-18/checked.json",
+   "decidedAt": "2026-12-18",
+   "evidenceAt": "2026-12-18T06:48:20.162Z"
+  },
+  "prescreen": {
+   "action": "keep",
+   "rule": "pass",
+   "at": "2026-12-18T10:15:53.931Z",
+   "file": "data/pipeline/decisions/2026-12-18/checked.json",
+   "evidenceAt": "2026-12-18T06:48:20.162Z"
+  }
  },
  "osm:way/420067281": {
   "id": "osm:way/420067281",
@@ -256830,7 +256916,7 @@
   ],
   "lat": 48.0143543,
   "lng": -4.5408336,
-  "website": null,
+  "website": "https://www.maeva.com/fr-fr/le-phare-de-trescadec-maeva-home_71161.html",
   "wikidata": null,
   "country": "France",
   "city": "Audierne",
@@ -256849,7 +256935,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-avfyaddi8"
+  "pid": "sn-avfyaddi8",
+  "siteSearchAt": "2026-12-18",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:way/484607196": {
   "id": "osm:way/484607196",
@@ -258584,7 +258673,7 @@
    "tourism": "motel"
   },
   "source": "osm",
-  "status": "verified",
+  "status": "rejected",
   "firstSeen": "2026-12-18",
   "lastSeen": "2026-12-18",
   "region": "Bay of Plenty",
@@ -258599,9 +258688,22 @@
    "snippet": "New Castle Motor Lodge New Castle Motor Lodge provides quiet, peaceful and quality accommodation. We have 16 guest rooms over 2 floors. Call +64 7 3463001 or Toll Free (0800 CASTLE).  New Castle Motor Lodge Affordable, Family-Friendly Motel Rotorua - New Castle Motor Lodge --> 18 Ward Avenue, Fenton Park Rotorua 3010, New Zealand +64 7 3463001 n o n le"
   },
   "checkedAt": "2026-12-18",
-  "reasons": [],
+  "reasons": [
+   "haiku: The castle-hotels queue is a false positive: this is an ordinary motel in Rotorua with no castle or other niche feature, so category is null and niche_scope name_only."
+  ],
   "pid": "sn-6b5yfg5o0",
-  "lastEvidence": "2026-12-18"
+  "lastEvidence": "2026-12-18",
+  "haiku": {
+   "verdict": "rejected",
+   "category": null,
+   "scope": "name_only",
+   "confidence": 0.4,
+   "feature": null,
+   "reason": "The castle-hotels queue is a false positive: this is an ordinary motel in Rotorua with no castle or other niche feature, so category is null and niche_scope name_only.",
+   "file": "data/pipeline/decisions/2026-12-18/checked.json",
+   "decidedAt": "2026-12-18",
+   "evidenceAt": "2026-12-18T06:48:28.077Z"
+  }
  },
  "osm:way/498670434": {
   "id": "osm:way/498670434",
@@ -279920,7 +280022,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-epoqxrfm4"
+  "pid": "sn-epoqxrfm4",
+  "siteSearchAt": "2026-12-18",
+  "siteSearch": "none"
  },
  "osm:way/817599168": {
   "id": "osm:way/817599168",
@@ -280658,7 +280762,7 @@
   ],
   "lat": 34.086945,
   "lng": -84.2703256,
-  "website": null,
+  "website": "https://sonesta.com/us/georgia/alpharetta/sonesta-es-suites-atlanta-alpharetta-windward",
   "wikidata": null,
   "country": "United States",
   "city": "Alpharetta",
@@ -280677,7 +280781,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ffhuf3xu0"
+  "pid": "sn-ffhuf3xu0",
+  "siteSearchAt": "2026-12-18",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:way/829363344": {
   "id": "osm:way/829363344",
@@ -280687,7 +280794,7 @@
   ],
   "lat": 34.0396936,
   "lng": -84.3077501,
-  "website": null,
+  "website": "https://marriott.com/ATLLA",
   "wikidata": null,
   "country": "United States",
   "city": "Alpharetta",
@@ -280706,7 +280813,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-3vnvsed0k"
+  "pid": "sn-3vnvsed0k",
+  "siteSearchAt": "2026-12-18",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:way/829760809": {
   "id": "osm:way/829760809",
@@ -283345,7 +283455,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-fbgcp2pm8"
+  "pid": "sn-fbgcp2pm8",
+  "siteSearchAt": "2026-12-18",
+  "siteSearch": "none"
  },
  "osm:way/878354840": {
   "id": "osm:way/878354840",
@@ -284202,7 +284314,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-w6m6i33ew"
+  "pid": "sn-w6m6i33ew",
+  "siteSearchAt": "2026-12-18",
+  "siteSearch": "none"
  },
  "osm:way/90087265": {
   "id": "osm:way/90087265",
@@ -285916,7 +286030,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-a98n1n63z"
+  "pid": "sn-a98n1n63z",
+  "siteSearchAt": "2026-12-18",
+  "siteSearch": "none"
  },
  "osm:way/92986776": {
   "id": "osm:way/92986776",
@@ -285980,7 +286096,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-8oy1c3sr8"
+  "pid": "sn-8oy1c3sr8",
+  "siteSearchAt": "2026-12-18",
+  "siteSearch": "none"
  },
  "osm:way/930647878": {
   "id": "osm:way/930647878",
