@@ -1,0 +1,86 @@
+{
+ "id": "osm:node/14353999501",
+ "name": "Rustic Caves Hotel",
+ "queueStatus": "weak",
+ "queueCategory": "cave-hotels",
+ "categories": [
+  "cave-hotels"
+ ],
+ "lat": 38.6465015,
+ "lng": 34.8296758,
+ "country": "Turkey",
+ "city": "Göreme",
+ "region": null,
+ "osm": {
+  "tourism": "hotel"
+ },
+ "wikidata": null,
+ "wikidataDescription": null,
+ "website": "http://rusticcaves.com",
+ "websiteSource": "map",
+ "fetchedAt": "2026-12-19T06:29:31.625Z",
+ "pages": [
+  {
+   "url": "https://rusticcaves.com/",
+   "kind": "home",
+   "title": "Rustic Caves · Kapadokya | Göreme&#039;de Mağara Otel",
+   "description": "Göreme&#039;nin kalbinde, asırlık kayalara oyulmuş mağara odalar, balon manzaralı teras ve kişiye özel hizmet. Rustic Caves ile Kapadokya&#039;yı yaşayın.",
+   "text": "Rustic Caves · Kapadokya | Göreme'de Mağara Otel\nGöreme · Kapadokya\nPeri Bacalarının Arasında\nUnutulmaz Bir Konaklama\nAsırlık kayalara oyulmuş mağara odalarımızda, her sabah yüzlerce balonun eşliğinde uyanın.\nGün Doğumu Terası\nGökyüzü Balonlarla\nDolduğunda Buradasınız\nKahvaltınızı, Göreme vadisine bakan terasımızda gökyüzünün en renkli anına eşlik ederek yapın.\nKapadokya Geceleri\nTaşın Sıcaklığı,\nYıldızların Sessizliği\nGün batımında vadiler kızıla döner; geceleri Göreme'nin ışıkları mağara odanızın penceresinde parlar.\nOdaları Keşfet\nAktiviteler\nAşağı Kaydır\nGiriş Tarihi\nÇıkış Tarihi\nOda\nYetişkin\nÇocuk\nMüsaitlik Sorgula\nGöreme'de Butik Kaya Otel\nGöreme'nin kalbinde, size özel bir dünya.\nRustic Caves , Göreme'nin kalbinde asırlık peri bacalarına oyulmuş, samimi ve huzurlu bir butik kaya oteldir.\nDoğal taş duvarlı odalarımız klima, televizyon ve mermer banyoyla donatıldı. Güne açık büfe kahvaltıyla başlarken cam terasımızdan Göreme semalarında süzülen balonları izleyebilirsiniz.\nHikayemizi Okuyun\nRezervasyon Hattı +90 545 146 04 04\nOdalar & Süitler\nTaşın içinde saklı konfor\nHer biri kendine özgü kemerleri, nişleri ve dokusuyla birbirinden farklı mağara odalarımızı keşfedin.\nOda 101\nÖzel Banyo\nKlima\nÇay & Kahve\nDetaylar\nŞimdi Rezervasyon Yap\nOda 105\nÖzel Banyo\nKlima\nÇay & Kahve\nDetaylar\nŞimdi Rezervasyon Yap\nOda 104\nÖzel Banyo\nKlima\nÇay & Kahve\nDetaylar\nŞimdi Rezervasyon Yap\nOda 202\nÖzel Banyo\nKlima\nÇay & Kahve\nDetaylar\nŞimdi Rezervasyon Yap\nOda 204\nÖzel Banyo\nKlima\nÇay & Kahve\nDetaylar\nŞimdi Rezervasyon Yap\nOda 305\nÖzel Banyo\nKlima\nÇay & Kahve\nDetaylar\nŞimdi Rezervasyon Yap\nKapadokya Deneyimleri\nVadileri keşfetmenin en güzel yolları\nConcierge ekibimiz, sizin için en güvenilir operatörlerle tüm aktiviteleri tek noktadan planlar.\nSıcak Hava Balonu\nDetaylar\nATV Safari\nDetaylar\nAt Turu\nDetaylar\nTüm Aktiviteler\nBlog & Rehber\nKapadokya'dan son yazılar\nKültür\n28 Ekim 2026\nGöreme Açık Hava Müzesi Rehberi: Hangi Kiliseler Görülmeli?\nElmalı'dan Karanlık Kilise'ye, kayaya oyulmuş Bizans kiliselerini gezmek için ne zaman gidilir, nelere dikkat edilir? Adım adım pratik bir müze rehberi.\nDevamını Oku\nDoğa\n21 Ekim 2026\nPeri Bacalarının Jeolojisi: Volkan, Tüf ve Erozyonun Hikâyesi\nVolkanik kül, yumuşak tüf ve sert bir şapka kaya: Kapadokya'nın simgesi peri bacalarının nasıl şekillendiğini ve en güzel örneklerini nerede göreceğinizi anlattık.\nDevamını Oku\nLezzet\n14 Ekim 2026\nKapadokya Mutfağı: Testi Kebabından Kömeye Yöresel Tatlar\nAvanos kilinden testilerde pişen kebaptan pekmeze batırılmış cevizli kömeye, Kapadokya sofrasında mutlaka tatmanız gereken yöresel lezzetler.\nDevamını Oku\nDoğrudan Rezervasyon Avantajı\nWeb sitemizden ayırtın, %10 indirim ve ücretsiz transfer kazanın.\nHemen Rezervasyon\nWhatsApp",
+   "captions": [
+    "Rustic Caves",
+    "Balon manzaralı cam teras – Rustic Caves",
+    "Rustic Caves taş kemerli oda",
+    "Sıcak Hava Balonu",
+    "Göreme Açık Hava Müzesi Rehberi: Hangi Kiliseler Görülmeli?",
+    "Peri Bacalarının Jeolojisi: Volkan, Tüf ve Erozyonun Hikâyesi",
+    "Kapadokya Mutfağı: Testi Kebabından Kömeye Yöresel Tatlar"
+   ]
+  },
+  {
+   "url": "https://rusticcaves.com/odalar",
+   "kind": "sub",
+   "label": "Odalar",
+   "title": "Odalar &amp; Süitler | Rustic Caves · Kapadokya",
+   "text": "Odalar & Süitler | Rustic Caves · Kapadokya\nOdalar & Süitler\nOda 101\nÖzel Banyo\nKlima\nÇay & Kahve\nDetaylar\nŞimdi Rezervasyon Yap\nOda 102\nÖzel Banyo\nKlima\nÇay & Kahve\nDetaylar\nŞimdi Rezervasyon Yap\nOda 103\nÖzel Banyo\nKlima\nÇay & Kahve\nDetaylar\nŞimdi Rezervasyon Yap\nOda 104\nÖzel Banyo\nKlima\nÇay & Kahve\nDetaylar\nŞimdi Rezervasyon Yap\nOda 105\nÖzel Banyo\nKlima\nÇay & Kahve\nDetaylar\nŞimdi Rezervasyon Yap\nOda 201\nÖzel Banyo\nKlima\nÇay & Kahve\nDetaylar\nŞimdi Rezervasyon Yap\nOda 202\nÖzel Banyo\nKlima\nÇay & Kahve\nDetaylar\nŞimdi Rezervasyon Yap\nOda 203\nÖzel Banyo\nKlima\nÇay & Kahve\nDetaylar\nŞimdi Rezervasyon Yap\nOda 204\nÖzel Banyo\nKlima\nÇay & Kahve\nDetaylar\nŞimdi Rezervasyon Yap\nOda 205\nÖzel Banyo\nKlima\nÇay & Kahve\nDetaylar\nŞimdi Rezervasyon Yap\nOda 301\nÖzel Banyo\nKlima\nÇay & Kahve\nDetaylar\nŞimdi Rezervasyon Yap\nOda 302\nÖzel Banyo\nKlima\nÇay & Kahve\nDetaylar\nŞimdi Rezervasyon Yap\nOda 303\nÖzel Banyo\nKlima\nÇay & Kahve\nDetaylar\nŞimdi Rezervasyon Yap\nOda 304\nÖzel Banyo\nKlima\nÇay & Kahve\nDetaylar\nŞimdi Rezervasyon Yap\nOda 305\nÖzel Banyo\nKlima\nÇay & Kahve\nDetaylar\nŞimdi Rezervasyon Yap",
+   "captions": [
+    "Rustic Caves"
+   ]
+  },
+  {
+   "url": "https://rusticcaves.com/hakkimizda",
+   "kind": "sub",
+   "label": "Hakkımızda",
+   "title": "Hakkımızda | Rustic Caves · Kapadokya",
+   "text": "Hakkımızda | Rustic Caves · Kapadokya\nHakkımızda\nRustic Caves\nGöreme'nin merkezinde, Özbek Sokak'ta yer alan Rustic Caves , Kapadokya'yı keşfe çıkanlar için sıcak ve samimi bir konaklama adresi.\nDoğal taş duvarların serinliğini modern konforla buluşturan 15 odamızın her birinde özel mermer banyo, klima, merkezi ısıtma ve televizyon bulunur. Sabahları açık büfe kahvaltımızı cam terasımızda, vadinin üzerinde yükselen balonlara karşı yapabilirsiniz.\nBalon uçuşundan vadi yürüyüşlerine, transferden günlük turlara kadar tüm planlarınızda yardımcı olmaktan memnuniyet duyarız.\nOdaları Keşfet\nRezervasyon Hattı +90 545 146 04 04",
+   "captions": [
+    "Rustic Caves",
+    "Rustic Caves kaya oyma oda"
+   ]
+  }
+ ],
+ "jsonLd": [
+  {
+   "@type": "Hotel",
+   "name": "Rustic Caves",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Isalı-Gaferli-Avcılar Mah. Ragıp Üner Cad., Özbek Sk. No:7",
+    "addressLocality": "Göreme",
+    "addressRegion": "Nevşehir",
+    "postalCode": "50180",
+    "addressCountry": "TR"
+   },
+   "telephone": "+90 545 146 04 04",
+   "checkinTime": "14:00",
+   "checkoutTime": "12:00",
+   "numberOfRooms": 15,
+   "url": "https://www.rusticaves.com/"
+  }
+ ],
+ "wikipedia": null,
+ "notes": [],
+ "reviewerQuestion": null,
+ "finalUrl": "https://rusticcaves.com/",
+ "httpStatus": 200,
+ "htmlLang": "tr"
+}
