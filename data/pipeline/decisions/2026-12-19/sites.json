@@ -1,0 +1,22 @@
+[
+  { "id": "osm:node/6796303276", "url": null, "title": null, "why": "Only booking and listing sites in the results; the Norlandia Care page was unverified." },
+  { "id": "osm:node/6796537663", "url": null, "title": null, "why": "Only tourism, listing and booking pages; the krakenesfyr.com address was cited in text but never appeared as a result." },
+  { "id": "osm:node/6813606295", "url": null, "title": null, "why": "Only Explore Telemark and booking listings; no operator-owned site in the results." },
+  { "id": "osm:node/6817570372", "url": null, "title": null, "why": "Only Wikipedia, encyclopedia and listing pages; the Stiftelsen Sula fyr site was not found." },
+  { "id": "osm:node/9810716484", "url": null, "title": null, "why": "Only ut.no, VisitNorway and FjordNorway listing pages in the results." },
+  { "id": "osm:node/9833704378", "url": null, "title": null, "why": "Only ut.no and VisitNorway listing pages in the results." },
+  { "id": "osm:node/9932413759", "url": null, "title": null, "why": "No results mention this name; only generic lighthouse and Kystverket pages." },
+  { "id": "osm:way/491596469", "url": null, "title": null, "why": "Only ut.no and generic Moss pages; no operator-owned site found." },
+  { "id": "osm:way/576862652", "url": null, "title": null, "why": "Only VisitNorway, Explore Telemark and ut.no listings; the Langesundsfjorden Kystlag site was named in text but its URL did not appear in the results." },
+  { "id": "osm:node/11638804639", "url": null, "title": null, "why": "Only third-party directory and booking listings; the operator's own site was not in the results." },
+  { "id": "osm:node/1279156060", "url": null, "title": null, "why": "No result names a Baumhaushotel in Pöttmes; the only nearby match is a different property in Jetzendorf." },
+  { "id": "osm:node/1298206726", "url": null, "title": null, "why": "The wipfelglueck.de domain was only cited in a bavaria.travel listing and never appeared as a result, so it is unverified." },
+  { "id": "osm:node/13913850624", "url": null, "title": null, "why": "The baumhauscamp.org address came only from a Komoot user tip, not from the operator's site." },
+  { "id": "osm:node/1459895115", "url": null, "title": null, "why": "No treehouse hotel in Görlitz appears in the results; only unrelated hotel listings." },
+  { "id": "osm:node/4031530458", "url": null, "title": null, "why": "Only booking and travel aggregator pages in the results." },
+  { "id": "osm:node/4995464821", "url": null, "title": null, "why": "The only Baumhaus result is in Berlin, and the Leipzig results are unrelated venues." },
+  { "id": "osm:node/8448840442", "url": null, "title": null, "why": "No result mentions a Mainbaumhaus; only the district site and an unrelated mountain hut." },
+  { "id": "osm:relation/5376584", "url": null, "title": null, "why": "Only a cycling directory and general DJH pages; no hostel-owned site found." },
+  { "id": "osm:way/1075267861", "url": null, "title": null, "why": "Only third-party listings; the Ostsee Baumhaushotel operator site was not in the results." },
+  { "id": "osm:way/1075267867", "url": null, "title": null, "why": "No unit named Loft 7 found; the operator site was not in the results." }
+]

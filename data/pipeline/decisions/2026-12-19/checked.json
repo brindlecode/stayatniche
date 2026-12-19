@@ -1,0 +1,205 @@
+[
+ {
+  "id": "osm:node/14353999501",
+  "is_lodging": true,
+  "operating_status": "open",
+  "category": "cave-hotels",
+  "also_fits": [],
+  "niche_scope": "whole_property",
+  "niche_unit_count": 15,
+  "niche_feature": "Guest rooms carved into rock (fairy-chimney tuff) in Göreme, Cappadocia",
+  "category_quote": "Asırlık kayalara oyulmuş mağara odalarımızda, her sabah yüzlerce balonun eşliğinde uyanın.",
+  "confidence": 0.95,
+  "red_flags": [],
+  "other_niche_type": null,
+  "official_name": "Rustic Caves",
+  "property_type": "hotel",
+  "address": "Isalı-Gaferli-Avcılar Mah. Ragıp Üner Cad., Özbek Sk. No:7, Göreme, Nevşehir 50180",
+  "room_count": {
+   "value": 15,
+   "quote": "Doğal taş duvarların serinliğini modern konforla buluşturan 15 odamızın her birinde özel mermer banyo"
+  },
+  "amenities": [
+   {
+    "text": "Air conditioning, TV and marble bathroom in rooms",
+    "quote": "Doğal taş duvarlı odalarımız klima, televizyon ve mermer banyoyla donatıldı."
+   }
+  ],
+  "highlights": [
+   {
+    "text": "Breakfast on a glass terrace overlooking the valley and hot air balloons",
+    "quote": "Sabahları açık büfe kahvaltımızı cam terasımızda, vadinin üzerinde yükselen balonlara karşı yapabilirsiniz."
+   }
+  ],
+  "season": null,
+  "check_in": "14:00",
+  "check_out": "12:00",
+  "access": null,
+  "audience": "unknown",
+  "best_for": [],
+  "reason": "The official site describes its rooms as carved into centuries-old rock in Göreme, a whole-property cave hotel with 15 rooms, so it is accepted.",
+  "evidenceAt": "2026-12-19T06:29:31.625Z",
+  "verdict": "accepted",
+  "dropped": []
+ },
+ {
+  "id": "osm:node/13728197769",
+  "is_lodging": true,
+  "operating_status": "open",
+  "category": "lighthouse-hotels",
+  "also_fits": [],
+  "niche_scope": "name_only",
+  "niche_unit_count": null,
+  "niche_feature": "Lighthouse appears only in the hotel name ('Côté Phare'); the site describes an ordinary beach hotel with standard rooms",
+  "category_quote": null,
+  "confidence": 0.3,
+  "red_flags": [
+   "theme_only"
+  ],
+  "other_niche_type": null,
+  "official_name": "Hôtel Côté Phare",
+  "property_type": "hotel",
+  "address": "407 Avenue de l'Océan - 40170 Saint-Julien-en-Born",
+  "room_count": {
+   "value": 6,
+   "quote": "Laissez vous séduire par le confort de notre Suite et nos 6 chambres"
+  },
+  "amenities": [
+   {
+    "text": "Private terrace, connected TV and Wi-Fi in each room",
+    "quote": "Chaque catégorie de chambre offre des prestations de qualité: une terrasse privative, un téléviseur connecté, accès internet Wi-Fi / LAN."
+   }
+  ],
+  "highlights": [
+   {
+    "text": "About 500 m from the ocean, in Contis",
+    "quote": "Idéalement situé à l'entrée de Contis à 500m de l'Océan"
+   }
+  ],
+  "season": null,
+  "check_in": null,
+  "check_out": null,
+  "access": null,
+  "audience": "unknown",
+  "best_for": [],
+  "reason": "The name refers to a lighthouse and the site mentions 'le Phare' only as part of the Contis landscape, but it describes an ordinary beach hotel with standard rooms, so there is no lighthouse niche and it is not accepted.",
+  "evidenceAt": "2026-12-19T06:29:31.756Z",
+  "verdict": "rejected",
+  "dropped": []
+ },
+ {
+  "id": "osm:way/484424985",
+  "is_lodging": true,
+  "operating_status": "unknown",
+  "category": "lighthouse-hotels",
+  "also_fits": [],
+  "niche_scope": "name_only",
+  "niche_unit_count": null,
+  "niche_feature": "Lighthouse appears only in the listing name 'Le Phare de Trescadec'; the page is a holiday-rental booking listing with no description of the building",
+  "category_quote": null,
+  "confidence": 0.2,
+  "red_flags": [
+   "listing_site",
+   "theme_only"
+  ],
+  "other_niche_type": null,
+  "official_name": "Le Phare de Trescadec - maeva Home",
+  "property_type": "apartment",
+  "address": null,
+  "room_count": null,
+  "amenities": [],
+  "highlights": [],
+  "season": null,
+  "check_in": null,
+  "check_out": null,
+  "access": null,
+  "audience": "unknown",
+  "best_for": [],
+  "reason": "The page is a third-party maeva rental listing whose only lighthouse reference is the property name, and no text describes a lighthouse stay, so it is name-only and not accepted.",
+  "evidenceAt": "2026-12-19T06:29:35.566Z",
+  "verdict": "rejected",
+  "dropped": []
+ },
+ {
+  "id": "osm:node/1870149463",
+  "is_lodging": true,
+  "operating_status": "unknown",
+  "category": null,
+  "also_fits": [],
+  "niche_scope": "unclear",
+  "niche_unit_count": null,
+  "niche_feature": null,
+  "category_quote": null,
+  "confidence": 0.1,
+  "red_flags": [
+   "chain_generic"
+  ],
+  "other_niche_type": null,
+  "official_name": "Inter-Hôtel du Phare",
+  "property_type": "hotel",
+  "address": null,
+  "room_count": null,
+  "amenities": [],
+  "highlights": [],
+  "season": null,
+  "check_in": null,
+  "check_out": null,
+  "access": null,
+  "audience": "unknown",
+  "best_for": [],
+  "reason": "The fetched pages are generic brand listing and history pages of The Originals, not a page about this property, so there is no evidence of a lighthouse or any niche; the treehouse mention belongs to a different hotel and was not used.",
+  "evidenceAt": "2026-12-19T06:29:33.686Z",
+  "verdict": "rejected",
+  "dropped": []
+ },
+ {
+  "id": "osm:way/829361463",
+  "is_lodging": true,
+  "operating_status": "open",
+  "category": null,
+  "also_fits": [],
+  "niche_scope": "unclear",
+  "niche_unit_count": null,
+  "niche_feature": null,
+  "category_quote": null,
+  "confidence": 0.9,
+  "red_flags": [
+   "chain_generic"
+  ],
+  "other_niche_type": null,
+  "official_name": "Sonesta ES Suites Atlanta Alpharetta Windward",
+  "property_type": "hotel",
+  "address": "5465 Windward Pkwy, Alpharetta, GA 30004",
+  "room_count": null,
+  "amenities": [
+   {
+    "text": "Free breakfast",
+    "quote": "Dining & Free Breakfast at Our Hotel Near Windward Parkway"
+   },
+   {
+    "text": "Paid parking at $6 per car per night",
+    "quote": "Parking – guaranteed. Park with ease at Sonesta ES Suites Atlanta Alpharetta Windward during your next visit. Fees are $6 per car/night."
+   },
+   {
+    "text": "Suites with fully equipped kitchens and free Wi-Fi",
+    "quote": "our Windward Parkway hotel offers spacious suites, with fully equipped kitchens and free Wi-Fi."
+   }
+  ],
+  "highlights": [
+   {
+    "text": "AAA 3 Diamond rated hotel",
+    "quote": "AAA 3 Diamond Hotel Inspected Clean"
+   }
+  ],
+  "season": null,
+  "check_in": "4:00 PM",
+  "check_out": "11:00 AM",
+  "access": null,
+  "audience": "unknown",
+  "best_for": [],
+  "reason": "This is an ordinary extended-stay suite hotel with no lighthouse, castle or other niche in its pages; the lighthouse queue guess is wrong (the only lighthouse mention is for a different Sonesta hotel), so it is not accepted.",
+  "evidenceAt": "2026-12-19T06:29:31.668Z",
+  "verdict": "rejected",
+  "dropped": []
+ }
+]

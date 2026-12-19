@@ -5105,7 +5105,7 @@
    "stars": "5"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-10",
   "region": null,
@@ -14540,7 +14540,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-nlthf2sdj"
+  "pid": "sn-nlthf2sdj",
+  "siteSearchAt": "2026-12-19",
+  "siteSearch": "none"
  },
  "osm:node/11640428469": {
   "id": "osm:node/11640428469",
@@ -28076,7 +28078,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-p5sr31xnj"
+  "pid": "sn-p5sr31xnj",
+  "siteSearchAt": "2026-12-19",
+  "siteSearch": "none"
  },
  "osm:node/1279496107": {
   "id": "osm:node/1279496107",
@@ -30158,7 +30162,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-cf7r8dhgt"
+  "pid": "sn-cf7r8dhgt",
+  "siteSearchAt": "2026-12-19",
+  "siteSearch": "none"
  },
  "osm:node/12983070932": {
   "id": "osm:node/12983070932",
@@ -41369,7 +41375,7 @@
    "stars": "3"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-09",
   "region": "Nouvelle-Aquitaine",
@@ -41378,13 +41384,24 @@
   "evidence": null,
   "checkedAt": "2026-09-29",
   "reasons": [
-   "no category evidence on official website"
+   "haiku: The name refers to a lighthouse and the site mentions 'le Phare' only as part of the Contis landscape, but it describes an ordinary beach hotel with standard rooms, so there is no lighthouse niche and it is not accepted."
   ],
   "pid": "sn-lwyf99ul1",
   "siteSearchAt": "2026-12-18",
   "websiteSource": "search",
   "siteSearch": "found",
-  "lastEvidence": "2026-12-19"
+  "lastEvidence": "2026-12-19",
+  "haiku": {
+   "verdict": "rejected",
+   "category": "lighthouse-hotels",
+   "scope": "name_only",
+   "confidence": 0.3,
+   "feature": "Lighthouse appears only in the hotel name ('Côté Phare'); the site describes an ordinary beach hotel with standard rooms",
+   "reason": "The name refers to a lighthouse and the site mentions 'le Phare' only as part of the Contis landscape, but it describes an ordinary beach hotel with standard rooms, so there is no lighthouse niche and it is not accepted.",
+   "file": "data/pipeline/decisions/2026-12-19/checked.json",
+   "decidedAt": "2026-12-19",
+   "evidenceAt": "2026-12-19T06:29:31.756Z"
+  }
  },
  "osm:node/13728811557": {
   "id": "osm:node/13728811557",
@@ -43020,7 +43037,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-gtge5ojh2"
+  "pid": "sn-gtge5ojh2",
+  "siteSearchAt": "2026-12-19",
+  "siteSearch": "none"
  },
  "osm:node/13915521940": {
   "id": "osm:node/13915521940",
@@ -50096,7 +50115,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "classified",
   "firstSeen": "2026-11-19",
   "lastSeen": "2026-12-10",
   "region": null,
@@ -50115,7 +50134,25 @@
   "lastEvidence": "2026-12-19",
   "noEvidence": 1,
   "noEvidenceAt": "2026-11-19T08:54:28.438Z",
-  "noEvidenceWhy": "website fetch failed: 0 fetch failed"
+  "noEvidenceWhy": "website fetch failed: 0 fetch failed",
+  "haiku": {
+   "verdict": "accepted",
+   "category": "cave-hotels",
+   "scope": "whole_property",
+   "confidence": 0.95,
+   "feature": "Guest rooms carved into rock (fairy-chimney tuff) in Göreme, Cappadocia",
+   "reason": "The official site describes its rooms as carved into centuries-old rock in Göreme, a whole-property cave hotel with 15 rooms, so it is accepted.",
+   "file": "data/pipeline/decisions/2026-12-19/checked.json",
+   "decidedAt": "2026-12-19",
+   "evidenceAt": "2026-12-19T06:29:31.625Z"
+  },
+  "prescreen": {
+   "action": "keep",
+   "rule": "pass",
+   "at": "2026-12-19T10:15:55.929Z",
+   "file": "data/pipeline/decisions/2026-12-19/checked.json",
+   "evidenceAt": "2026-12-19T06:29:31.625Z"
+  }
  },
  "osm:node/14356644797": {
   "id": "osm:node/14356644797",
@@ -51879,7 +51916,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-jc74e0prg"
+  "pid": "sn-jc74e0prg",
+  "siteSearchAt": "2026-12-19",
+  "siteSearch": "none"
  },
  "osm:node/1460048844": {
   "id": "osm:node/1460048844",
@@ -58283,7 +58322,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-09",
   "region": "Nouvelle-Aquitaine",
@@ -58292,13 +58331,24 @@
   "evidence": null,
   "checkedAt": "2026-09-29",
   "reasons": [
-   "no category evidence on official website"
+   "haiku: The fetched pages are generic brand listing and history pages of The Originals, not a page about this property, so there is no evidence of a lighthouse or any niche; the treehouse mention belongs to a different hotel and was not used."
   ],
   "pid": "sn-sgc6b6xkq",
   "siteSearchAt": "2026-12-18",
   "websiteSource": "search",
   "siteSearch": "found",
-  "lastEvidence": "2026-12-19"
+  "lastEvidence": "2026-12-19",
+  "haiku": {
+   "verdict": "rejected",
+   "category": null,
+   "scope": "unclear",
+   "confidence": 0.1,
+   "feature": null,
+   "reason": "The fetched pages are generic brand listing and history pages of The Originals, not a page about this property, so there is no evidence of a lighthouse or any niche; the treehouse mention belongs to a different hotel and was not used.",
+   "file": "data/pipeline/decisions/2026-12-19/checked.json",
+   "decidedAt": "2026-12-19",
+   "evidenceAt": "2026-12-19T06:29:33.686Z"
+  }
  },
  "osm:node/1871317012": {
   "id": "osm:node/1871317012",
@@ -93192,7 +93242,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-jlolbeomj"
+  "pid": "sn-jlolbeomj",
+  "siteSearchAt": "2026-12-19",
+  "siteSearch": "none"
  },
  "osm:node/4031611090": {
   "id": "osm:node/4031611090",
@@ -113952,7 +114004,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-h6comulsz"
+  "pid": "sn-h6comulsz",
+  "siteSearchAt": "2026-12-19",
+  "siteSearch": "none"
  },
  "osm:node/5000979921": {
   "id": "osm:node/5000979921",
@@ -141718,7 +141772,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ozmnevrvz"
+  "pid": "sn-ozmnevrvz",
+  "siteSearchAt": "2026-12-19",
+  "siteSearch": "none"
  },
  "osm:node/6796537663": {
   "id": "osm:node/6796537663",
@@ -141747,7 +141803,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-hws4lvgar"
+  "pid": "sn-hws4lvgar",
+  "siteSearchAt": "2026-12-19",
+  "siteSearch": "none"
  },
  "osm:node/6800049056": {
   "id": "osm:node/6800049056",
@@ -141904,7 +141962,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-oepznhkxn"
+  "pid": "sn-oepznhkxn",
+  "siteSearchAt": "2026-12-19",
+  "siteSearch": "none"
  },
  "osm:node/6813879986": {
   "id": "osm:node/6813879986",
@@ -141962,7 +142022,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-501h85ihh"
+  "pid": "sn-501h85ihh",
+  "siteSearchAt": "2026-12-19",
+  "siteSearch": "none"
  },
  "osm:node/6820466586": {
   "id": "osm:node/6820466586",
@@ -155700,7 +155762,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-izlqii9sn"
+  "pid": "sn-izlqii9sn",
+  "siteSearchAt": "2026-12-19",
+  "siteSearch": "none"
  },
  "osm:node/8453966218": {
   "id": "osm:node/8453966218",
@@ -160781,7 +160845,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-10",
   "region": "Kilifi County",
@@ -168025,7 +168089,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-wtpda6psu"
+  "pid": "sn-wtpda6psu",
+  "siteSearchAt": "2026-12-19",
+  "siteSearch": "none"
  },
  "osm:node/9812156568": {
   "id": "osm:node/9812156568",
@@ -168274,7 +168340,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-gylrr1oze"
+  "pid": "sn-gylrr1oze",
+  "siteSearchAt": "2026-12-19",
+  "siteSearch": "none"
  },
  "osm:node/983772280": {
   "id": "osm:node/983772280",
@@ -169756,7 +169824,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-e2oacisto"
+  "pid": "sn-e2oacisto",
+  "siteSearchAt": "2026-12-19",
+  "siteSearch": "none"
  },
  "osm:node/993458016": {
   "id": "osm:node/993458016",
@@ -173998,7 +174068,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-n25jcqvob"
+  "pid": "sn-n25jcqvob",
+  "siteSearchAt": "2026-12-19",
+  "siteSearch": "none"
  },
  "osm:relation/5407730": {
   "id": "osm:relation/5407730",
@@ -179795,7 +179867,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-9d5toxlum"
+  "pid": "sn-9d5toxlum",
+  "siteSearchAt": "2026-12-19",
+  "siteSearch": "none"
  },
  "osm:way/1075267867": {
   "id": "osm:way/1075267867",
@@ -179824,7 +179898,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-h10j3ayfk"
+  "pid": "sn-h10j3ayfk",
+  "siteSearchAt": "2026-12-19",
+  "siteSearch": "none"
  },
  "osm:way/1075267869": {
   "id": "osm:way/1075267869",
@@ -256926,7 +257002,7 @@
    "tourism": "apartment"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-09",
   "region": "Brittany",
@@ -256935,13 +257011,24 @@
   "evidence": null,
   "checkedAt": "2026-10-10",
   "reasons": [
-   "no category evidence on official website"
+   "haiku: The page is a third-party maeva rental listing whose only lighthouse reference is the property name, and no text describes a lighthouse stay, so it is name-only and not accepted."
   ],
   "pid": "sn-avfyaddi8",
   "siteSearchAt": "2026-12-18",
   "websiteSource": "search",
   "siteSearch": "found",
-  "lastEvidence": "2026-12-19"
+  "lastEvidence": "2026-12-19",
+  "haiku": {
+   "verdict": "rejected",
+   "category": "lighthouse-hotels",
+   "scope": "name_only",
+   "confidence": 0.2,
+   "feature": "Lighthouse appears only in the listing name 'Le Phare de Trescadec'; the page is a holiday-rental booking listing with no description of the building",
+   "reason": "The page is a third-party maeva rental listing whose only lighthouse reference is the property name, and no text describes a lighthouse stay, so it is name-only and not accepted.",
+   "file": "data/pipeline/decisions/2026-12-19/checked.json",
+   "decidedAt": "2026-12-19",
+   "evidenceAt": "2026-12-19T06:29:35.566Z"
+  }
  },
  "osm:way/484607196": {
   "id": "osm:way/484607196",
@@ -257612,7 +257699,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-8rj7l8qzu"
+  "pid": "sn-8rj7l8qzu",
+  "siteSearchAt": "2026-12-19",
+  "siteSearch": "none"
  },
  "osm:way/491606109": {
   "id": "osm:way/491606109",
@@ -265226,7 +265315,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-4diazup6n"
+  "pid": "sn-4diazup6n",
+  "siteSearchAt": "2026-12-19",
+  "siteSearch": "none"
  },
  "osm:way/577316890": {
   "id": "osm:way/577316890",
@@ -280773,7 +280864,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-09",
   "region": "Georgia",
@@ -280782,13 +280873,24 @@
   "evidence": null,
   "checkedAt": "2026-10-10",
   "reasons": [
-   "no category evidence on official website"
+   "haiku: This is an ordinary extended-stay suite hotel with no lighthouse, castle or other niche in its pages; the lighthouse queue guess is wrong (the only lighthouse mention is for a different Sonesta hotel), so it is not accepted."
   ],
   "pid": "sn-ffhuf3xu0",
   "siteSearchAt": "2026-12-18",
   "websiteSource": "search",
   "siteSearch": "found",
-  "lastEvidence": "2026-12-19"
+  "lastEvidence": "2026-12-19",
+  "haiku": {
+   "verdict": "rejected",
+   "category": null,
+   "scope": "unclear",
+   "confidence": 0.9,
+   "feature": null,
+   "reason": "This is an ordinary extended-stay suite hotel with no lighthouse, castle or other niche in its pages; the lighthouse queue guess is wrong (the only lighthouse mention is for a different Sonesta hotel), so it is not accepted.",
+   "file": "data/pipeline/decisions/2026-12-19/checked.json",
+   "decidedAt": "2026-12-19",
+   "evidenceAt": "2026-12-19T06:29:31.668Z"
+  }
  },
  "osm:way/829363344": {
   "id": "osm:way/829363344",
