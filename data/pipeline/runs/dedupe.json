@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T06:33:41.563Z",
+ "at": "2026-12-20T10:14:28.661Z",
  "ok": true,
  "properties": 8572,
  "groupsWithSeveralRecords": 402,
@@ -12,5 +12,5 @@
  "ofCandidate": 0,
  "byReason": {},
  "alreadyHasPage": 0,
- "possibleInReviewQueue": 10
+ "possibleInReviewQueue": 9
 }

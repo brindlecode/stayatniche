@@ -1,0 +1,22 @@
+[
+  { "id": "osm:way/1075267870", "url": null, "title": null, "why": "Only listing sites in the results; the hotel's own domain was not shown and no unit page named Loft 2." },
+  { "id": "osm:way/1075267871", "url": null, "title": null, "why": "Only listing sites in the results; no official site or unit page named Loft 3." },
+  { "id": "osm:way/1075267872", "url": null, "title": null, "why": "Only listing sites in the results; no official site or unit page named Loft 4." },
+  { "id": "osm:way/1075267873", "url": null, "title": null, "why": "Only listing sites in the results; no official site or unit page named Loft 5." },
+  { "id": "osm:way/1075267874", "url": null, "title": null, "why": "Only listing sites in the results; no official site or unit page named Loft 6." },
+  { "id": "osm:way/114087370", "url": null, "title": null, "why": "No matching property or official site found for this Oder-Spree treehouse." },
+  { "id": "osm:way/1340232965", "url": null, "title": null, "why": "Only listing sites in the results; no official site or unit page named Lodge 11." },
+  { "id": "osm:way/1340232966", "url": null, "title": null, "why": "Only listing sites in the results; no official site or unit page named Lodge 10." },
+  { "id": "osm:way/1340232967", "url": null, "title": null, "why": "Only listing sites in the results; no official site or unit page named Lodge 9." },
+  { "id": "osm:way/1340232968", "url": null, "title": null, "why": "Only listing sites in the results; no official site or unit page named Lodge 8." },
+  { "id": "osm:way/1340232969", "url": null, "title": null, "why": "Only listing sites in the results; no official site or unit page named Lodge 13." },
+  { "id": "osm:way/1340232970", "url": null, "title": null, "why": "Only listing sites in the results; no official site or unit page named Lodge 12." },
+  { "id": "osm:way/46999233", "url": null, "title": null, "why": "Operator brochure on spacamping.de does not clearly name the Dörfle treehouses, so not accepted." },
+  { "id": "osm:node/10723640156", "url": null, "title": null, "why": "Only vacation rental listing sites in the results." },
+  { "id": "osm:node/11424106625", "url": null, "title": null, "why": "Only a campground aggregator listing in the results." },
+  { "id": "osm:node/11508438594", "url": null, "title": null, "why": "Stony Woods official site (stonywoods.com) was never returned by the search; only county and rental listings." },
+  { "id": "osm:node/11508438596", "url": null, "title": null, "why": "Stony Woods official site was never returned by the search; only rental listings for the Maple treehouse." },
+  { "id": "osm:node/12825814595", "url": null, "title": null, "why": "Only an information page and a campground listing, no official site for this property." },
+  { "id": "osm:node/13888877341", "url": null, "title": null, "why": "Only a county page and an unrelated music park's Wikipedia entry; no official site for this treehouse." },
+  { "id": "osm:node/13963609330", "url": null, "title": null, "why": "Operator page (kalahariresorts.com Adventure Collection) was only mentioned in text, not returned as a result, and does not name this property." }
+]
