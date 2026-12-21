@@ -5105,7 +5105,7 @@
    "stars": "5"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-10",
   "region": null,
@@ -62205,7 +62205,7 @@
   ],
   "lat": 41.5235648,
   "lng": -70.6623196,
-  "website": null,
+  "website": "https://www.newenglandinnsandresorts.com/inns-resorts/massachusetts/falmouth/treehouse-lodge",
   "wikidata": null,
   "country": "United States",
   "city": "Falmouth",
@@ -62224,7 +62224,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-l5hr4zkhe"
+  "pid": "sn-l5hr4zkhe",
+  "siteSearchAt": "2026-12-21",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/2188778782": {
   "id": "osm:node/2188778782",
@@ -68554,7 +68557,7 @@
   ],
   "lat": 45.0330931,
   "lng": -84.5891384,
-  "website": null,
+  "website": "https://treetops.com",
   "wikidata": null,
   "country": "United States",
   "city": "Gaylord",
@@ -68573,7 +68576,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-doff7a3y2"
+  "pid": "sn-doff7a3y2",
+  "siteSearchAt": "2026-12-21",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/2630320744": {
   "id": "osm:node/2630320744",
@@ -71433,7 +71439,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-nk98g2toe"
+  "pid": "sn-nk98g2toe",
+  "siteSearchAt": "2026-12-21",
+  "siteSearch": "none"
  },
  "osm:node/2830896943": {
   "id": "osm:node/2830896943",
@@ -105684,7 +105692,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-0ibm2hl0x"
+  "pid": "sn-0ibm2hl0x",
+  "siteSearchAt": "2026-12-21",
+  "siteSearch": "none"
  },
  "osm:node/458797306": {
   "id": "osm:node/458797306",
@@ -110495,7 +110505,7 @@
    "tourism": "chalet"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-09",
   "region": null,
@@ -110511,13 +110521,24 @@
   },
   "checkedAt": "2026-09-29",
   "reasons": [
-   "no category evidence on official website"
+   "haiku: Rejected: the only website linked (found via map, not search) is a Swedish construction and renovation blog with no mention of this property, so there is no evidence it is lodging or of any niche feature; the OSM tag tourism=chalet and the name alone do not support lighthouse-hotels, so category is null with needs_review-level confidence."
   ],
   "lastEvidence": "2026-12-21",
   "noEvidence": 2,
   "noEvidenceAt": "2026-11-21T08:25:11.326Z",
   "pid": "sn-yuz0lhrpe",
-  "noEvidenceWhy": "website fetch failed: 404"
+  "noEvidenceWhy": "website fetch failed: 404",
+  "haiku": {
+   "verdict": "rejected",
+   "category": null,
+   "scope": "unclear",
+   "confidence": 0.1,
+   "feature": null,
+   "reason": "Rejected: the only website linked (found via map, not search) is a Swedish construction and renovation blog with no mention of this property, so there is no evidence it is lodging or of any niche feature; the OSM tag tourism=chalet and the name alone do not support lighthouse-hotels, so category is null with needs_review-level confidence.",
+   "file": "data/pipeline/decisions/2026-12-21/checked.json",
+   "decidedAt": "2026-12-21",
+   "evidenceAt": "2026-12-21T07:25:32.562Z"
+  }
  },
  "osm:node/4827956221": {
   "id": "osm:node/4827956221",
@@ -135183,7 +135204,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ngiriax3h"
+  "pid": "sn-ngiriax3h",
+  "siteSearchAt": "2026-12-21",
+  "siteSearch": "none"
  },
  "osm:node/6300010685": {
   "id": "osm:node/6300010685",
@@ -153511,7 +153534,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-pfd3t4yu7"
+  "pid": "sn-pfd3t4yu7",
+  "siteSearchAt": "2026-12-21",
+  "siteSearch": "none"
  },
  "osm:node/8174309176": {
   "id": "osm:node/8174309176",
@@ -160917,7 +160942,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-10",
   "region": "Kilifi County",
@@ -170874,7 +170899,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-auhw5vupy"
+  "pid": "sn-auhw5vupy",
+  "siteSearchAt": "2026-12-21",
+  "siteSearch": "none"
  },
  "osm:relation/11215750": {
   "id": "osm:relation/11215750",
@@ -176467,7 +176494,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-3narefy71"
+  "pid": "sn-3narefy71",
+  "siteSearchAt": "2026-12-21",
+  "siteSearch": "none"
  },
  "osm:way/101938801": {
   "id": "osm:way/101938801",
@@ -207128,7 +207157,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-1ouby4yzn"
+  "pid": "sn-1ouby4yzn",
+  "siteSearchAt": "2026-12-21",
+  "siteSearch": "none"
  },
  "osm:way/153263627": {
   "id": "osm:way/153263627",
@@ -207274,7 +207305,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-h1p449a9x"
+  "pid": "sn-h1p449a9x",
+  "siteSearchAt": "2026-12-21",
+  "siteSearch": "none"
  },
  "osm:way/1535977894": {
   "id": "osm:way/1535977894",
@@ -207596,7 +207629,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-7vvmu2yyv"
+  "pid": "sn-7vvmu2yyv",
+  "siteSearchAt": "2026-12-21",
+  "siteSearch": "none"
  },
  "osm:way/1541351123": {
   "id": "osm:way/1541351123",
@@ -218347,7 +218382,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-7o4138dhn"
+  "pid": "sn-7o4138dhn",
+  "siteSearchAt": "2026-12-21",
+  "siteSearch": "none"
  },
  "osm:way/216528615": {
   "id": "osm:way/216528615",
@@ -236961,7 +236998,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ng4eazxnn"
+  "pid": "sn-ng4eazxnn",
+  "siteSearchAt": "2026-12-21",
+  "siteSearch": "none"
  },
  "osm:way/321980411": {
   "id": "osm:way/321980411",
@@ -239206,7 +239245,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-17vvtbsjv"
+  "pid": "sn-17vvtbsjv",
+  "siteSearchAt": "2026-12-21",
+  "siteSearch": "none"
  },
  "osm:way/335831099": {
   "id": "osm:way/335831099",
@@ -255444,7 +255485,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-yq3tjx7cm"
+  "pid": "sn-yq3tjx7cm",
+  "siteSearchAt": "2026-12-21",
+  "siteSearch": "none"
  },
  "osm:way/467203528": {
   "id": "osm:way/467203528",
@@ -265907,7 +265950,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-anfocaiwr"
+  "pid": "sn-anfocaiwr",
+  "siteSearchAt": "2026-12-21",
+  "siteSearch": "none"
  },
  "osm:way/582775665": {
   "id": "osm:way/582775665",
@@ -268311,7 +268356,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-jypfrqmjc"
+  "pid": "sn-jypfrqmjc",
+  "siteSearchAt": "2026-12-21",
+  "siteSearch": "none"
  },
  "osm:way/62130157": {
   "id": "osm:way/62130157",
@@ -272586,7 +272633,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-jr82xbdui"
+  "pid": "sn-jr82xbdui",
+  "siteSearchAt": "2026-12-21",
+  "siteSearch": "none"
  },
  "osm:way/69118079": {
   "id": "osm:way/69118079",
@@ -286557,7 +286606,7 @@
   ],
   "lat": 45.0355455,
   "lng": -84.5915553,
-  "website": null,
+  "website": "https://treetops.com",
   "wikidata": null,
   "country": "United States",
   "city": "Gaylord",
@@ -286576,7 +286625,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-d3z67ps3b"
+  "pid": "sn-d3z67ps3b",
+  "siteSearchAt": "2026-12-21",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:way/934228865": {
   "id": "osm:way/934228865",
@@ -288245,7 +288297,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-85ckw7a9u"
+  "pid": "sn-85ckw7a9u",
+  "siteSearchAt": "2026-12-21",
+  "siteSearch": "none"
  },
  "osm:way/959931338": {
   "id": "osm:way/959931338",

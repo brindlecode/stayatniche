@@ -55,6 +55,13 @@
   "evidence": "Two searches returned only 'HT Houseboats' in Mielno (https://www.expedia.com/Mielno-Hotels-HT-Houseboats.h12776929.Hotel-Information, Pontonierow 20); no 'Grand HT' listing.",
   "notes": "Operator runs multiple houseboat products; Grand HT is a sub-product per its website, so the generic HT Houseboats listing may not be this exact unit."
  },
+ "osm:node/13033435801": {
+  "status": "not_found",
+  "method": "web-search-title-location",
+  "verifiedAt": "2026-12-21",
+  "evidence": null,
+  "notes": "No Okapuka safari lodge hotel page in results. Results were Okahandja and Windhoek area listings only."
+ },
  "osm:node/13078206621": {
   "status": "confirmed",
   "method": "web-search-title-location",
@@ -119,6 +126,13 @@
   "evidence": "Top result title is exact name; snippet: located in Sabi Sands Game Reserve (Bushbuckridge, Mpumalanga).",
   "notes": "Expedia files it under Kruger National Park."
  },
+ "osm:node/14353999501": {
+  "status": "not_found",
+  "method": "web-search-title-location",
+  "verifiedAt": "2026-12-21",
+  "evidence": null,
+  "notes": "No Rustic Caves Hotel page in results. Results were other Nevsehir/Goreme cave hotels (Kelebek, Turquaz, Ottoman Cave Suites, etc.), none with this name."
+ },
  "osm:node/1652779447": {
   "status": "confirmed",
   "method": "web-search-title-location",
@@ -167,6 +181,13 @@
   "verifiedAt": "2026-12-03",
   "evidence": "Title: \"Elewana Lewa Safari Camp (Tentalow) Reviews, Deals & Photos 2026 - Expedia.com\"",
   "notes": "Same property, but Expedia names it \"Elewana Lewa Safari Camp (Tentalow)\". Kisima ward is not mentioned. A non-www variant https://expedia.com/Nanyuki-Hotels-Lewa-Safari-Camp.h17531088.Hotel-Information was also returned; it does not match the required www form."
+ },
+ "osm:node/2760671732": {
+  "status": "not_found",
+  "method": "web-search-title-location",
+  "verifiedAt": "2026-12-21",
+  "evidence": null,
+  "notes": "No Chobe Game Lodge hotel page in results. Only near-miss: https://expedia.com/Chobe-National-Park-Hotels-Chobe-Game-Lodge.h20113922.Hotel-Information (titled 'TOP 10 Hotels in Chobe National Park (from $30) - COMPETITIVE PRICES'). It is a list page and lacks the www. host, so it was not accepted."
  },
  "osm:node/3327094677": {
   "status": "not_found",
@@ -279,6 +300,13 @@
   "expediaTitle": "Rhino Post Safari Lodge, Bushbuckridge - Reviews & Photos 2026 - Expedia",
   "evidence": "Title names Rhino Post Safari Lodge, Bushbuckridge exactly; snippet places it in Kruger National Park, Mpumalanga.",
   "notes": "Same h2993993 also appears under an older Mpumalanga-Limpopo slug."
+ },
+ "osm:node/5167739461": {
+  "status": "unconfirmed",
+  "method": "web-search-title-location",
+  "verifiedAt": "2026-12-21",
+  "evidence": "Elewana Loisaba Tented Camp (Tentalow) Reviews, Deals & Photos 2026 - Expedia.com",
+  "notes": "Name is close but not exact (title adds 'Elewana'). Town mismatch: todo says 'Laikipia North', the URL city is Nanyuki, and the title does not name Laikipia North. Search summary places it in Laikipia County. A second copy of the same listing exists at https://expedia.com/Nanyuki-Hotels-Loisaba-Tented-Camp.h17531313.Hotel-Information (no www. host), not used."
  },
  "osm:node/5437345744": {
   "status": "confirmed",
@@ -474,6 +502,13 @@
   "evidence": "Title: \"Lower Dover - Hostel: 2019 Room Prices $59, Deals & Reviews\"",
   "notes": "Expedia name is \"Lower Dover - Hostel\", not \"Lower Dover Field Station and Jungle Lodge\". No field station found. Summary also mentions \"Lower Dover Jungle Lodge & Maya Ruins\", but no URL was returned for it."
  },
+ "osm:way/345147545": {
+  "status": "not_found",
+  "method": "web-search-title-location",
+  "verifiedAt": "2026-12-21",
+  "evidence": null,
+  "notes": "No Big Bay Point Lighthouse page in results. Nearest hit 'Amazing Waterfront, Cottage at Big Bay Point' is in Innisfil and is a different property. No result confirms Powell Township."
+ },
  "osm:way/373635511": {
   "status": "confirmed",
   "method": "web-search-title-location",
@@ -487,6 +522,13 @@
   "method": "web-search-title-location",
   "verifiedAt": "2026-11-17",
   "evidence": "Searches 'The Boatel Gent Belgium' and 'Boatel Ghent hotel' returned only Ghent boat tours and other hotels (B&B Hotel Gent Centrum, Ghent River Hotel, NH, Marriott); no Boatel page."
+ },
+ "osm:way/420034761": {
+  "status": "not_found",
+  "method": "web-search-title-location",
+  "verifiedAt": "2026-12-21",
+  "evidence": null,
+  "notes": "No Heceta Lighthouse B&B hotel page in results. 'Heceta Head Lighthouse Tours' (Vacation-Attraction, Florence) is an attraction, not the property. A listing with the Florence, OR address and a 10.0 rating appeared but its URL was not identifiable, so it was not used."
  },
  "osm:way/531963626": {
   "status": "confirmed",
@@ -548,6 +590,13 @@
   "verifiedAt": "2026-12-03",
   "evidence": "no matching result",
   "notes": "Snippet mentions Good Hotel London on an East London listing page, but no property URL was returned."
+ },
+ "wd:Q142469625": {
+  "status": "not_found",
+  "method": "web-search-title-location",
+  "verifiedAt": "2026-12-21",
+  "evidence": null,
+  "notes": "No Lion Camp page in results. All results were Muchinga Province towns and caves. The search summary's claim that Lion Camp is in South Luangwa was unverified background, not a search result, and was not used."
  },
  "wd:Q5175741": {
   "status": "unconfirmed",

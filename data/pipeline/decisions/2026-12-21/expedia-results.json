@@ -1,0 +1,59 @@
+[
+  {
+    "id": "osm:node/2760671732",
+    "status": "not_found",
+    "expediaTitle": null,
+    "method": "websearch",
+    "evidence": null,
+    "notes": "No Chobe Game Lodge hotel page in results. Only near-miss: https://expedia.com/Chobe-National-Park-Hotels-Chobe-Game-Lodge.h20113922.Hotel-Information (titled 'TOP 10 Hotels in Chobe National Park (from $30) - COMPETITIVE PRICES'). It is a list page and lacks the www. host, so it was not accepted."
+  },
+  {
+    "id": "osm:node/5167739461",
+    "status": "unconfirmed",
+    "url": "https://www.expedia.com/Nanyuki-Hotels-Elewana-Loisaba-Tented-Camp.h17531313.Hotel-Information",
+    "expediaTitle": "Elewana Loisaba Tented Camp (Tentalow) Reviews, Deals & Photos 2026 - Expedia.com",
+    "method": "websearch",
+    "evidence": "Elewana Loisaba Tented Camp (Tentalow) Reviews, Deals & Photos 2026 - Expedia.com",
+    "notes": "Name is close but not exact (title adds 'Elewana'). Town mismatch: todo says 'Laikipia North', the URL city is Nanyuki, and the title does not name Laikipia North. Search summary places it in Laikipia County. A second copy of the same listing exists at https://expedia.com/Nanyuki-Hotels-Loisaba-Tented-Camp.h17531313.Hotel-Information (no www. host), not used."
+  },
+  {
+    "id": "osm:way/420034761",
+    "status": "not_found",
+    "expediaTitle": null,
+    "method": "websearch",
+    "evidence": null,
+    "notes": "No Heceta Lighthouse B&B hotel page in results. 'Heceta Head Lighthouse Tours' (Vacation-Attraction, Florence) is an attraction, not the property. A listing with the Florence, OR address and a 10.0 rating appeared but its URL was not identifiable, so it was not used."
+  },
+  {
+    "id": "wd:Q142469625",
+    "status": "not_found",
+    "expediaTitle": null,
+    "method": "websearch",
+    "evidence": null,
+    "notes": "No Lion Camp page in results. All results were Muchinga Province towns and caves. The search summary's claim that Lion Camp is in South Luangwa was unverified background, not a search result, and was not used."
+  },
+  {
+    "id": "osm:node/13033435801",
+    "status": "not_found",
+    "expediaTitle": null,
+    "method": "websearch",
+    "evidence": null,
+    "notes": "No Okapuka safari lodge hotel page in results. Results were Okahandja and Windhoek area listings only."
+  },
+  {
+    "id": "osm:way/345147545",
+    "status": "not_found",
+    "expediaTitle": null,
+    "method": "websearch",
+    "evidence": null,
+    "notes": "No Big Bay Point Lighthouse page in results. Nearest hit 'Amazing Waterfront, Cottage at Big Bay Point' is in Innisfil and is a different property. No result confirms Powell Township."
+  },
+  {
+    "id": "osm:node/14353999501",
+    "status": "not_found",
+    "expediaTitle": null,
+    "method": "websearch",
+    "evidence": null,
+    "notes": "No Rustic Caves Hotel page in results. Results were other Nevsehir/Goreme cave hotels (Kelebek, Turquaz, Ottoman Cave Suites, etc.), none with this name."
+  }
+]

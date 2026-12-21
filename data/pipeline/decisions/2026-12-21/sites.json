@@ -1,0 +1,22 @@
+[
+  { "id": "osm:node/2182948288", "url": "https://www.newenglandinnsandresorts.com/inns-resorts/massachusetts/falmouth/treehouse-lodge", "title": "treehouse lodge", "why": "Property page on the New England Inns and Resorts operator site, named for this lodge in Falmouth, MA; not the lodge's own domain, so moderate confidence." },
+  { "id": "osm:node/2626028715", "url": "https://treetops.com", "title": "Your Up North Ski Weekend Starts Here", "why": "Resort's own domain treetops.com, which names Treetops in Gaylord, MI, where The Lodge is the check-in building." },
+  { "id": "osm:node/4585685396", "url": null, "title": null, "why": "No official site found; results were county government sites only." },
+  { "id": "osm:node/6299752209", "url": null, "title": null, "why": "No official site found; the town site does not list this property." },
+  { "id": "osm:relation/1116454", "url": null, "title": null, "why": "Only the parent Disney Saratoga Springs Resort page surfaced, which does not name the Treehouse Villas." },
+  { "id": "osm:way/1018726061", "url": null, "title": null, "why": "Only tourism directory and booking listings in the results." },
+  { "id": "osm:way/1532474967", "url": null, "title": null, "why": "Only unrelated private rentals and a builder's site; no official site for this property." },
+  { "id": "osm:way/1535875937", "url": null, "title": null, "why": "No relevant official site found; results were unrelated treehouse companies." },
+  { "id": "osm:way/1540893186", "url": null, "title": null, "why": "No official site for a Team Treehouse found in the Burning Man results." },
+  { "id": "osm:way/215935959", "url": null, "title": null, "why": "Only third-party listings; no official site found." },
+  { "id": "osm:way/321582543", "url": null, "title": null, "why": "Only county pages and unrelated results; no property site found." },
+  { "id": "osm:way/335284257", "url": null, "title": null, "why": "Results were for Quebec treetop attractions, not a property in Granby, US." },
+  { "id": "osm:way/467203352", "url": null, "title": null, "why": "Only airbnb and directory listings; no official site found." },
+  { "id": "osm:way/582556405", "url": null, "title": null, "why": "Only Expedia and Vrbo listings; no official site found." },
+  { "id": "osm:way/620647911", "url": null, "title": null, "why": "Tribler Cottage surfaced but is not named Treetops; no match." },
+  { "id": "osm:way/691115006", "url": null, "title": null, "why": "Only directory and Airbnb listings; no standalone official domain found." },
+  { "id": "osm:way/934152253", "url": "https://treetops.com", "title": "Your Up North Ski Weekend Starts Here", "why": "Resort's own domain treetops.com, which names Treetops in Gaylord, MI." },
+  { "id": "osm:way/959469705", "url": null, "title": null, "why": "Only Airbnb, Expedia and Hipcamp listings; official URL not in results." },
+  { "id": "osm:node/2828866620", "url": null, "title": null, "why": "Only GreenGo and press listings; no official domain found." },
+  { "id": "osm:node/8168538474", "url": null, "title": null, "why": "Only a natural shelter listing; no official site for a treehouse rental." }
+]

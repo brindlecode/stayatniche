@@ -1,8 +1,8 @@
 {
- "week": "2026-W51",
- "builtAt": "2026-12-15T10:15:40.912Z",
+ "week": "2026-W52",
+ "builtAt": "2026-12-21T10:15:34.693Z",
  "size": 40,
- "waiting": 497,
+ "waiting": 506,
  "howToApprove": "Onaylamak istediğiniz numaraları tek mesajda yazın, ör. \"1 3 5-9\". Listede olup seçmedikleriniz kuyrukta kalır.",
  "items": [
   {
@@ -790,33 +790,6 @@
   },
   {
    "n": 30,
-   "id": "osm:node/2760671732",
-   "doc": "osm_node_2760671732",
-   "pid": "sn-fh1tg4rn5",
-   "name": "Chobe Game Lodge",
-   "place": "Chobe District, Botswana",
-   "cat": "safari-lodges",
-   "catTr": "Safari",
-   "feature": "Lodge located inside Chobe National Park with guided game drives, boat safaris and a river boardwalk",
-   "featureTr": "Chobe Ulusal Parkı içinde yer alan, rehberli safari turları, tekne safarileri ve nehir kenarında bir yürüyüş yolu bulunan bir lodge.",
-   "scope": "whole_property",
-   "confidence": 0.95,
-   "source": "https://www.chobegamelodge.com/the-lodge/",
-   "sourceKind": "resmi site",
-   "commission": "kontrol edilmedi",
-   "expediaUrl": null,
-   "score": 87,
-   "parts": {
-    "scope": 30,
-    "confidence": 29,
-    "ownSite": 15,
-    "category": 10,
-    "expedia": 3
-   },
-   "state": "bekliyor"
-  },
-  {
-   "n": 31,
    "id": "wd:Q125844616",
    "doc": "wd_Q125844616",
    "pid": "sn-hz7q9lwvm",
@@ -843,7 +816,7 @@
    "state": "bekliyor"
   },
   {
-   "n": 32,
+   "n": 31,
    "id": "osm:node/12973449132",
    "doc": "osm_node_12973449132",
    "pid": "sn-8fubd32vi",
@@ -870,7 +843,7 @@
    "state": "bekliyor"
   },
   {
-   "n": 33,
+   "n": 32,
    "id": "osm:node/13495640701",
    "doc": "osm_node_13495640701",
    "pid": "sn-4owzyqh9c",
@@ -897,7 +870,7 @@
    "state": "bekliyor"
   },
   {
-   "n": 34,
+   "n": 33,
    "id": "osm:node/13815401412",
    "doc": "osm_node_13815401412",
    "pid": "sn-6j2z61gzw",
@@ -924,7 +897,7 @@
    "state": "bekliyor"
   },
   {
-   "n": 35,
+   "n": 34,
    "id": "osm:node/4240757290",
    "doc": "osm_node_4240757290",
    "pid": "sn-zfh6gxuki",
@@ -951,7 +924,7 @@
    "state": "bekliyor"
   },
   {
-   "n": 36,
+   "n": 35,
    "id": "osm:node/5167739461",
    "doc": "osm_node_5167739461",
    "pid": "sn-1r2ukdxzn",
@@ -978,7 +951,7 @@
    "state": "bekliyor"
   },
   {
-   "n": 37,
+   "n": 36,
    "id": "osm:node/9861152694",
    "doc": "osm_node_9861152694",
    "pid": "sn-yupjtu2r4",
@@ -1000,6 +973,33 @@
     "confidence": 29,
     "ownSite": 15,
     "category": 9,
+    "expedia": 3
+   },
+   "state": "bekliyor"
+  },
+  {
+   "n": 37,
+   "id": "osm:node/10047221902",
+   "doc": "osm_node_10047221902",
+   "pid": "sn-61ldpabt4",
+   "name": "Tilenga Safari Lodge",
+   "place": "Nwoya, Uganda",
+   "cat": "safari-lodges",
+   "catTr": "Safari",
+   "feature": "Luxury tented rooms and cottages inside Murchison Falls National Park, with game drives and Nile boat trips",
+   "featureTr": "Murchison Falls Milli Parkı içinde lüks çadır odalar ve kulübeler; safari turları ve Nil tekne gezileri.",
+   "scope": "whole_property",
+   "confidence": 0.9,
+   "source": "https://tilengasafarilodge.com/",
+   "sourceKind": "resmi site",
+   "commission": "kontrol edilmedi",
+   "expediaUrl": null,
+   "score": 85,
+   "parts": {
+    "scope": 30,
+    "confidence": 27,
+    "ownSite": 15,
+    "category": 10,
     "expedia": 3
    },
    "state": "bekliyor"

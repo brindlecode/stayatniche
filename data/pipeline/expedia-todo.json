@@ -16,11 +16,43 @@
   "website": "https://minorhotels.com/en/destinations/kenya/laikipia-plateau/elewana-loisaba-tented-camp"
  },
  {
+  "id": "osm:way/420034761",
+  "name": "Heceta Lighthouse Bed & Breakfast",
+  "town": "Yachats",
+  "region": "Oregon",
+  "country": "United States",
+  "website": "https://hecetalighthouse.com/"
+ },
+ {
+  "id": "wd:Q142469625",
+  "name": "Lion Camp",
+  "town": "Muchinga Province",
+  "region": "Muchinga Province",
+  "country": "Zambia",
+  "website": "https://lioncamp.com/"
+ },
+ {
   "id": "osm:node/13033435801",
   "name": "Okapuka safari lodge",
   "town": "Khomas",
   "region": "Khomas",
   "country": "Namibia",
   "website": "https://gondwana-collection.com/accommodation/okapuka-safari-lodge"
+ },
+ {
+  "id": "osm:way/345147545",
+  "name": "Big Bay Point Lighthouse",
+  "town": "Powell Township",
+  "region": "Michigan",
+  "country": "United States",
+  "website": "https://www.bigbaylighthouse.com/home2.html"
+ },
+ {
+  "id": "osm:node/14353999501",
+  "name": "Rustic Caves Hotel",
+  "town": "Göreme",
+  "region": null,
+  "country": "Turkey",
+  "website": "http://rusticcaves.com"
  }
 ]

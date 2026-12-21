@@ -1,0 +1,32 @@
+[
+ {
+  "id": "osm:node/4827553993",
+  "is_lodging": false,
+  "operating_status": "unknown",
+  "category": null,
+  "also_fits": [],
+  "niche_scope": "unclear",
+  "niche_unit_count": null,
+  "niche_feature": null,
+  "category_quote": null,
+  "confidence": 0.1,
+  "red_flags": [],
+  "other_niche_type": null,
+  "official_name": "Fyrplatsen",
+  "property_type": "other",
+  "address": null,
+  "room_count": null,
+  "amenities": [],
+  "highlights": [],
+  "season": null,
+  "check_in": null,
+  "check_out": null,
+  "access": null,
+  "audience": "unknown",
+  "best_for": [],
+  "reason": "Rejected: the only website linked (found via map, not search) is a Swedish construction and renovation blog with no mention of this property, so there is no evidence it is lodging or of any niche feature; the OSM tag tourism=chalet and the name alone do not support lighthouse-hotels, so category is null with needs_review-level confidence.",
+  "evidenceAt": "2026-12-21T07:25:32.562Z",
+  "verdict": "rejected",
+  "dropped": []
+ }
+]
