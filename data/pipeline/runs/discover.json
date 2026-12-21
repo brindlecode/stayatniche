@@ -1,13 +1,10 @@
 {
- "at": "2026-12-20T06:33:39.106Z",
+ "at": "2026-12-21T07:25:25.123Z",
  "ok": true,
  "categories": [
-  "cliffside-hotels",
-  "desert-camps"
+  "jungle-lodges",
+  "ice-hotels"
  ],
- "added": 0,
- "total": 8647,
- "noAnswerFromOverpass": [
-  "cliffside-hotels"
- ]
+ "added": 2,
+ "total": 8649
 }
