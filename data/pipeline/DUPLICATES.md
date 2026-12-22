@@ -1,9 +1,10 @@
 # Tekrar kayıtlar
 
-Son çalışma: 2026-12-21. Bu çalışmada bulunan: 0 (onay kuyruğundan: 0). Kurallar: `pipeline/identity.mjs`.
+Son çalışma: 2026-12-22. Bu çalışmada bulunan: 1 (onay kuyruğundan: 0). Kurallar: `pipeline/identity.mjs`.
 
 | Kayıt | Durumu | Aynısı | Neden |
 |---|---|---|---|
+| Treetops Resort (`osm:way/934152253`) | weak | Treetops Resort - The Lodge (`osm:node/2626028715`, weak) | same official domain |
 
 ## Olası tekrarlar (onay kuyruğunda, değiştirilmedi)
 

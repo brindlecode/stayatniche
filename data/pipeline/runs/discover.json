@@ -1,10 +1,13 @@
 {
- "at": "2026-12-21T07:25:25.123Z",
+ "at": "2026-12-22T07:39:05.880Z",
  "ok": true,
  "categories": [
-  "jungle-lodges",
-  "ice-hotels"
+  "safari-lodges",
+  "overwater-bungalows"
  ],
- "added": 2,
- "total": 8649
+ "added": 0,
+ "total": 8649,
+ "noAnswerFromOverpass": [
+  "safari-lodges"
+ ]
 }
