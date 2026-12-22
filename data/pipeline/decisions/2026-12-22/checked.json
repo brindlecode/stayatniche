@@ -1,0 +1,136 @@
+[
+ {
+  "id": "osm:node/2182948288",
+  "is_lodging": true,
+  "operating_status": "open",
+  "category": null,
+  "also_fits": [],
+  "niche_scope": "name_only",
+  "niche_unit_count": null,
+  "niche_feature": "No treehouse units shown. 'Treehouse' appears in the name and as a 'treehouse vibe' theme; rooms look like motel-style guest rooms, not raised units among trees.",
+  "category_quote": null,
+  "confidence": 0.3,
+  "red_flags": [
+   "theme_only"
+  ],
+  "other_niche_type": null,
+  "official_name": "Treehouse Lodge",
+  "property_type": "hotel",
+  "address": "527 Woods Hole Rd., Falmouth, MA 02543, United States",
+  "room_count": null,
+  "amenities": [
+   {
+    "text": "Eco-friendly amenities",
+    "quote": "Our hotel includes ecofriendly amenities, comfortable rooms and simple, modern decor"
+   },
+   {
+    "text": "Indoor pool",
+    "quote": "easy access to the property’s indoor pool and outdoor gathering spaces"
+   },
+   {
+    "text": "Fire pit and yard games",
+    "quote": "A fire pit, yard games, and the feeling of an iconic Treehouse create a central gathering place"
+   }
+  ],
+  "highlights": [
+   {
+    "text": "Recently renovated rooms",
+    "quote": "Meet us at the Treehouse Lodge for a relaxing stay in one of our recently renovated rooms"
+   },
+   {
+    "text": "Family-friendly atmosphere",
+    "quote": "The Treehouse Lodge is a family friendly atmosphere that all ages will enjoy."
+   }
+  ],
+  "season": null,
+  "check_in": null,
+  "check_out": null,
+  "access": {
+   "text": "Short walk from the Falmouth village and the Martha's Vineyard ferry terminal",
+   "quote": "a short walk away from the village and the Martha's Vineyard Steamship Authority."
+  },
+  "audience": "family_friendly",
+  "best_for": [
+   "families",
+   "Cape Cod visitors"
+  ],
+  "reason": "Reviewed as a treehouse candidate: the name and a 'treehouse vibe' theme are the only treehouse signals, and the evidence shows a motel-style property with guest rooms (caption: 'Cozy motel courtyard'), not units raised among trees, so it does not meet the treehouse rule and is not accepted.",
+  "evidenceAt": "2026-12-22T07:39:07.893Z",
+  "verdict": "rejected",
+  "dropped": []
+ },
+ {
+  "id": "osm:node/2626028715",
+  "is_lodging": true,
+  "operating_status": "open",
+  "category": null,
+  "also_fits": [],
+  "niche_scope": "name_only",
+  "niche_unit_count": null,
+  "niche_feature": "No unusual stay found. 'Treetops' is the resort name; lodging is a lodge, inn, condominiums, chalets and cottages at a golf and ski resort, with no units built in or on stilts among trees.",
+  "category_quote": null,
+  "confidence": 0.3,
+  "red_flags": [],
+  "other_niche_type": null,
+  "official_name": "Treetops Resort",
+  "property_type": "hotel",
+  "address": "3962 Wilkinson Rd, Gaylord, MI 49735, United States",
+  "room_count": null,
+  "amenities": [
+   {
+    "text": "Spa",
+    "quote": "The Treetops Lodge property features other amenities as well: indoor and outdoor pools, a hot tub, fitness center, and the Treetops Spa."
+   },
+   {
+    "text": "Indoor and outdoor pools",
+    "quote": "The Treetops Lodge property features other amenities as well: indoor and outdoor pools, a hot tub, fitness center, and the Treetops Spa."
+   },
+   {
+    "text": "Hot tub",
+    "quote": "The Treetops Lodge property features other amenities as well: indoor and outdoor pools, a hot tub, fitness center, and the Treetops Spa."
+   },
+   {
+    "text": "Fitness center",
+    "quote": "The Treetops Lodge property features other amenities as well: indoor and outdoor pools, a hot tub, fitness center, and the Treetops Spa."
+   },
+   {
+    "text": "Golf courses",
+    "quote": "Book your stay today and play our five award-winning golf courses."
+   }
+  ],
+  "highlights": [
+   {
+    "text": "81 holes of championship golf",
+    "quote": "With an impressive expanse of 81 holes, our championship golf courses lure golfers from far and wide"
+   },
+   {
+    "text": "Ski slopes in winter",
+    "quote": "Skiers and snowboarders glide effortlessly down the snow-covered slopes."
+   },
+   {
+    "text": "Lodge lobby with large fireplace",
+    "quote": "Upon entering the comfortable lobby, guests will find a relaxing lounge centered around a large fireplace."
+   }
+  ],
+  "season": {
+   "text": "Open for golf in summer and skiing in winter",
+   "quote": "Treetops has something for everyone, no matter the season."
+  },
+  "check_in": null,
+  "check_out": null,
+  "access": {
+   "text": "Located in Gaylord, Michigan, in Northern Michigan",
+   "quote": "Located in Gaylord, Michigan, Treetops Resort is the premier destination for golf and leisure."
+  },
+  "audience": "family_friendly",
+  "best_for": [
+   "golf",
+   "skiing",
+   "families"
+  ],
+  "reason": "Queue category treehouse-hotels is a keyword error: 'Treetops' is only the resort name and the Lodge is a standard resort building with rooms, suites, chalets and cottages, with no evidence of treehouse-style units, so category is null.",
+  "evidenceAt": "2026-12-22T07:39:07.894Z",
+  "verdict": "rejected",
+  "dropped": []
+ }
+]

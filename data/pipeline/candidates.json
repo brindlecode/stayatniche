@@ -5105,7 +5105,7 @@
    "stars": "5"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-10",
   "region": null,
@@ -62215,7 +62215,7 @@
    "tourism": "motel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-10",
   "region": "Massachusetts",
@@ -62224,13 +62224,24 @@
   "evidence": null,
   "checkedAt": "2026-09-29",
   "reasons": [
-   "no category evidence on official website"
+   "haiku: Reviewed as a treehouse candidate: the name and a 'treehouse vibe' theme are the only treehouse signals, and the evidence shows a motel-style property with guest rooms (caption: 'Cozy motel courtyard'), not units raised among trees, so it does not meet the treehouse rule and is not accepted."
   ],
   "pid": "sn-l5hr4zkhe",
   "siteSearchAt": "2026-12-21",
   "websiteSource": "search",
   "siteSearch": "found",
-  "lastEvidence": "2026-12-22"
+  "lastEvidence": "2026-12-22",
+  "haiku": {
+   "verdict": "rejected",
+   "category": null,
+   "scope": "name_only",
+   "confidence": 0.3,
+   "feature": "No treehouse units shown. 'Treehouse' appears in the name and as a 'treehouse vibe' theme; rooms look like motel-style guest rooms, not raised units among trees.",
+   "reason": "Reviewed as a treehouse candidate: the name and a 'treehouse vibe' theme are the only treehouse signals, and the evidence shows a motel-style property with guest rooms (caption: 'Cozy motel courtyard'), not units raised among trees, so it does not meet the treehouse rule and is not accepted.",
+   "file": "data/pipeline/decisions/2026-12-22/checked.json",
+   "decidedAt": "2026-12-22",
+   "evidenceAt": "2026-12-22T07:39:07.893Z"
+  }
  },
  "osm:node/2188778782": {
   "id": "osm:node/2188778782",
@@ -68568,7 +68579,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-10",
   "region": "Michigan",
@@ -68577,13 +68588,24 @@
   "evidence": null,
   "checkedAt": "2026-09-29",
   "reasons": [
-   "no category evidence on official website"
+   "haiku: Queue category treehouse-hotels is a keyword error: 'Treetops' is only the resort name and the Lodge is a standard resort building with rooms, suites, chalets and cottages, with no evidence of treehouse-style units, so category is null."
   ],
   "pid": "sn-doff7a3y2",
   "siteSearchAt": "2026-12-21",
   "websiteSource": "search",
   "siteSearch": "found",
-  "lastEvidence": "2026-12-22"
+  "lastEvidence": "2026-12-22",
+  "haiku": {
+   "verdict": "rejected",
+   "category": null,
+   "scope": "name_only",
+   "confidence": 0.3,
+   "feature": "No unusual stay found. 'Treetops' is the resort name; lodging is a lodge, inn, condominiums, chalets and cottages at a golf and ski resort, with no units built in or on stilts among trees.",
+   "reason": "Queue category treehouse-hotels is a keyword error: 'Treetops' is only the resort name and the Lodge is a standard resort building with rooms, suites, chalets and cottages, with no evidence of treehouse-style units, so category is null.",
+   "file": "data/pipeline/decisions/2026-12-22/checked.json",
+   "decidedAt": "2026-12-22",
+   "evidenceAt": "2026-12-22T07:39:07.894Z"
+  }
  },
  "osm:node/2630320744": {
   "id": "osm:node/2630320744",
@@ -160946,7 +160968,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-10",
   "region": "Kilifi County",
@@ -192855,7 +192877,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-lull429t1"
+  "pid": "sn-lull429t1",
+  "siteSearchAt": "2026-12-22",
+  "siteSearch": "none"
  },
  "osm:way/129108035": {
   "id": "osm:way/129108035",
@@ -192885,7 +192909,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-2iyo4urwb"
+  "pid": "sn-2iyo4urwb",
+  "siteSearchAt": "2026-12-22",
+  "siteSearch": "none"
  },
  "osm:way/129108039": {
   "id": "osm:way/129108039",
@@ -192915,7 +192941,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-15mo3w3vo"
+  "pid": "sn-15mo3w3vo",
+  "siteSearchAt": "2026-12-22",
+  "siteSearch": "none"
  },
  "osm:way/129108040": {
   "id": "osm:way/129108040",
@@ -192945,7 +192973,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-r9rslaxej"
+  "pid": "sn-r9rslaxej",
+  "siteSearchAt": "2026-12-22",
+  "siteSearch": "none"
  },
  "osm:way/129108041": {
   "id": "osm:way/129108041",
@@ -192975,7 +193005,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-4qbe0b6m8"
+  "pid": "sn-4qbe0b6m8",
+  "siteSearchAt": "2026-12-22",
+  "siteSearch": "none"
  },
  "osm:way/1292913572": {
   "id": "osm:way/1292913572",
@@ -216571,7 +216603,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-j0b4wmxf9"
+  "pid": "sn-j0b4wmxf9",
+  "siteSearchAt": "2026-12-22",
+  "siteSearch": "none"
  },
  "osm:way/202433668": {
   "id": "osm:way/202433668",
@@ -253337,7 +253371,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-dkij6gcxx"
+  "pid": "sn-dkij6gcxx",
+  "siteSearchAt": "2026-12-22",
+  "siteSearch": "none"
  },
  "osm:way/446011177": {
   "id": "osm:way/446011177",
@@ -253366,7 +253402,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-tlswjhlzw"
+  "pid": "sn-tlswjhlzw",
+  "siteSearchAt": "2026-12-22",
+  "siteSearch": "none"
  },
  "osm:way/446011178": {
   "id": "osm:way/446011178",
@@ -253395,7 +253433,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-mx2tdvwsj"
+  "pid": "sn-mx2tdvwsj",
+  "siteSearchAt": "2026-12-22",
+  "siteSearch": "none"
  },
  "osm:way/446011179": {
   "id": "osm:way/446011179",
@@ -253424,7 +253464,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-f9cmwre3a"
+  "pid": "sn-f9cmwre3a",
+  "siteSearchAt": "2026-12-22",
+  "siteSearch": "none"
  },
  "osm:way/446011180": {
   "id": "osm:way/446011180",
@@ -253453,7 +253495,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-a275mxl8m"
+  "pid": "sn-a275mxl8m",
+  "siteSearchAt": "2026-12-22",
+  "siteSearch": "none"
  },
  "osm:way/446011181": {
   "id": "osm:way/446011181",
@@ -253482,7 +253526,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-o13qxckq9"
+  "pid": "sn-o13qxckq9",
+  "siteSearchAt": "2026-12-22",
+  "siteSearch": "none"
  },
  "osm:way/446011182": {
   "id": "osm:way/446011182",
@@ -253511,7 +253557,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-7eru67ivf"
+  "pid": "sn-7eru67ivf",
+  "siteSearchAt": "2026-12-22",
+  "siteSearch": "none"
  },
  "osm:way/446011183": {
   "id": "osm:way/446011183",
@@ -253540,7 +253588,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-rqgon4sm9"
+  "pid": "sn-rqgon4sm9",
+  "siteSearchAt": "2026-12-22",
+  "siteSearch": "none"
  },
  "osm:way/446011184": {
   "id": "osm:way/446011184",
@@ -253569,7 +253619,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ztxfv4k36"
+  "pid": "sn-ztxfv4k36",
+  "siteSearchAt": "2026-12-22",
+  "siteSearch": "none"
  },
  "osm:way/446011185": {
   "id": "osm:way/446011185",
@@ -253598,7 +253650,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-6kb1c5d6s"
+  "pid": "sn-6kb1c5d6s",
+  "siteSearchAt": "2026-12-22",
+  "siteSearch": "none"
  },
  "osm:way/446011186": {
   "id": "osm:way/446011186",
@@ -253627,7 +253681,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-b9mrxk9c5"
+  "pid": "sn-b9mrxk9c5",
+  "siteSearchAt": "2026-12-22",
+  "siteSearch": "none"
  },
  "osm:way/446011187": {
   "id": "osm:way/446011187",
@@ -253656,7 +253712,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-fue4qd7zj"
+  "pid": "sn-fue4qd7zj",
+  "siteSearchAt": "2026-12-22",
+  "siteSearch": "none"
  },
  "osm:way/446011188": {
   "id": "osm:way/446011188",
@@ -253685,7 +253743,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-t5lx97cf0"
+  "pid": "sn-t5lx97cf0",
+  "siteSearchAt": "2026-12-22",
+  "siteSearch": "none"
  },
  "osm:way/446011189": {
   "id": "osm:way/446011189",
@@ -253714,7 +253774,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-c48og5rh1"
+  "pid": "sn-c48og5rh1",
+  "siteSearchAt": "2026-12-22",
+  "siteSearch": "none"
  },
  "osm:way/446011190": {
   "id": "osm:way/446011190",
