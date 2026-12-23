@@ -1,0 +1,22 @@
+[
+  { "id": "osm:way/446011190", "url": null, "title": null, "why": "Search results only showed other resorts' Water Villa pages and booking listings, nothing named Water Villa 330." },
+  { "id": "osm:node/10290305717", "url": null, "title": null, "why": "Only tourism-office, booking and aggregator listings; the hotel's own site was not found." },
+  { "id": "osm:node/12291822922", "url": null, "title": null, "why": "No result named La bulle étoile or Boeschepe; only unrelated bubble-concept and soap pages." },
+  { "id": "osm:node/13809160983", "url": null, "title": null, "why": "Only a Gîtes de France rental listing that does not match the name Bulle Coeur de Brenne." },
+  { "id": "osm:node/6408729765", "url": null, "title": null, "why": "ledomainedesbulles.com appeared only as a reservation link inside an article, not as a page of its own in the results, so it is unverified." },
+  { "id": "osm:node/6533973685", "url": null, "title": null, "why": "Only booking and aggregator listings; the domain hotelduminyvendome.com was reported by a directory but not confirmed." },
+  { "id": "osm:node/7348218295", "url": null, "title": null, "why": "Results were for a sparkling wine called La Bulle from a different producer, not a Chapaize venue." },
+  { "id": "osm:way/171037328", "url": null, "title": null, "why": "Only campsite directory listings; the camping-beaufort.fr domain does not name this property and was not opened." },
+  { "id": "osm:way/30749449", "url": null, "title": null, "why": "dome-alpedhuez.com was only mentioned in tourism listings and was not seen as a result page of the hotel itself." },
+  { "id": "osm:node/10109178315", "url": null, "title": null, "why": "Only third-party rural rental listings; no operator-owned site found." },
+  { "id": "osm:node/12582663911", "url": null, "title": null, "why": "No result named Cuevas del Torreón; only the town's Cuevas de la Morería and general tourism pages." },
+  { "id": "osm:node/12582663973", "url": null, "title": null, "why": "Only booking-site and rental listings for Cuevas Cortijo El Moral; no operator-owned site found." },
+  { "id": "osm:node/12582664202", "url": null, "title": null, "why": "Only third-party listings and a tripoffice page; no operator-owned site found." },
+  { "id": "osm:node/12582664214", "url": null, "title": null, "why": "Only third-party listings under this name; no operator-owned site found." },
+  { "id": "osm:node/12582664255", "url": null, "title": null, "why": "No result named Cuevas de la Paz as a business; only town tourism pages." },
+  { "id": "osm:node/12582664306", "url": null, "title": null, "why": "No result named Cuevas de Avelino; only general Castilléjar tourism pages." },
+  { "id": "osm:node/12582818399", "url": null, "title": null, "why": "Only town-level pages and unrelated cave-house listings; the municipal domain castillejar.es is not a property site." },
+  { "id": "osm:node/12687201301", "url": null, "title": null, "why": "Only trip.com, holidu and similar booking listings; no operator-owned site found." },
+  { "id": "osm:node/12830621193", "url": null, "title": null, "why": "Only a tripingguide listing and a ViaMichelin residence page; no operator-owned site found." },
+  { "id": "osm:node/12830621201", "url": null, "title": null, "why": "Results show Cuevas El Mirador de Galera, a different name; no site matches Cueva Cascada." }
+]

@@ -11,7 +11,6 @@ Yalnızca 150 m yakınlık ve ortak bir isim kelimesi var; onay sayfasında uyar
 
 | Kayıt | Yakınındaki | Neden |
 |---|---|---|
-| Jungle River Lodge (`osm:node/10931693605`) | Jungle River Lodge (`osm:node/4220763479`, weak) | same generic name nearby |
 | Zamek Sarny (`osm:node/14275118613`) | Zamek Sarny - Dom Kompozytorów (`osm:way/220822566`, weak) | within 150 m |
 | Senyati Safari Lodge (`osm:node/5274941863`) | Senyati Safari Camp (`osm:node/4162097789`, weak) | similar name nearby |
 | Lighthouse Keeper's Cottage 2 (`osm:node/9659474033`) | Lighthouse Keeper's Cottage 1 (`osm:node/9659474034`, classified) | similar name nearby |
