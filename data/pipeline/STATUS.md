@@ -2,7 +2,7 @@
 
 # Otel hattı durumu
 
-Güncelleme: 2026-12-22T07:39:15.869Z. Kuyrukta 8649 aday. Sitede yayında 202 otel, 37 taslak (239 dosya).
+Güncelleme: 2026-12-23T07:21:31.058Z. Kuyrukta 8650 aday. Sitede yayında 202 otel, 37 taslak (239 dosya).
 
 ## Dikkat
 
@@ -59,16 +59,16 @@ Onaylamak istediğiniz numaraları tek mesajda yazın, ör. "1 3 5-9". Listede o
 
 | Aşama | Aday | Not |
 |---|---|---|
-| Resmi sitesi bilinmiyor (site bulucu sırasında) | 4209 | aranan: 723, bulunan: 61 |
+| Resmi sitesi bilinmiyor (site bulucu sırasında) | 4210 | aranan: 743, bulunan: 61 |
 | Sitesi var, kanıt indirilecek (gece işi) | 0 |  |
-| Site okunamadı, 30 günde bir yeniden denenir (3 denemede elenir) | 184 | no website known: 62; website fetch failed: bağlantı yok: 54; website fetch failed: 403: 24; website fetch failed: 404: 18 |
-| Kanıtı hazır, sınıflandırıcıyı bekliyor | 2 |  |
+| Site okunamadı, 30 günde bir yeniden denenir (3 denemede elenir) | 136 | no website known: 46; website fetch failed: bağlantı yok: 35; website fetch failed: 403: 22; robots.txt disallows fetching: 14 |
+| Kanıtı hazır, sınıflandırıcıyı bekliyor | 0 |  |
 | **Sizin kararınızı bekliyor (onay kuyruğu)** | 530 | araştırma istenen: 0; son kararınız: 2026-11-17 |
 | Onaylı, yazarı bekliyor | 0 |  |
 | Onaylı ama yazılamadı (kanıt yetersiz) | 5 | yeni kanıt bekleyen: 0 |
 | Taslak sayfası hazır, "yayınla" bekliyor | 6 |  |
 | Yayında (bu hattan) | 129 |  |
-| Elendi / tekrar | 3584 |  |
+| Elendi / tekrar | 3634 |  |
 
 ## Yazılamayanlar
 
@@ -82,9 +82,9 @@ Onaylamak istediğiniz numaraları tek mesajda yazın, ör. "1 3 5-9". Listede o
 
 ## Otomatik ön eleme ve tekrarlar
 
-- Ön eleme (son çalışma 2026-12-22): elenen 0, araştırmaya gönderilen 0, kuyrukta kalan 0. Elenenlerin tek cümlelik nedeni onay sayfasında "Reddettiklerim" sekmesinde; isterseniz oradan yine onaylayabilirsiniz.
+- Ön eleme (son çalışma 2026-12-23): elenen 0, araştırmaya gönderilen 0, kuyrukta kalan 0. Elenenlerin tek cümlelik nedeni onay sayfasında "Reddettiklerim" sekmesinde; isterseniz oradan yine onaylayabilirsiniz.
 - Ön elemeyle toplam elenen: 1; araştırması süren: 0.
-- Tekrar kayıtlar (son çalışma 2026-12-22): bu çalışmada 1 bulundu (onay kuyruğundan 0); onay kuyruğunda olası tekrar 8. Liste: [DUPLICATES.md](DUPLICATES.md).
+- Tekrar kayıtlar (son çalışma 2026-12-23): bu çalışmada 0 bulundu (onay kuyruğundan 0); onay kuyruğunda olası tekrar 7. Liste: [DUPLICATES.md](DUPLICATES.md).
 
 ## Aylık yeniden kontrol (yayındaki oteller)
 
@@ -104,22 +104,22 @@ Son kontrol: 2026-12-15. 202 otel: sitesi açılan 195, açılmayan 7, resmi sit
 
 | Aşama | Zaman (UTC) | Sonuç |
 |---|---|---|
-| deploy | 2026-12-22 07:39 | state: live, live: d31dd07, expected: 14fb337, ageMin: 49627 |
-| evidence | 2026-12-22 07:39 | asked: 43, packs: 2, nothingReadable: 41, errors: 0, requeuedLostPacks: 0, reasons: {"website fetch failed: 403":2,"no website known":13,"website fetch failed: 409":1,"website fetch failed: 404":5,"robots.txt disallows fetching":3,"website fetch failed: no connection":14,"website fetch failed: 410":1,"website fetch failed: 202":1,"website fetch failed: 400":1} |
-| prescreen | 2026-12-22 07:39 | reject: 0, research: 0, keep: 0, rules: {}, ownerTouched: 2, alreadyScreened: 528 |
-| dedupe | 2026-12-22 07:39 | properties: 8573, groupsWithSeveralRecords: 403, newIds: 0, idsMerged: 1, largeGroupsSkipped: 5, duplicates: 1, inReviewQueue: 0, ofPage: 0, ofCandidate: 1, byReason: {"same official domain":1}, alreadyHasPage: 0, possibleInReviewQueue: 8 |
-| verify | 2026-12-22 07:39 | checked: 0, stillNew: 0 |
-| discover | 2026-12-22 07:39 | categories: ["safari-lodges","overwater-bungalows"], added: 0, total: 8649, noAnswerFromOverpass: ["safari-lodges"] |
-| apply | 2026-12-22 07:36 | applied: {"needs_review":73,"accepted":13,"rejected":6}, pruned: 1, unreadablePacks: 0 |
-| shortlist | 2026-12-21 10:15 | week: 2026-W52, items: 40, waiting: 506, approved: 0, withoutTurkish: 0, expediaConfirmed: 26 |
+| deploy | 2026-12-23 07:21 | state: live, live: d31dd07, expected: 14fb337, ageMin: 51049 |
+| evidence | 2026-12-23 07:21 | asked: 48, packs: 0, nothingReadable: 48, errors: 0, requeuedLostPacks: 0, reasons: {"no website known":16,"website fetch failed: 410":1,"website fetch failed: no connection":21,"robots.txt disallows fetching":3,"website fetch failed: 404":4,"website fetch failed: 406":1,"website fetch failed: 403":2} |
+| prescreen | 2026-12-23 07:20 | reject: 0, research: 0, keep: 0, rules: {}, ownerTouched: 2, alreadyScreened: 528 |
+| dedupe | 2026-12-23 07:20 | properties: 8574, groupsWithSeveralRecords: 403, newIds: 1, idsMerged: 0, largeGroupsSkipped: 5, duplicates: 0, inReviewQueue: 0, ofPage: 0, ofCandidate: 0, byReason: {}, alreadyHasPage: 0, possibleInReviewQueue: 7 |
+| verify | 2026-12-23 07:20 | checked: 1, stillNew: 0 |
+| discover | 2026-12-23 07:20 | categories: ["lighthouse-hotels","train-hotels"], added: 1, total: 8650 |
+| apply | 2026-12-23 07:19 | applied: {"needs_review":73,"accepted":13,"rejected":6}, pruned: 2, unreadablePacks: 0 |
+| shortlist | 2026-12-22 10:14 | week: 2026-W52, items: 40, waiting: 506, approved: 0, withoutTurkish: 0, expediaConfirmed: 26 |
+| review | 2026-12-22 10:14 | newDocs: 0, updates: 7, onPage: 761, exportGiven: true |
+| check | 2026-12-22 10:14 | decisions: 2, accepted: 0, needs_review: 0, no_evidence: 0, duplicate: 0, rejected: 2, withoutPack: 0 |
+| sites | 2026-12-22 10:14 | found: 0, none: 20, refused: 0 |
+| sites-todo | 2026-12-22 10:13 | withoutWebsite: 3548, taken: 20 |
+| batches | 2026-12-22 10:13 | needDecision: 2, taken: 2, batches: 1, unreadablePacks: 0 |
+| reviews | 2026-12-22 10:13 | documents: 761, changed: {"rejected":2}, unreadable: 0 |
 | expedia | 2026-12-21 10:15 | confirmed: 0, not_found: 6, unconfirmed: 1, unknownId: 0, records: 87 |
-| sites | 2026-12-21 10:15 | found: 3, none: 17, refused: 0 |
 | expedia-todo | 2026-12-21 10:15 | todo: 7 |
-| sites-todo | 2026-12-21 10:14 | withoutWebsite: 3568, taken: 20 |
-| review | 2026-12-21 10:14 | newDocs: 0, updates: 7, onPage: 761, exportGiven: true |
-| check | 2026-12-21 10:14 | decisions: 1, accepted: 0, needs_review: 0, no_evidence: 0, duplicate: 0, rejected: 1, withoutPack: 0 |
-| batches | 2026-12-21 10:14 | needDecision: 1, taken: 1, batches: 1, unreadablePacks: 0 |
-| reviews | 2026-12-21 10:14 | documents: 761, changed: {"rejected":2}, unreadable: 0 |
 | recheck | 2026-12-15 20:29 | hotels: 202, siteOk: 195, siteDown: 7, noSite: 0, saysClosed: 0, parked: 0, expediaValid: 103, expediaInvalid: 0, expediaStale: 0, problems: 7 |
 | writer | 2026-11-17 12:05 | last: published Treehouse Holiday |
 | publish | 2026-11-17 12:05 | published: ["ostsee-baumhaushotel-germany","baumhaushotel-solling-germany"] |
@@ -128,17 +128,17 @@ Son kontrol: 2026-12-15. 202 otel: sitesi açılan 195, açılmayan 7, resmi sit
 
 | Kategori | new | verified | weak | classified | approved | blocked | drafted | published | rejected | duplicate |
 |---|---|---|---|---|---|---|---|---|---|---|
-| treehouse-hotels | 0 | 0 | 181 | 27 | 0 | 0 | 2 | 11 | 213 | 15 |
-| cave-hotels | 0 | 0 | 455 | 24 | 0 | 0 | 0 | 20 | 245 | 34 |
+| treehouse-hotels | 0 | 0 | 179 | 27 | 0 | 0 | 2 | 11 | 215 | 15 |
+| cave-hotels | 0 | 0 | 449 | 24 | 0 | 0 | 0 | 20 | 251 | 34 |
 | underwater-rooms | 0 | 0 | 6 | 0 | 0 | 0 | 0 | 0 | 4 | 3 |
-| castle-hotels | 0 | 0 | 629 | 216 | 0 | 4 | 3 | 49 | 751 | 31 |
-| floating-hotels | 0 | 0 | 63 | 18 | 0 | 0 | 0 | 4 | 21 | 12 |
-| bubble-hotels | 0 | 0 | 182 | 4 | 0 | 0 | 0 | 5 | 383 | 5 |
-| cliffside-hotels | 0 | 0 | 308 | 14 | 0 | 0 | 0 | 2 | 204 | 15 |
-| desert-camps | 0 | 0 | 203 | 9 | 0 | 1 | 1 | 7 | 80 | 7 |
-| jungle-lodges | 0 | 0 | 713 | 66 | 0 | 0 | 0 | 4 | 277 | 27 |
-| ice-hotels | 0 | 0 | 92 | 5 | 0 | 0 | 0 | 2 | 69 | 22 |
-| safari-lodges | 0 | 0 | 732 | 122 | 0 | 0 | 0 | 3 | 199 | 90 |
+| castle-hotels | 0 | 0 | 626 | 216 | 0 | 4 | 3 | 49 | 754 | 31 |
+| floating-hotels | 0 | 0 | 61 | 18 | 0 | 0 | 0 | 4 | 23 | 12 |
+| bubble-hotels | 0 | 0 | 178 | 4 | 0 | 0 | 0 | 5 | 387 | 5 |
+| cliffside-hotels | 0 | 0 | 303 | 14 | 0 | 0 | 0 | 2 | 209 | 15 |
+| desert-camps | 0 | 0 | 201 | 9 | 0 | 1 | 1 | 7 | 82 | 7 |
+| jungle-lodges | 0 | 0 | 707 | 66 | 0 | 0 | 0 | 4 | 283 | 27 |
+| ice-hotels | 0 | 0 | 87 | 5 | 0 | 0 | 0 | 2 | 74 | 22 |
+| safari-lodges | 0 | 0 | 730 | 122 | 0 | 0 | 0 | 3 | 201 | 90 |
 | overwater-bungalows | 0 | 0 | 37 | 0 | 0 | 0 | 0 | 3 | 4 | 35 |
-| lighthouse-hotels | 0 | 0 | 367 | 15 | 0 | 0 | 0 | 11 | 595 | 9 |
-| train-hotels | 0 | 0 | 427 | 10 | 0 | 0 | 0 | 8 | 193 | 41 |
+| lighthouse-hotels | 0 | 0 | 360 | 15 | 0 | 0 | 0 | 11 | 603 | 9 |
+| train-hotels | 0 | 0 | 422 | 10 | 0 | 0 | 0 | 8 | 198 | 41 |
