@@ -1,9 +1,10 @@
 # Tekrar kayıtlar
 
-Son çalışma: 2026-12-23. Bu çalışmada bulunan: 0 (onay kuyruğundan: 0). Kurallar: `pipeline/identity.mjs`.
+Son çalışma: 2026-12-24. Bu çalışmada bulunan: 1 (onay kuyruğundan: 0). Kurallar: `pipeline/identity.mjs`.
 
 | Kayıt | Durumu | Aynısı | Neden |
 |---|---|---|---|
+| Howe Caverns Motel (`osm:relation/23147186`) | weak | Howe Caverns Motel (`osm:way/324368807`, weak) | same name |
 
 ## Olası tekrarlar (onay kuyruğunda, değiştirilmedi)
 
