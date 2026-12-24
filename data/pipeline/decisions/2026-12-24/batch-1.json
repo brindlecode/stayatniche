@@ -1,0 +1,110 @@
+[
+  {
+    "id": "osm:node/316649318",
+    "is_lodging": true,
+    "operating_status": "open",
+    "category": "cave-hotels",
+    "also_fits": [],
+    "niche_scope": "whole_property",
+    "niche_unit_count": null,
+    "niche_feature": "Cave hotel in Göreme, Cappadocia; the site calls the property a cave hotel, but the fetched home page does not describe how rooms are built",
+    "category_quote": "Holiday Cave Hotel is a cave hotel in Göreme, Cappadocia, Türkiye.",
+    "confidence": 0.8,
+    "red_flags": [],
+    "other_niche_type": null,
+    "official_name": "Holiday Cave Hotel",
+    "property_type": "hotel",
+    "address": null,
+    "room_count": null,
+    "amenities": [],
+    "highlights": [
+      {
+        "text": "Cave hotel in Göreme, Cappadocia",
+        "quote": "Holiday Cave Hotel is a cave hotel in Göreme, Cappadocia, Türkiye."
+      }
+    ],
+    "season": null,
+    "check_in": null,
+    "check_out": null,
+    "access": null,
+    "audience": "unknown",
+    "best_for": [],
+    "reason": "The official home page says the property is a cave hotel in Göreme, so it fits cave-hotels as a whole property; the rooms page was not in the evidence, so the construction detail is unconfirmed and confidence is 0.8. No reviewer question was set."
+  },
+  {
+    "id": "osm:node/9852919817",
+    "is_lodging": true,
+    "operating_status": "unknown",
+    "category": "castle-hotels",
+    "also_fits": [],
+    "niche_scope": "name_only",
+    "niche_unit_count": null,
+    "niche_feature": null,
+    "category_quote": null,
+    "confidence": 0.2,
+    "red_flags": ["theme_only"],
+    "other_niche_type": null,
+    "official_name": "Ivory Castle Boutique Hotel",
+    "property_type": "hotel",
+    "address": null,
+    "room_count": null,
+    "amenities": [],
+    "highlights": [],
+    "season": null,
+    "check_in": null,
+    "check_out": null,
+    "access": null,
+    "audience": "unknown",
+    "best_for": [],
+    "reason": "The only page fetched is a default web server test page with no property content, so the name 'Ivory Castle' is the only castle signal and nothing shows rooms in or near a castle; not accepted. No reviewer question was set."
+  },
+  {
+    "id": "osm:way/1595790663",
+    "is_lodging": true,
+    "operating_status": "open",
+    "category": "treehouse-hotels",
+    "also_fits": [],
+    "niche_scope": "whole_property",
+    "niche_unit_count": 1,
+    "niche_feature": "Treehouse ('dům na stromě', house on a tree) among forest trees; the evidence does not say whether it is built around a trunk or on stilts/pillars, and it has more than one floor",
+    "category_quote": "Pronájem domu na stromě na jednu noc",
+    "confidence": 0.65,
+    "red_flags": [],
+    "other_niche_type": null,
+    "official_name": "Family Treehouse",
+    "property_type": "other",
+    "address": null,
+    "room_count": null,
+    "amenities": [
+      {"text": "Equipped indoor kitchenette", "quote": "Vybavená vnitřní kuchyňka s nádobím a plynovým vařičem"},
+      {"text": "Bed linen and towels", "quote": "Ložní prádlo a ručníky"},
+      {"text": "Wood stove", "quote": "Kamna na dřevo"},
+      {"text": "Outdoor natural shower (summer season)", "quote": "V letní sezóně venkovní přírodní sprcha"},
+      {"text": "Outdoor covered terrace with outdoor gas grill", "quote": "venkovní kuchyní s plynovým grilem"},
+      {"text": "Barbecue", "quote": "Možnost grilování"},
+      {"text": "Outdoor fire pit with skewers", "quote": "Venkovní ohniště s opékáčky"},
+      {"text": "Children's forest play area", "quote": "Dětský lesní svět (trampolína, skluzavka a další)"},
+      {"text": "Fenced run for dogs", "quote": "Uzavřený výběh pro Vaše psí miláčky"},
+      {"text": "Free parking at the property", "quote": "Parkování u objektu ZDARMA"}
+    ],
+    "highlights": [
+      {"text": "Sleeps up to 4 guests", "quote": "Ubytování pro 4 osoby"},
+      {"text": "Upper outdoor terrace with forest view", "quote": "Vrchní venkovní terasa s výhledem na les"},
+      {"text": "Off-grid: lighting from car batteries, no fridge or freezer", "quote": "Jelikož v Treehouse Family není zavedena elektřina"},
+      {"text": "Set in the shade of tree crowns in southern Moravia", "quote": "vaše útočiště ve stínu korun stromů"}
+    ],
+    "season": {
+      "text": "Bookable in winter season 1 Oct-30 Apr 2026/27 and main season 20 Apr-30 Sep 2026",
+      "quote": "Zimní sezóna 2026/2027 (1.10.-30.4)"
+    },
+    "check_in": null,
+    "check_out": null,
+    "access": {
+      "text": "Village with restaurant, shop, post office and doctor within walking distance",
+      "quote": "Nedaleká obec nabízí v pěší vzdálenosti restaurace, obchod, poštu i lékaře."
+    },
+    "audience": "family_friendly",
+    "best_for": ["families", "couples", "groups of friends"],
+    "reason": "The site rents a 'dům na stromě' (house on a tree) for up to 4 guests in the forest, which fits treehouse-hotels as a whole property; the evidence does not say whether it is built around a trunk or on stilts, and it describes several floors, so confidence is 0.65 and a human check is advisable. No reviewer question was set."
+  }
+]

@@ -28591,7 +28591,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-2i15wlalr"
+  "pid": "sn-2i15wlalr",
+  "siteSearchAt": "2026-12-24",
+  "siteSearch": "none"
  },
  "osm:node/12830621214": {
   "id": "osm:node/12830621214",
@@ -28620,7 +28622,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-3d1y40rtl"
+  "pid": "sn-3d1y40rtl",
+  "siteSearchAt": "2026-12-24",
+  "siteSearch": "none"
  },
  "osm:node/12830621215": {
   "id": "osm:node/12830621215",
@@ -28680,7 +28684,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-dipstzb0w"
+  "pid": "sn-dipstzb0w",
+  "siteSearchAt": "2026-12-24",
+  "siteSearch": "none"
  },
  "osm:node/1285547385": {
   "id": "osm:node/1285547385",
@@ -34438,7 +34444,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-czdejp55k"
+  "pid": "sn-czdejp55k",
+  "siteSearchAt": "2026-12-24",
+  "siteSearch": "none"
  },
  "osm:node/13264659190": {
   "id": "osm:node/13264659190",
@@ -34507,7 +34515,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-58ll0cn2b"
+  "pid": "sn-58ll0cn2b",
+  "siteSearchAt": "2026-12-24",
+  "siteSearch": "none"
  },
  "osm:node/1326944906": {
   "id": "osm:node/1326944906",
@@ -64283,7 +64293,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ob27l2ezt"
+  "pid": "sn-ob27l2ezt",
+  "siteSearchAt": "2026-12-24",
+  "siteSearch": "none"
  },
  "osm:node/2366223658": {
   "id": "osm:node/2366223658",
@@ -75538,7 +75550,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-fgvtuun3v"
+  "pid": "sn-fgvtuun3v",
+  "siteSearchAt": "2026-12-24",
+  "siteSearch": "none"
  },
  "osm:node/3056778925": {
   "id": "osm:node/3056778925",
@@ -78350,7 +78364,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "verified",
+  "status": "classified",
   "firstSeen": "2026-12-24",
   "lastSeen": "2026-12-24",
   "region": null,
@@ -78367,7 +78381,25 @@
   "checkedAt": "2026-12-24",
   "reasons": [],
   "pid": "sn-c9wqegha6",
-  "lastEvidence": "2026-12-24"
+  "lastEvidence": "2026-12-24",
+  "haiku": {
+   "verdict": "accepted",
+   "category": "cave-hotels",
+   "scope": "whole_property",
+   "confidence": 0.8,
+   "feature": "Cave hotel in Göreme, Cappadocia; the site calls the property a cave hotel, but the fetched home page does not describe how rooms are built",
+   "reason": "The official home page says the property is a cave hotel in Göreme, so it fits cave-hotels as a whole property; the rooms page was not in the evidence, so the construction detail is unconfirmed and confidence is 0.8. No reviewer question was set.",
+   "file": "data/pipeline/decisions/2026-12-24/checked.json",
+   "decidedAt": "2026-12-24",
+   "evidenceAt": "2026-12-24T07:30:26.794Z"
+  },
+  "prescreen": {
+   "action": "keep",
+   "rule": "pass",
+   "at": "2026-12-24T10:15:21.909Z",
+   "file": "data/pipeline/decisions/2026-12-24/checked.json",
+   "evidenceAt": "2026-12-24T07:30:26.794Z"
+  }
  },
  "osm:node/316649587": {
   "id": "osm:node/316649587",
@@ -83057,7 +83089,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-w44w72jqz"
+  "pid": "sn-w44w72jqz",
+  "siteSearchAt": "2026-12-24",
+  "siteSearch": "none"
  },
  "osm:node/3380941702": {
   "id": "osm:node/3380941702",
@@ -84739,7 +84773,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-72ztjaqs5"
+  "pid": "sn-72ztjaqs5",
+  "siteSearchAt": "2026-12-24",
+  "siteSearch": "none"
  },
  "osm:node/3512712993": {
   "id": "osm:node/3512712993",
@@ -88516,7 +88552,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-8qsc36nhl"
+  "pid": "sn-8qsc36nhl",
+  "siteSearchAt": "2026-12-24",
+  "siteSearch": "none"
  },
  "osm:node/3754267098": {
   "id": "osm:node/3754267098",
@@ -90257,7 +90295,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-e0f31a3ta"
+  "pid": "sn-e0f31a3ta",
+  "siteSearchAt": "2026-12-24",
+  "siteSearch": "none"
  },
  "osm:node/3897682016": {
   "id": "osm:node/3897682016",
@@ -90484,7 +90524,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-o4ffgic1h"
+  "pid": "sn-o4ffgic1h",
+  "siteSearchAt": "2026-12-24",
+  "siteSearch": "none"
  },
  "osm:node/3921155987": {
   "id": "osm:node/3921155987",
@@ -109440,7 +109482,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-0jupg73qm"
+  "pid": "sn-0jupg73qm",
+  "siteSearchAt": "2026-12-24",
+  "siteSearch": "none"
  },
  "osm:node/4755967706": {
   "id": "osm:node/4755967706",
@@ -113045,7 +113089,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-0s215w2bp"
+  "pid": "sn-0s215w2bp",
+  "siteSearchAt": "2026-12-24",
+  "siteSearch": "none"
  },
  "osm:node/4929803422": {
   "id": "osm:node/4929803422",
@@ -114305,7 +114351,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-cqim5o2r5"
+  "pid": "sn-cqim5o2r5",
+  "siteSearchAt": "2026-12-24",
+  "siteSearch": "none"
  },
  "osm:node/5009890106": {
   "id": "osm:node/5009890106",
@@ -117093,7 +117141,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-oj0qap925"
+  "pid": "sn-oj0qap925",
+  "siteSearchAt": "2026-12-24",
+  "siteSearch": "none"
  },
  "osm:node/5194050852": {
   "id": "osm:node/5194050852",
@@ -120738,7 +120788,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-od7mdthwe"
+  "pid": "sn-od7mdthwe",
+  "siteSearchAt": "2026-12-24",
+  "siteSearch": "none"
  },
  "osm:node/5365742439": {
   "id": "osm:node/5365742439",
@@ -121126,7 +121178,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-zz41kpr8z"
+  "pid": "sn-zz41kpr8z",
+  "siteSearchAt": "2026-12-24",
+  "siteSearch": "none"
  },
  "osm:node/5387615291": {
   "id": "osm:node/5387615291",
@@ -121155,7 +121209,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ehtk4p50t"
+  "pid": "sn-ehtk4p50t",
+  "siteSearchAt": "2026-12-24",
+  "siteSearch": "none"
  },
  "osm:node/5390165086": {
   "id": "osm:node/5390165086",
@@ -124270,7 +124326,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-e6o5kazsf"
+  "pid": "sn-e6o5kazsf",
+  "siteSearchAt": "2026-12-24",
+  "siteSearch": "none"
  },
  "osm:node/5565297598": {
   "id": "osm:node/5565297598",
@@ -168814,7 +168872,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-12-18",
   "region": "Central Region",
@@ -168827,13 +168885,24 @@
   },
   "checkedAt": "2026-10-03",
   "reasons": [
-   "no category evidence on official website"
+   "haiku: The only page fetched is a default web server test page with no property content, so the name 'Ivory Castle' is the only castle signal and nothing shows rooms in or near a castle; not accepted. No reviewer question was set."
   ],
   "lastEvidence": "2026-12-24",
   "noEvidence": 2,
   "noEvidenceAt": "2026-11-24T11:08:45.667Z",
   "pid": "sn-r91isdv3p",
-  "noEvidenceWhy": "website fetch failed: 0 fetch failed"
+  "noEvidenceWhy": "website fetch failed: 0 fetch failed",
+  "haiku": {
+   "verdict": "rejected",
+   "category": "castle-hotels",
+   "scope": "name_only",
+   "confidence": 0.2,
+   "feature": null,
+   "reason": "The only page fetched is a default web server test page with no property content, so the name 'Ivory Castle' is the only castle signal and nothing shows rooms in or near a castle; not accepted. No reviewer question was set.",
+   "file": "data/pipeline/decisions/2026-12-24/checked.json",
+   "decidedAt": "2026-12-24",
+   "evidenceAt": "2026-12-24T07:30:27.877Z"
+  }
  },
  "osm:node/9853919855": {
   "id": "osm:node/9853919855",
@@ -209999,7 +210068,7 @@
    "tourism": "chalet"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "classified",
   "firstSeen": "2026-12-24",
   "lastSeen": "2026-12-24",
   "region": null,
@@ -210018,7 +210087,25 @@
    "no category evidence on official website"
   ],
   "pid": "sn-r9r7e8528",
-  "lastEvidence": "2026-12-24"
+  "lastEvidence": "2026-12-24",
+  "haiku": {
+   "verdict": "needs_review",
+   "category": "treehouse-hotels",
+   "scope": "whole_property",
+   "confidence": 0.65,
+   "feature": "Treehouse ('dům na stromě', house on a tree) among forest trees; the evidence does not say whether it is built around a trunk or on stilts/pillars, and it has more than one floor",
+   "reason": "The site rents a 'dům na stromě' (house on a tree) for up to 4 guests in the forest, which fits treehouse-hotels as a whole property; the evidence does not say whether it is built around a trunk or on stilts, and it describes several floors, so confidence is 0.65 and a human check is advisable. No reviewer question was set.",
+   "file": "data/pipeline/decisions/2026-12-24/checked.json",
+   "decidedAt": "2026-12-24",
+   "evidenceAt": "2026-12-24T07:30:33.612Z"
+  },
+  "prescreen": {
+   "action": "keep",
+   "rule": "pass",
+   "at": "2026-12-24T10:15:21.909Z",
+   "file": "data/pipeline/decisions/2026-12-24/checked.json",
+   "evidenceAt": "2026-12-24T07:30:33.612Z"
+  }
  },
  "osm:way/160218747": {
   "id": "osm:way/160218747",

@@ -1,0 +1,22 @@
+[
+  { "id": "osm:node/12830621212", "url": null, "title": null, "why": "No official site found; results had only unrelated Carrasco or Cuevas pages." },
+  { "id": "osm:node/12830621214", "url": null, "title": null, "why": "No official site found; the only cave-stay hit was a different Galera property (El Mirador)." },
+  { "id": "osm:node/12848852908", "url": null, "title": null, "why": "No official site found; results were rural cabin listings and the cave attraction, not this property." },
+  { "id": "osm:node/13264659183", "url": null, "title": null, "why": "Only third-party booking and Airbnb listings for the cave apartment; the town site is not the property's own." },
+  { "id": "osm:node/13265035507", "url": null, "title": null, "why": "No results named this cave accommodation; the hits were other caves and Ventanas pages." },
+  { "id": "osm:node/2360186251", "url": null, "title": null, "why": "Only booking listings and a restaurant for La Cueva, with no confirmed Rioja Alavesa property site." },
+  { "id": "osm:node/3055077100", "url": null, "title": null, "why": "Only listing sites for the San Marcos 58 cave houses; the cuevascastillejar.com domain was mentioned in text, not returned as a result." },
+  { "id": "osm:node/3377082112", "url": null, "title": null, "why": "No result for this cave house in Castrojeriz; hits were other rural houses in town." },
+  { "id": "osm:node/3501755898", "url": null, "title": null, "why": "Only booking and aggregator listings for El Guindas; the official link was not returned in the results." },
+  { "id": "osm:node/3752356827", "url": null, "title": null, "why": "Only a tourism-portal listing and a different Elciego property; no own site found." },
+  { "id": "osm:node/3894322897", "url": null, "title": null, "why": "Only booking and directory listings for Cueva Ahumada; no own site returned." },
+  { "id": "osm:node/3915053028", "url": null, "title": null, "why": "The cuevasdelzenete.com domain appeared only inside a third-party directory listing, not as a search result from the property itself." },
+  { "id": "osm:node/4755297122", "url": null, "title": null, "why": "Only booking and aggregator listings for Cueva El Duende; no own site returned." },
+  { "id": "osm:node/4927573921", "url": null, "title": null, "why": "No official site for this Gáldar property; hits were Airbnb, Expedia and other third-party listings." },
+  { "id": "osm:node/5007509813", "url": null, "title": null, "why": "Only an Exploreo listing for Cueva Aguila with no website; the cuevasdelaguila.com result is a different attraction in Ávila." },
+  { "id": "osm:node/5191268670", "url": null, "title": null, "why": "Domains www.almagruz.es and www.cuevasalmagruz.com appeared only in a geopark listing and a PDF, not as the property's own site, and were not opened." },
+  { "id": "osm:node/5365604222", "url": null, "title": null, "why": "Only Hostelz, Lonely Planet and Airbnb listings for the Artenara hostel; no own site returned." },
+  { "id": "osm:node/5387615290", "url": null, "title": null, "why": "Only booking and rental listings naming operator Artenatur; no property-owned site returned." },
+  { "id": "osm:node/5387615291", "url": null, "title": null, "why": "Only booking and rental listings, and a TripAligner 'Official website' label without its URL." },
+  { "id": "osm:node/5559727921", "url": null, "title": null, "why": "Only Hostelz, Lonely Planet, Culture Trip and Airbnb listings; no own site returned." }
+]
