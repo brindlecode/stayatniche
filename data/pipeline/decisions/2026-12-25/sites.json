@@ -1,0 +1,22 @@
+[
+  { "id": "osm:node/6177112035", "url": null, "title": null, "why": "Only booking and rental listing sites in the results; no own site found." },
+  { "id": "osm:node/7629979255", "url": null, "title": null, "why": "Only a Komoot hiking page and tourism pages that do not name the cave's own site." },
+  { "id": "osm:node/940892961", "url": null, "title": null, "why": "Only a third-party listing mentions hotellacueva.com; the hotel is marketed as La Cueva Park and the domain was not confirmed." },
+  { "id": "osm:node/9566457856", "url": null, "title": null, "why": "Only booking and directory listings; no own site found in two searches." },
+  { "id": "osm:node/9826425748", "url": null, "title": null, "why": "Only the Turismo Asturias listing and booking pages; no own albergue site found, contact is under a related hotel's email domain." },
+  { "id": "osm:node/9849925585", "url": null, "title": null, "why": "Only booking and rural-house directory listings; no own site found in two searches." },
+  { "id": "osm:way/1043834255", "url": null, "title": null, "why": "Only Komoot and hiking pages; the refuge itself could not be confirmed." },
+  { "id": "osm:way/1423118101", "url": null, "title": null, "why": "Only hiking and hut directory pages; no official refuge site found." },
+  { "id": "osm:way/171967369", "url": null, "title": null, "why": "Regional tourism listing names casonadesotoscueva.com, but that homepage was not retrieved or verified, so it is not accepted." },
+  { "id": "osm:way/179984604", "url": null, "title": null, "why": "Only campsite directory listings; the operator's own site was not found." },
+  { "id": "osm:way/359175663", "url": null, "title": null, "why": "Only hut directory and hiking pages; no official site found." },
+  { "id": "osm:way/434884586", "url": null, "title": null, "why": "Only a Vrbo rental listing for Casa Cavero; no own site found." },
+  { "id": "osm:way/505395411", "url": null, "title": null, "why": "Only the regional tourism listing and camping directories; no campsite-owned site found." },
+  { "id": "osm:way/610246100", "url": null, "title": null, "why": "Only booking and holiday-rental listings; no own site found." },
+  { "id": "osm:way/692605739", "url": null, "title": null, "why": "Only news, blog and tourism articles about the cave; no official site for this camping area found." },
+  { "id": "osm:way/71902242", "url": null, "title": null, "why": "Only hut directory and Komoot pages; no official site found." },
+  { "id": "osm:way/889030931", "url": null, "title": null, "why": "Only Komoot pages and unrelated Cueva Serena listings; no official site found." },
+  { "id": "osm:way/938880536", "url": null, "title": null, "why": "No results mention this cave; only the general Aras de los Olmos guide was found." },
+  { "id": "osm:node/10035873385", "url": null, "title": null, "why": "Only booking listings and a tour page with a similar name; no own site confirmed." },
+  { "id": "osm:node/11220795845", "url": null, "title": null, "why": "Only Hostelworld, Hotels.com and similar booking listings; no own hostel site found." }
+]
