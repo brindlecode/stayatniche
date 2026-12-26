@@ -1,0 +1,102 @@
+{
+ "id": "osm:node/14441519070",
+ "name": "Divan jungle lodge",
+ "queueStatus": "verified",
+ "queueCategory": "jungle-lodges",
+ "categories": [
+  "jungle-lodges"
+ ],
+ "lat": 10.4360388,
+ "lng": -84.6342803,
+ "country": "Costa Rica",
+ "city": "Peñas Blancas",
+ "region": "Alajuela Province",
+ "osm": {
+  "tourism": "hotel"
+ },
+ "wikidata": null,
+ "wikidataDescription": null,
+ "website": "https://www.divanjunglelodge.com",
+ "websiteSource": "map",
+ "fetchedAt": "2026-12-14T15:51:27.808Z",
+ "pages": [
+  {
+   "url": "https://www.divanjunglelodge.com/en/",
+   "kind": "home",
+   "title": "Divan Jungle Lodge - Alajuela",
+   "description": "Book online safely at Divan Jungle Lodge with discounted rates. We offer the best accommodation in Alajuela. Cheapest rates available directly from us!",
+   "text": "Divan Jungle Lodge - Alajuela\nen es\n-->\n🌿 Welcome to Divan Jungle Lodge\n🌿 Welcome to Divan Jungle Lodge\nExperience the magic of La Fortuna at Divan Jungle Lodge, a peaceful retreat surrounded by rainforest and close to Arenal Volcano, waterfalls, hot springs, and amazing adventures. Enjoy comfort, relaxation, and the true Costa Rican vibe in a beautiful natural setting. 🌴✨\nRooms\nView All\nprice from @r_currency@ @r_curr_price@\nper night @r_currency@ @r_price@\n@r_so_title@\n@r_name@\nDiscover Book Now\nExplore our location Google Maps is hidden to reduce page load time. Click to view.\nExplore our location Google Maps is hidden to reduce page load time. Click to view.\nLocation\nDivan Jungle Lodge is perfectly located in La Fortuna, surrounded by lush rainforest and just minutes away from the area’s best natural attractions. Set in Proyecto Sueño de Reyes, you’ll be close to Arenal Volcano, beautiful waterfalls, relaxing hot springs, and thrilling adventure parks. It’s the ideal spot for travelers who want to explore, unwind, and enjoy the real Costa Rican experience, with stunning scenery and easy access to everything La Fortuna has to offer.\n🇺🇸 Tourist Attractions\nArenal Volcano – The most iconic landmark in La Fortuna with breathtaking scenery.\nArenal Volcano National Park – Trails, wildlife, and unforgettable views of the volcano.\nLa Fortuna Waterfall – A stunning waterfall surrounded by pure tropical nature.\nHot Springs – Total relaxation in natural thermal waters wrapped in rainforest beauty.\nHanging Bridges – Walk above the jungle canopy with amazing panoramic views.\nLake Arenal – Perfect for scenic tours, photos, and unforgettable sunsets.\nAdventure Tours – Zip-lining, ATV, rafting and thrilling outdoor experiences.\nWildlife Refuges – Home to exotic animals, tropical birds, and rich biodiversity.\nNight Tours – Discover the fascinating wildlife that awakens after dark.\nLa Fortuna Town – Local culture, great food, shops, and a friendly Costa Rican vibe.\nMore Details\nInstagram\n© 2025. Divan Jungle Lodge in La Fortuna, Alajuela, Costa Rica.\nAll rights reserved.\nVisit Hotellink Solutions",
+   "captions": [
+    "Divan Jungle Lodge - Logo Full"
+   ]
+  },
+  {
+   "url": "https://www.divanjunglelodge.com/en/location",
+   "kind": "sub",
+   "label": "Location",
+   "title": "Location in Alajuela - Divan Jungle Lodge",
+   "text": "Location in Alajuela - Divan Jungle Lodge\nen es\n📍Location\nDivan Jungle Lodge is perfectly located in La Fortuna, surrounded by lush rainforest and just minutes away from the area’s best natural attractions. Set in Proyecto Sueño de Reyes, you’ll be close to Arenal Volcano, beautiful waterfalls, relaxing hot springs, and thrilling adventure parks. It’s the ideal spot for travelers who want to explore, unwind, and enjoy the real Costa Rican experience, with stunning scenery and easy access to everything La Fortuna has to offer.\n🇺🇸 Tourist Attractions\nArenal Volcano – The most iconic landmark in La Fortuna with breathtaking scenery.\nArenal Volcano National Park – Trails, wildlife, and unforgettable views of the volcano.\nLa Fortuna Waterfall – A stunning waterfall surrounded by pure tropical nature.\nHot Springs – Total relaxation in natural thermal waters wrapped in rainforest beauty.\nHanging Bridges – Walk above the jungle canopy with amazing panoramic views.\nLake Arenal – Perfect for scenic tours, photos, and unforgettable sunsets.\nAdventure Tours – Zip-lining, ATV, rafting and thrilling outdoor experiences.\nWildlife Refuges – Home to exotic animals, tropical birds, and rich biodiversity.\nNight Tours – Discover the fascinating wildlife that awakens after dark.\nLa Fortuna Town – Local culture, great food, shops, and a friendly Costa Rican vibe.\nFind Us\nAddress: proyecto sueno de reyes, 150 mts surieste 50 mts suroeste de Arenal gold, Provincia de Alajuela, La Fortuna, 21007, Alajuela, La Fortuna de San Ca, Costa Rica\nPhone: +506 8364 3720\nExplore our location Google Maps is hidden to reduce page load time. Click to view.\nExplore our location Google Maps is hidden to reduce page load time. Click to view.\nInstagram\n© 2025. Divan Jungle Lodge in La Fortuna, Alajuela, Costa Rica.\nAll rights reserved.\nVisit Hotellink Solutions",
+   "captions": [
+    "Divan Jungle Lodge - Logo Full"
+   ]
+  }
+ ],
+ "jsonLd": [
+  {
+   "@type": "Hotel",
+   "name": "Divan Jungle Lodge",
+   "description": "Experience the magic of La Fortuna at Divan Jungle Lodge, a peaceful retreat surrounded by rainforest and close to Arenal Volcano, waterfalls, hot springs, and amazing adventures. Enjoy comfort, relaxation, and the true Costa Rican vibe in a beautiful natural setting. 🌴✨",
+   "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CR",
+    "addressLocality": "",
+    "addressRegion": "La Fortuna de San Ca",
+    "postalCode": "21007",
+    "streetAddress": "proyecto sueno de reyes, 150 mts surieste 50 mts suroeste de Arenal gold, Provincia de Alajuela, La Fortuna, 21007"
+   },
+   "telephone": "+50683643720",
+   "starRating": {
+    "@type": "Rating",
+    "ratingValue": "0"
+   },
+   "numberOfRooms": "5",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "10.436072975817",
+    "longitude": "-84.634353544179"
+   },
+   "url": "https://divanjunglelodge.com"
+  },
+  {
+   "@type": "Hotel",
+   "name": "Divan Jungle Lodge",
+   "description": "Experience the magic of La Fortuna at Divan Jungle Lodge, a peaceful retreat surrounded by rainforest and close to Arenal Volcano, waterfalls, hot springs, and amazing adventures. Enjoy comfort, relaxation, and the true Costa Rican vibe in a beautiful natural setting. 🌴✨",
+   "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CR",
+    "addressLocality": "",
+    "addressRegion": "La Fortuna de San Ca",
+    "postalCode": "21007",
+    "streetAddress": "proyecto sueno de reyes, 150 mts surieste 50 mts suroeste de Arenal gold, Provincia de Alajuela, La Fortuna, 21007"
+   },
+   "telephone": "+50683643720",
+   "starRating": {
+    "@type": "Rating",
+    "ratingValue": "0"
+   },
+   "numberOfRooms": "5",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "10.436072975817",
+    "longitude": "-84.634353544179"
+   },
+   "url": "https://divanjunglelodge.com"
+  }
+ ],
+ "wikipedia": null,
+ "notes": [],
+ "reviewerQuestion": null,
+ "finalUrl": "https://www.divanjunglelodge.com/en/",
+ "httpStatus": 200,
+ "htmlLang": "en"
+}
