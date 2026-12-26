@@ -1,0 +1,39 @@
+[
+ {
+  "id": "osm:relation/6923604",
+  "is_lodging": true,
+  "operating_status": "seasonal",
+  "category": "castle-hotels",
+  "also_fits": [],
+  "niche_scope": "whole_property",
+  "niche_unit_count": null,
+  "niche_feature": "Rooms and suites inside a Neo-Gothic castle, plus a Palazzo and former Stables on the same estate, near Lake Maggiore",
+  "category_quote": "Discover the joy of sleeping in a castle in the heart of Piedmont.",
+  "confidence": 0.9,
+  "red_flags": [],
+  "other_niche_type": null,
+  "official_name": "Castello Dal Pozzo",
+  "property_type": "hotel",
+  "address": "Via Visconti 8 28040 Oleggio Castello (NO) – Italia",
+  "room_count": null,
+  "amenities": [
+   {"text": "Outdoor pool", "quote": "Restaurants @lefiefrestaurant @dangardenlounge, outdoor pool @folialife, weddings @castellodalpozzoweddings & events."},
+   {"text": "Restaurants and bars", "quote": "Restaurants @lefiefrestaurant @dangardenlounge, outdoor pool @folialife, weddings @castellodalpozzoweddings & events."},
+   {"text": "Historic park", "quote": "Surrounded by a centuries-old park and overlooking the shimmering blue of the lake"},
+   {"text": "Wedding and meeting venues", "quote": "Whether it’s a fairytale wedding surrounded by the greenery of our historic park, or an exclusive corporate meeting"}
+  ],
+  "highlights": [
+   {"text": "Neo-Gothic castle built in the 19th century, with towers, arches and frescoes", "quote": "Our 5-star resort blends the noble charm of a Neo-Gothic castle with the contemporary comfort of a luxury destination."},
+   {"text": "Lake view suites on the upper floor of the Castle", "quote": "located on the upper floor of the Castle, offering panoramic views of the lake"},
+   {"text": "Infinity pool and pool bar opened in 2019", "quote": "Opening of the open-air wellness area: infinity pool and Folia Pool Bar"},
+   {"text": "Resident ghost legend of Barbara", "quote": "Who knows—you might even meet our beloved Barbara, the Castle’s resident ghost."}
+  ],
+  "season": {"text": "Closed for the winter break; reopens 25 March 2027", "quote": "The resort is closed for the winter break and reopens on 25 March 2027."},
+  "check_in": null,
+  "check_out": null,
+  "access": {"text": "About 25 minutes from Milan Malpensa airport", "quote": "25 minutes from Milan Malpensa International Airport"},
+  "audience": "unknown",
+  "best_for": ["romantic weekends", "family holidays", "business travel", "weddings"],
+  "reason": "The site describes rooms and suites set within a Neo-Gothic castle, Palazzo and Stables on the Oleggio Castello estate, so the castle is the stay itself; the site is a search result but matches the property name and place, and it is seasonal (closed for winter until 25 March 2027)."
+ }
+]

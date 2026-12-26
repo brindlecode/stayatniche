@@ -15134,7 +15134,7 @@
   ],
   "lat": 38.2544821,
   "lng": 15.7169483,
-  "website": null,
+  "website": "https://lepiccolegrotte.it/",
   "wikidata": null,
   "country": "Italy",
   "city": "Scilla",
@@ -15153,7 +15153,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-50uumalt2"
+  "pid": "sn-50uumalt2",
+  "siteSearchAt": "2026-12-26",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/11710389820": {
   "id": "osm:node/11710389820",
@@ -20707,7 +20710,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-gnuaw88zq"
+  "pid": "sn-gnuaw88zq",
+  "siteSearchAt": "2026-12-26",
+  "siteSearch": "none"
  },
  "osm:node/12147232766": {
   "id": "osm:node/12147232766",
@@ -21457,7 +21462,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-1z65h5yry"
+  "pid": "sn-1z65h5yry",
+  "siteSearchAt": "2026-12-26",
+  "siteSearch": "none"
  },
  "osm:node/1218453523": {
   "id": "osm:node/1218453523",
@@ -21930,7 +21937,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-cgpkhl4za"
+  "pid": "sn-cgpkhl4za",
+  "siteSearchAt": "2026-12-26",
+  "siteSearch": "none"
  },
  "osm:node/1225231143": {
   "id": "osm:node/1225231143",
@@ -57761,7 +57770,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-7x2ioygt0"
+  "pid": "sn-7x2ioygt0",
+  "siteSearchAt": "2026-12-26",
+  "siteSearch": "none"
  },
  "osm:node/1819126073": {
   "id": "osm:node/1819126073",
@@ -63246,7 +63257,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ym2emuyze"
+  "pid": "sn-ym2emuyze",
+  "siteSearchAt": "2026-12-26",
+  "siteSearch": "none"
  },
  "osm:node/2273132466": {
   "id": "osm:node/2273132466",
@@ -65062,7 +65075,7 @@
   ],
   "lat": 40.8759635,
   "lng": 17.1517849,
-  "website": null,
+  "website": "http://www.centrogrottehotel.it/",
   "wikidata": null,
   "country": "Italy",
   "city": "Castellana Grotte",
@@ -65081,7 +65094,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-z6kohxxi9"
+  "pid": "sn-z6kohxxi9",
+  "siteSearchAt": "2026-12-26",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/2409846200": {
   "id": "osm:node/2409846200",
@@ -67808,7 +67824,7 @@
   ],
   "lat": 40.6398155,
   "lng": 16.5944951,
-  "website": null,
+  "website": "https://www.terradeisassi.com/",
   "wikidata": null,
   "country": "Italy",
   "city": "Matera",
@@ -67827,7 +67843,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-msycwyl48"
+  "pid": "sn-msycwyl48",
+  "siteSearchAt": "2026-12-26",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/2557786781": {
   "id": "osm:node/2557786781",
@@ -76277,7 +76296,7 @@
   ],
   "lat": 40.3365182,
   "lng": 17.7291065,
-  "website": null,
+  "website": "https://www.masseriagrottella.it/",
   "wikidata": null,
   "country": "Italy",
   "city": "Avetrana",
@@ -76296,7 +76315,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-nej59ospc"
+  "pid": "sn-nej59ospc",
+  "siteSearchAt": "2026-12-26",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/3081359024": {
   "id": "osm:node/3081359024",
@@ -99970,7 +99992,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-h0kqwcow2"
+  "pid": "sn-h0kqwcow2",
+  "siteSearchAt": "2026-12-26",
+  "siteSearch": "none"
  },
  "osm:node/4346909145": {
   "id": "osm:node/4346909145",
@@ -106707,7 +106731,7 @@
   ],
   "lat": 44.1702164,
   "lng": 9.6117518,
-  "website": null,
+  "website": "http://www.lagrottaazzurra.com/home.html",
   "wikidata": null,
   "country": "Italy",
   "city": "Levanto",
@@ -106727,7 +106751,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-fom5r3tgi"
+  "pid": "sn-fom5r3tgi",
+  "siteSearchAt": "2026-12-26",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/4621455069": {
   "id": "osm:node/4621455069",
@@ -109822,7 +109849,7 @@
   ],
   "lat": 44.822348,
   "lng": 10.9951743,
-  "website": null,
+  "website": "https://www.hotelcavezzo.it/",
   "wikidata": null,
   "country": "Italy",
   "city": "Cavezzo",
@@ -109841,7 +109868,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-pkkvkrlrb"
+  "pid": "sn-pkkvkrlrb",
+  "siteSearchAt": "2026-12-26",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/4773373073": {
   "id": "osm:node/4773373073",
@@ -116970,7 +117000,7 @@
   ],
   "lat": 43.1245732,
   "lng": 13.5465917,
-  "website": null,
+  "website": "http://www.isassidisangiuseppe.it/en/",
   "wikidata": null,
   "country": "Italy",
   "city": "Montegiorgio",
@@ -116989,7 +117019,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-maabvzzwg"
+  "pid": "sn-maabvzzwg",
+  "siteSearchAt": "2026-12-26",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/5180364552": {
   "id": "osm:node/5180364552",
@@ -125764,7 +125797,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-owrlim5ky"
+  "pid": "sn-owrlim5ky",
+  "siteSearchAt": "2026-12-26",
+  "siteSearch": "none"
  },
  "osm:node/5656921625": {
   "id": "osm:node/5656921625",
@@ -128729,7 +128764,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-4fqiao523"
+  "pid": "sn-4fqiao523",
+  "siteSearchAt": "2026-12-26",
+  "siteSearch": "none"
  },
  "osm:node/5858283521": {
   "id": "osm:node/5858283521",
@@ -132111,7 +132148,7 @@
   ],
   "lat": 45.0758068,
   "lng": 7.7297884,
-  "website": null,
+  "website": "https://www.hotelpontesassi.com/",
   "wikidata": null,
   "country": "Italy",
   "city": "Turin",
@@ -132131,7 +132168,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-8418niigj"
+  "pid": "sn-8418niigj",
+  "siteSearchAt": "2026-12-26",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/6103024065": {
   "id": "osm:node/6103024065",
@@ -137871,7 +137911,7 @@
   ],
   "lat": 40.667198,
   "lng": 16.609775,
-  "website": null,
+  "website": "https://hotelsassi.it/en",
   "wikidata": null,
   "country": "Italy",
   "city": "Matera",
@@ -137891,7 +137931,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-gyk2nre4p"
+  "pid": "sn-gyk2nre4p",
+  "siteSearchAt": "2026-12-26",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/6485299233": {
   "id": "osm:node/6485299233",
@@ -137901,7 +137944,7 @@
   ],
   "lat": 40.667902,
   "lng": 16.609776,
-  "website": null,
+  "website": "https://www.fraisassiresidence.com/",
   "wikidata": null,
   "country": "Italy",
   "city": "Matera",
@@ -137921,7 +137964,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-3zrg0vi0g"
+  "pid": "sn-3zrg0vi0g",
+  "siteSearchAt": "2026-12-26",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/6485319926": {
   "id": "osm:node/6485319926",
@@ -137931,7 +137977,7 @@
   ],
   "lat": 40.662891,
   "lng": 16.611299,
-  "website": null,
+  "website": "https://www.aquatiohotel.com/en/",
   "wikidata": null,
   "country": "Italy",
   "city": "Matera",
@@ -137951,7 +137997,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-dz8tytb94"
+  "pid": "sn-dz8tytb94",
+  "siteSearchAt": "2026-12-26",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/6485319930": {
   "id": "osm:node/6485319930",
@@ -137961,7 +138010,7 @@
   ],
   "lat": 40.66491,
   "lng": 16.6114,
-  "website": null,
+  "website": "https://www.caveosohotel.com/index_en.html",
   "wikidata": null,
   "country": "Italy",
   "city": "Matera",
@@ -137981,7 +138030,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-c4vp2wm92"
+  "pid": "sn-c4vp2wm92",
+  "siteSearchAt": "2026-12-26",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/6486029698": {
   "id": "osm:node/6486029698",
@@ -175057,7 +175109,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "classified",
   "firstSeen": "2026-10-02",
   "lastSeen": "2026-12-25",
   "region": "Piedmont",
@@ -175075,7 +175127,32 @@
   "lastEvidence": "2026-12-26",
   "noEvidence": 1,
   "noEvidenceAt": "2026-11-26T09:39:55.595Z",
-  "noEvidenceWhy": "website fetch failed: 0 This operation was aborted"
+  "noEvidenceWhy": "website fetch failed: 0 This operation was aborted",
+  "haiku": {
+   "verdict": "accepted",
+   "category": "castle-hotels",
+   "scope": "whole_property",
+   "confidence": 0.9,
+   "feature": "Rooms and suites inside a Neo-Gothic castle, plus a Palazzo and former Stables on the same estate, near Lake Maggiore",
+   "reason": "The site describes rooms and suites set within a Neo-Gothic castle, Palazzo and Stables on the Oleggio Castello estate, so the castle is the stay itself; the site is a search result but matches the property name and place, and it is seasonal (closed for winter until 25 March 2027).",
+   "file": "data/pipeline/decisions/2026-12-26/checked.json",
+   "decidedAt": "2026-12-26",
+   "evidenceAt": "2026-12-26T07:21:54.870Z"
+  },
+  "prescreen": {
+   "action": "research",
+   "rule": "closure-hint",
+   "reason": "Kanıt yetersiz: sitede kapanış ya da uzun ara notu var; tesisin şu an açık olduğu net değil.",
+   "at": "2026-12-26T10:14:45.613Z",
+   "file": "data/pipeline/decisions/2026-12-26/checked.json",
+   "evidenceAt": "2026-12-26T07:21:54.870Z"
+  },
+  "research": {
+   "askedAt": "2026-12-26T10:14:45.613Z",
+   "note": "Ön eleme: Kanıt yetersiz: sitede kapanış ya da uzun ara notu var; tesisin şu an açık olduğu net değil.",
+   "by": "prescreen"
+  },
+  "refetch": true
  },
  "osm:relation/6949295": {
   "id": "osm:relation/6949295",

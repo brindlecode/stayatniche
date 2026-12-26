@@ -1,0 +1,22 @@
+[
+  { "id": "osm:node/11704905148", "url": "https://lepiccolegrotte.it/", "title": "Le Piccole Grotte Struttura ricettiva in Calabria", "why": "Own domain names the property and the result places it in Scilla." },
+  { "id": "osm:node/12144433744", "url": null, "title": null, "why": "Only booking, rental and Facebook listings; no own site found." },
+  { "id": "osm:node/12182723562", "url": null, "title": null, "why": "Only a sassilowcost.materaahotel.com subdomain of a look-alike booking domain, which is not accepted." },
+  { "id": "osm:node/12246596197", "url": null, "title": null, "why": "Two conflicting domains (hotelgrottepatti.it, hotelgrottemongiove.it) appear only on Facebook and directory pages; neither was confirmed as the hotel's own site." },
+  { "id": "osm:node/1816734358", "url": null, "title": null, "why": "Only an unconfirmed email domain (grandesassiere.com) and listings saying the property no longer operates as a hotel." },
+  { "id": "osm:node/2271541618", "url": null, "title": null, "why": "hotelgrottaazzurra.com appears only in directory listings and was not confirmed as the hotel's own site." },
+  { "id": "osm:node/2407008202", "url": "http://www.centrogrottehotel.it/", "title": "Centro Grotte Hotel", "why": "Own domain names the hotel and the result places it in Castellana Grotte; the page looks dated." },
+  { "id": "osm:node/2557009218", "url": "https://www.terradeisassi.com/", "title": "Agriturism Terra dei Sassi - Matera", "why": "Own domain names the farm and the result places it in Matera." },
+  { "id": "osm:node/3080727781", "url": "https://www.masseriagrottella.it/", "title": "Hotel Sala Ricevimenti MASSERIA GROTTELLA Agriturismo Centro Benessere Avetrana Taranto Salento Puglia", "why": "Own domain names the masseria and the result places it in Avetrana." },
+  { "id": "osm:node/4344131800", "url": null, "title": null, "why": "Only vacation rental and property listing sites in the results." },
+  { "id": "osm:node/4621414375", "url": "http://www.lagrottaazzurra.com/home.html", "title": "B&B La Grotta Azzurra", "why": "Own domain names the B&B and the result places it in Levanto." },
+  { "id": "osm:node/4771207986", "url": "https://www.hotelcavezzo.it/", "title": "Hotel Cavezzo", "why": "Own domain names the hotel and the result places it in Cavezzo." },
+  { "id": "osm:node/5179763875", "url": "http://www.isassidisangiuseppe.it/en/", "title": "Homepage - I Sassi di San Giuseppe", "why": "Own domain names the farm and the result places it in Montegiorgio." },
+  { "id": "osm:node/5656591069", "url": null, "title": null, "why": "Only a regional park listing and booking pages; no own site found for the hostel." },
+  { "id": "osm:node/5854133577", "url": null, "title": null, "why": "Candidate is a town name, not a property; results were only municipal-level or listing pages." },
+  { "id": "osm:node/6096982917", "url": "https://www.hotelpontesassi.com/", "title": "Homepage - Hotel Ponte Sassi", "why": "Own domain names the hotel and the result places it in Turin." },
+  { "id": "osm:node/6485299231", "url": "https://hotelsassi.it/en", "title": "Welcome to the Hotel Sassi in Matera", "why": "Own domain names the hotel and the result places it in Matera." },
+  { "id": "osm:node/6485299233", "url": "https://www.fraisassiresidence.com/", "title": "Fra i Sassi Residence", "why": "Own domain names the residence and the result places it in Matera." },
+  { "id": "osm:node/6485319926", "url": "https://www.aquatiohotel.com/en/", "title": "5 star hotel in puglia", "why": "Own domain names the Aquatio hotel, which is operated by Greenblu; the page title is unhelpful but the place matches Matera." },
+  { "id": "osm:node/6485319930", "url": "https://www.caveosohotel.com/index_en.html", "title": "Caveoso Hotel", "why": "Own domain names the hotel and the result places it in Matera." }
+]
