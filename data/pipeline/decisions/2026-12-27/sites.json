@@ -1,0 +1,22 @@
+[
+  { "id": "osm:node/6761811395", "url": null, "title": null, "why": "Only booking and holiday-rental listings in the results, no property-owned site." },
+  { "id": "osm:node/6793607186", "url": null, "title": null, "why": "Only booking and travel listings in the results; a TripAligner page mentions an official link but gives no URL." },
+  { "id": "osm:node/7082259222", "url": null, "title": null, "why": "Only Hotels.com, Expedia, Kayak and similar listings in the results." },
+  { "id": "osm:node/7630605166", "url": null, "title": null, "why": "Only booking listings in the results, which place the property in Cassibile rather than Siracusa." },
+  { "id": "osm:node/8694296283", "url": null, "title": null, "why": "Domain www.resort-naturista-grottamiranda.com appears only as text in third-party listings, never as a search result, so it could not be confirmed as the property's own site." },
+  { "id": "osm:node/8842309521", "url": null, "title": null, "why": "Only booking and aggregator listings in the results." },
+  { "id": "osm:node/9847977316", "url": null, "title": null, "why": "Only Expedia, Marriott, Airbnb and similar listings in the results." },
+  { "id": "osm:node/9874648409", "url": null, "title": null, "why": "Only booking listings and the Visit Matera tourism site, which is not the property's own site." },
+  { "id": "osm:node/9874661403", "url": null, "title": null, "why": "No property-specific result; only generic Matera pages and an unrelated 2017 exhibition." },
+  { "id": "osm:node/9874717990", "url": null, "title": null, "why": "Only third-party listings in the results." },
+  { "id": "osm:node/9907330750", "url": null, "title": null, "why": "The name does not appear in any result; the Matera sites returned belong to other businesses." },
+  { "id": "osm:node/9948049200", "url": null, "title": null, "why": "Domain www.lagrottahotel-castiglione.com appears only in a venue directory and a second search did not return it, so it could not be confirmed." },
+  { "id": "osm:way/1134511914", "url": null, "title": null, "why": "Same hotel as the other Castiglione entry; the only domain comes from a directory listing and was not confirmed by search." },
+  { "id": "osm:way/1202895940", "url": null, "title": null, "why": "Only booking listings for Podere Le Grotte; the one website given is an unrelated-looking domain." },
+  { "id": "osm:way/140874656", "url": null, "title": null, "why": "Domain www.lagrottahotelvr.it appears only in a meetings directory and a second search did not return it, so it could not be confirmed." },
+  { "id": "osm:way/166858747", "url": null, "title": null, "why": "No result for this colonia; the search returned unrelated Tuscan farm and wine pages." },
+  { "id": "osm:way/178473834", "url": null, "title": null, "why": "The results concern Grottammare in the Marche, not a property in Jesolo; no property site was found." },
+  { "id": "osm:way/181065530", "url": null, "title": null, "why": "No result names this property; the results show only other Grosio-area places and a rock-engraving park." },
+  { "id": "osm:way/223795549", "url": null, "title": null, "why": "Only booking and hotel-aggregator listings in the results." },
+  { "id": "osm:way/231741738", "url": null, "title": null, "why": "Only booking and hotel-aggregator listings in the results." }
+]
