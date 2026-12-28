@@ -1,6 +1,6 @@
-# Bu haftanın kısa listesi (2026-W52)
+# Bu haftanın kısa listesi (2026-W53)
 
-Onaylamak istediğiniz numaraları tek mesajda yazın, ör. "1 3 5-9". Listede olup seçmedikleriniz kuyrukta kalır. Liste 2026-12-21 tarihinde, onay bekleyen 506 aday arasından sıralandı.
+Onaylamak istediğiniz numaraları tek mesajda yazın, ör. "1 3 5-9". Listede olup seçmedikleriniz kuyrukta kalır. Liste 2026-12-28 tarihinde, onay bekleyen 511 aday arasından sıralandı.
 
 | # | Otel | Yer | Kategori | Niş özelliği | Kaynak | Komisyonlu bağlantı | Durum |
 |---|---|---|---|---|---|---|---|

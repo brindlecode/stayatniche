@@ -1,0 +1,122 @@
+[
+ {
+  "id": "osm:way/326632418",
+  "url": null,
+  "title": null,
+  "why": "No official site found; results were only hiking and wilderness-hut listings."
+ },
+ {
+  "id": "osm:way/35212334",
+  "url": null,
+  "title": null,
+  "why": "Only tourism listings and sponsored articles; no site of the malga itself."
+ },
+ {
+  "id": "osm:way/513290698",
+  "url": null,
+  "title": null,
+  "why": "Results were unrelated (Coccaglio wineries and other towns), no match for this colonia."
+ },
+ {
+  "id": "osm:way/758477526",
+  "url": null,
+  "title": null,
+  "why": "Only Airbnb, Expedia and generic Varzi listings; no property site."
+ },
+ {
+  "id": "osm:way/865591539",
+  "url": null,
+  "title": null,
+  "why": "Only booking-platform listings and an unrelated Roman villa site."
+ },
+ {
+  "id": "osm:node/10033855269",
+  "url": null,
+  "title": null,
+  "why": "Only booking and listing sites for Hector Cave House in Oia."
+ },
+ {
+  "id": "osm:node/10090064424",
+  "url": null,
+  "title": null,
+  "why": "Only booking and listing sites for Menias Cave House."
+ },
+ {
+  "id": "osm:node/12279062901",
+  "url": null,
+  "title": null,
+  "why": "Only aggregator and listing pages for Rafael's Mediteranian Cave Suites."
+ },
+ {
+  "id": "osm:node/13542410901",
+  "url": null,
+  "title": null,
+  "why": "Only Airbnb, Vrbo and Expedia listings for Elias Cave House."
+ },
+ {
+  "id": "osm:node/13586416802",
+  "url": null,
+  "title": null,
+  "why": "only a booking aggregator page (hotelsofsantorini.com)"
+ },
+ {
+  "id": "osm:node/1772825035",
+  "url": null,
+  "title": null,
+  "why": "Only results for the Theopetra archaeological cave and an unrelated campsite; no property site."
+ },
+ {
+  "id": "osm:node/1838715703",
+  "url": null,
+  "title": null,
+  "why": "Only Expedia, Hotels.com and similar booking listings for Aris Caves."
+ },
+ {
+  "id": "osm:node/3842353546",
+  "url": null,
+  "title": null,
+  "why": "Naxos tourism portal page (naxos.gr) and booking sites only; not the property's own domain."
+ },
+ {
+  "id": "osm:node/6250161309",
+  "url": null,
+  "title": null,
+  "why": "Zakynthos property; only booking and directory sites in the results"
+ },
+ {
+  "id": "osm:node/9697534917",
+  "url": null,
+  "title": null,
+  "why": "Only Airbnb and booking-platform listings; several similarly named properties, none with own site."
+ },
+ {
+  "id": "osm:node/9982981117",
+  "url": null,
+  "title": null,
+  "why": "Only booking and listing sites for Opsis Cave House."
+ },
+ {
+  "id": "osm:way/667533688",
+  "url": null,
+  "title": null,
+  "why": "Zakynthos property; only booking and directory sites in the results"
+ },
+ {
+  "id": "osm:node/10111179351",
+  "url": null,
+  "title": null,
+  "why": "Only similarly named Merzouga camps on booking platforms; no site for Africa Desert Camp."
+ },
+ {
+  "id": "osm:node/11394574972",
+  "url": null,
+  "title": null,
+  "why": "Only Lodging World and booking listings; no official Hotel Sahara site in Asilah."
+ },
+ {
+  "id": "osm:node/11554479153",
+  "url": null,
+  "title": null,
+  "why": "Only Expedia, Travelocity and similar listings for Sahara Sky Luxury Camp."
+ }
+]
