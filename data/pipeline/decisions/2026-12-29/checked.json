@@ -1,0 +1,50 @@
+[
+ {
+  "id": "osm:way/1594899298",
+  "is_lodging": true,
+  "operating_status": "open",
+  "category": "safari-lodges",
+  "also_fits": [],
+  "niche_scope": "whole_property",
+  "niche_unit_count": 2,
+  "niche_feature": "Two luxury tented safari camps in the Serengeti and Tarangire, Tanzania; game drives not stated.",
+  "category_quote": "Two intimate luxury tented camps inside Tanzania's most iconic wildlife destinations.",
+  "confidence": 0.8,
+  "red_flags": [],
+  "other_niche_type": null,
+  "official_name": "Conserve Safari",
+  "property_type": "camp",
+  "address": null,
+  "room_count": null,
+  "amenities": [
+   {
+    "text": "Gourmet meals and fine wines",
+    "quote": "Crisp linens, local décor, gourmet meals and fine wines."
+   }
+  ],
+  "highlights": [
+   {
+    "text": "Serengeti camp set deep inside the park",
+    "quote": "Set deep inside the park, where wildlife moves freely across an untouched landscape."
+   },
+   {
+    "text": "Tarangire camp among 600-year-old baobabs",
+    "quote": "Nestled among 600-year-old baobabs."
+   },
+   {
+    "text": "Elephant herd views from a private deck",
+    "quote": "Watch elephant herds of up to 300 from your private deck."
+   }
+  ],
+  "season": null,
+  "check_in": null,
+  "check_out": null,
+  "access": null,
+  "audience": "unknown",
+  "best_for": [],
+  "reason": "Two luxury tented camps in Serengeti and Tarangire wildlife areas fit safari-lodges; the site does not explicitly mention game drives, but the camps are tented lodges inside wildlife destinations. No reviewer question was set.",
+  "evidenceAt": "2026-12-29T08:24:56.609Z",
+  "verdict": "accepted",
+  "dropped": []
+ }
+]

@@ -5117,7 +5117,7 @@
    "stars": "5"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-24",
   "region": null,
@@ -25406,7 +25406,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-8x2ll0j69"
+  "pid": "sn-8x2ll0j69",
+  "siteSearchAt": "2026-12-29",
+  "siteSearch": "none"
  },
  "osm:node/12520826465": {
   "id": "osm:node/12520826465",
@@ -27672,7 +27674,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-f7ne4z5ac"
+  "pid": "sn-f7ne4z5ac",
+  "siteSearchAt": "2026-12-29",
+  "siteSearch": "none"
  },
  "osm:node/12735850113": {
   "id": "osm:node/12735850113",
@@ -41178,7 +41182,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-6l33qx8ke"
+  "pid": "sn-6l33qx8ke",
+  "siteSearchAt": "2026-12-29",
+  "siteSearch": "none"
  },
  "osm:node/1370801434": {
   "id": "osm:node/1370801434",
@@ -42227,7 +42233,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-57vlhkhww"
+  "pid": "sn-57vlhkhww",
+  "siteSearchAt": "2026-12-29",
+  "siteSearch": "none"
  },
  "osm:node/13788053004": {
   "id": "osm:node/13788053004",
@@ -42256,7 +42264,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-2j2pzsard"
+  "pid": "sn-2j2pzsard",
+  "siteSearchAt": "2026-12-29",
+  "siteSearch": "none"
  },
  "osm:node/13790176349": {
   "id": "osm:node/13790176349",
@@ -44867,7 +44877,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-qt5zmh6rr"
+  "pid": "sn-qt5zmh6rr",
+  "siteSearchAt": "2026-12-29",
+  "siteSearch": "none"
  },
  "osm:node/14026259101": {
   "id": "osm:node/14026259101",
@@ -49896,7 +49908,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-03crgsn03"
+  "pid": "sn-03crgsn03",
+  "siteSearchAt": "2026-12-29",
+  "siteSearch": "none"
  },
  "osm:node/1432759551": {
   "id": "osm:node/1432759551",
@@ -51951,7 +51965,9 @@
   "reasons": [
    "no website known"
   ],
-  "pid": "sn-nznoxlxan"
+  "pid": "sn-nznoxlxan",
+  "siteSearchAt": "2026-12-29",
+  "siteSearch": "none"
  },
  "osm:node/14501206096": {
   "id": "osm:node/14501206096",
@@ -55846,7 +55862,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-52ieui1x3"
+  "pid": "sn-52ieui1x3",
+  "siteSearchAt": "2026-12-29",
+  "siteSearch": "none"
  },
  "osm:node/1747477199": {
   "id": "osm:node/1747477199",
@@ -58229,7 +58247,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-3yf90hjhq"
+  "pid": "sn-3yf90hjhq",
+  "siteSearchAt": "2026-12-29",
+  "siteSearch": "none"
  },
  "osm:node/1834415597": {
   "id": "osm:node/1834415597",
@@ -60406,7 +60426,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-q1i6qznrq"
+  "pid": "sn-q1i6qznrq",
+  "siteSearchAt": "2026-12-29",
+  "siteSearch": "none"
  },
  "osm:node/2032443729": {
   "id": "osm:node/2032443729",
@@ -60508,7 +60530,7 @@
   ],
   "lat": 31.0834194,
   "lng": -3.966609,
-  "website": null,
+  "website": "https://dwohotels.com/en/our-hotels/dwo-golden-camp-merzouga",
   "wikidata": null,
   "country": "Morocco",
   "city": "Et-taous ⵟⴰⵡⵙ الطاوس",
@@ -60527,7 +60549,10 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-pu631is8t"
+  "pid": "sn-pu631is8t",
+  "siteSearchAt": "2026-12-29",
+  "websiteSource": "search",
+  "siteSearch": "found"
  },
  "osm:node/2058615578": {
   "id": "osm:node/2058615578",
@@ -63170,7 +63195,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-dtefs4fh2"
+  "pid": "sn-dtefs4fh2",
+  "siteSearchAt": "2026-12-29",
+  "siteSearch": "none"
  },
  "osm:node/2258441580": {
   "id": "osm:node/2258441580",
@@ -63445,7 +63472,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-d0r3b8jos"
+  "pid": "sn-d0r3b8jos",
+  "siteSearchAt": "2026-12-29",
+  "siteSearch": "none"
  },
  "osm:node/2276126000": {
   "id": "osm:node/2276126000",
@@ -66367,7 +66396,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-c5jnoghck"
+  "pid": "sn-c5jnoghck",
+  "siteSearchAt": "2026-12-29",
+  "siteSearch": "none"
  },
  "osm:node/2478700563": {
   "id": "osm:node/2478700563",
@@ -71063,7 +71094,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-t9v6m5wro"
+  "pid": "sn-t9v6m5wro",
+  "siteSearchAt": "2026-12-29",
+  "siteSearch": "none"
  },
  "osm:node/278854548": {
   "id": "osm:node/278854548",
@@ -81873,7 +81906,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-owa6eq70y"
+  "pid": "sn-owa6eq70y",
+  "siteSearchAt": "2026-12-29",
+  "siteSearch": "none"
  },
  "osm:node/3306683650": {
   "id": "osm:node/3306683650",
@@ -95073,7 +95108,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-bejf20xbh"
+  "pid": "sn-bejf20xbh",
+  "siteSearchAt": "2026-12-29",
+  "siteSearch": "none"
  },
  "osm:node/4147273433": {
   "id": "osm:node/4147273433",
@@ -98648,7 +98685,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-7lz5z12ru"
+  "pid": "sn-7lz5z12ru",
+  "siteSearchAt": "2026-12-29",
+  "siteSearch": "none"
  },
  "osm:node/430366107": {
   "id": "osm:node/430366107",
@@ -99060,7 +99099,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-lyy1xib2m"
+  "pid": "sn-lyy1xib2m",
+  "siteSearchAt": "2026-12-29",
+  "siteSearch": "none"
  },
  "osm:node/4318023404": {
   "id": "osm:node/4318023404",
@@ -161481,7 +161522,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-24",
   "region": "Kilifi County",
@@ -210517,7 +210558,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "verified",
+  "status": "classified",
   "firstSeen": "2026-12-29",
   "lastSeen": "2026-12-29",
   "region": "Manyara Region",
@@ -210534,7 +210575,25 @@
   "checkedAt": "2026-12-29",
   "reasons": [],
   "pid": "sn-8v8d5jnvm",
-  "lastEvidence": "2026-12-29"
+  "lastEvidence": "2026-12-29",
+  "haiku": {
+   "verdict": "accepted",
+   "category": "safari-lodges",
+   "scope": "whole_property",
+   "confidence": 0.8,
+   "feature": "Two luxury tented safari camps in the Serengeti and Tarangire, Tanzania; game drives not stated.",
+   "reason": "Two luxury tented camps in Serengeti and Tarangire wildlife areas fit safari-lodges; the site does not explicitly mention game drives, but the camps are tented lodges inside wildlife destinations. No reviewer question was set.",
+   "file": "data/pipeline/decisions/2026-12-29/checked.json",
+   "decidedAt": "2026-12-29",
+   "evidenceAt": "2026-12-29T08:24:56.609Z"
+  },
+  "prescreen": {
+   "action": "keep",
+   "rule": "pass",
+   "at": "2026-12-29T10:14:32.861Z",
+   "file": "data/pipeline/decisions/2026-12-29/checked.json",
+   "evidenceAt": "2026-12-29T08:24:56.609Z"
+  }
  },
  "osm:way/159511221": {
   "id": "osm:way/159511221",

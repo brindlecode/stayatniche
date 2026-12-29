@@ -1,11 +1,9 @@
 # Tekrar kayıtlar
 
-Son çalışma: 2026-12-29. Bu çalışmada bulunan: 2 (onay kuyruğundan: 0). Kurallar: `pipeline/identity.mjs`.
+Son çalışma: 2026-12-29. Bu çalışmada bulunan: 0 (onay kuyruğundan: 0). Kurallar: `pipeline/identity.mjs`.
 
 | Kayıt | Durumu | Aynısı | Neden |
 |---|---|---|---|
-| Cardamom Tented Camp (`osm:node/14501206096`) | verified | Cardamom Tented Camp (`osm:way/680479448`, classified) | same official domain |
-| The Stilton Lodge (`osm:way/1205963773`) | weak | The Stilton Lodge (`osm:node/956432358`, weak) | same name |
 
 ## Olası tekrarlar (onay kuyruğunda, değiştirilmedi)
 

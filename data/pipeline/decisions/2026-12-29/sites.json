@@ -1,0 +1,22 @@
+[
+  { "id": "osm:node/14496144009", "url": null, "title": null, "why": "Only an iOverlander listing and unrelated results; no official site found." },
+  { "id": "osm:node/12514895366", "url": null, "title": null, "why": "Only booking-site listings in the results." },
+  { "id": "osm:node/12729562336", "url": null, "title": null, "why": "Only aggregator and campsite-directory listings for similarly named camps." },
+  { "id": "osm:node/13706003837", "url": null, "title": null, "why": "Only unrelated product pages and business directory entries; no official site." },
+  { "id": "osm:node/13788037802", "url": null, "title": null, "why": "Only booking-site listings for similarly named Merzouga properties, none linked to an own site." },
+  { "id": "osm:node/13788053004", "url": null, "title": null, "why": "Same name and place as the previous entry; only booking-site listings found." },
+  { "id": "osm:node/14020754403", "url": null, "title": null, "why": "Only booking-site listings for differently located camps; no own site." },
+  { "id": "osm:node/1432495222", "url": null, "title": null, "why": "Only a CamperContact campervan-stop listing; no operator site." },
+  { "id": "osm:node/1744199675", "url": null, "title": null, "why": "No property site found; results are booking aggregators for other properties." },
+  { "id": "osm:node/1834313769", "url": null, "title": null, "why": "A hotel-listing site gives a possible Adrar Hotel domain, but it is unverified and the name does not clearly match." },
+  { "id": "osm:node/2021904303", "url": null, "title": null, "why": "Only third-party booking and travel listings for Hotel Bab Sahara." },
+  { "id": "osm:node/2056814272", "url": "https://dwohotels.com/en/our-hotels/dwo-golden-camp-merzouga", "title": "DWO Golden Camp Merzouga", "why": "Operator group's own page for the Golden Camp in Merzouga, the town next to Et-taous in the same region." },
+  { "id": "osm:node/2257971049", "url": null, "title": null, "why": "Search returned only Wikipedia and directory pages for N'Kob; no site for this property." },
+  { "id": "osm:node/2274762455", "url": null, "title": null, "why": "Only booking-site and campervan-directory listings; no official site." },
+  { "id": "osm:node/2477850542", "url": null, "title": null, "why": "Only Booking and stopover listings for Riad Merzouga Dunes; no own site." },
+  { "id": "osm:node/2786319591", "url": null, "title": null, "why": "Only Airbnb and aggregator listings for similarly named camps; none is the property's own site." },
+  { "id": "osm:node/3305525267", "url": null, "title": null, "why": "A campsite directory lists a domain for the camp, but it is unverified and not shown on the camp's own pages." },
+  { "id": "osm:node/4145113286", "url": null, "title": null, "why": "Only third-party booking and travel listings for Maison Merzouga Guest House." },
+  { "id": "osm:node/4302496246", "url": null, "title": null, "why": "Only booking-site listings; several Sahara Beach properties in different towns." },
+  { "id": "osm:node/4317340291", "url": null, "title": null, "why": "Only booking-site and travel listings for Hotel Canarias Sahara; no own site." }
+]
