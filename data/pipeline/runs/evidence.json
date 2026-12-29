@@ -1,12 +1,12 @@
 {
- "at": "2026-12-28T08:18:26.175Z",
+ "at": "2026-12-29T08:24:57.407Z",
  "ok": true,
- "asked": 1,
- "packs": 0,
+ "asked": 2,
+ "packs": 1,
  "nothingReadable": 1,
  "errors": 0,
  "requeuedLostPacks": 0,
  "reasons": {
-  "website fetch failed: 403": 1
+  "website fetch failed: 404": 1
  }
 }
