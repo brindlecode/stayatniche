@@ -1,0 +1,22 @@
+[
+  { "id": "osm:node/4569639590", "url": null, "title": null, "why": "only listing sites in the results" },
+  { "id": "osm:node/4937255623", "url": null, "title": null, "why": "only Wikipedia mirrors and a generic regional page; no property site" },
+  { "id": "osm:node/5303875284", "url": null, "title": null, "why": "only listing sites in the results" },
+  { "id": "osm:node/5359186221", "url": null, "title": null, "why": "only listing sites in the results" },
+  { "id": "osm:node/5462738321", "url": null, "title": null, "why": "only listing sites in the results" },
+  { "id": "osm:node/5713167084", "url": null, "title": null, "why": "only listing sites in the results; the closest match is in Merzouga, not Rissani" },
+  { "id": "osm:node/5713179563", "url": null, "title": null, "why": "only listing sites in the results" },
+  { "id": "osm:node/6287192885", "url": null, "title": null, "why": "only listing sites in the results" },
+  { "id": "osm:node/6288463485", "url": null, "title": null, "why": "only listing sites in the results" },
+  { "id": "osm:node/6437100576", "url": null, "title": null, "why": "only listing sites in the results" },
+  { "id": "osm:node/6705366708", "url": null, "title": null, "why": "a directory lists saharahotelagadir.com, but the property's own site was not found in either search, so it is not confirmed" },
+  { "id": "osm:node/6834062698", "url": null, "title": null, "why": "only listing sites in the results" },
+  { "id": "osm:node/6834079685", "url": null, "title": null, "why": "only listing sites in the results" },
+  { "id": "osm:node/9658167628", "url": null, "title": null, "why": "only listing sites in the results" },
+  { "id": "osm:node/9913167521", "url": null, "title": null, "why": "only listing sites in the results" },
+  { "id": "osm:node/9945863801", "url": null, "title": null, "why": "only campsite directory and listing sites in the results" },
+  { "id": "osm:way/1112053661", "url": null, "title": null, "why": "only listing sites in the results" },
+  { "id": "osm:way/1112055521", "url": null, "title": null, "why": "only campsite directory listings in the results" },
+  { "id": "osm:way/1112055522", "url": null, "title": null, "why": "only campsite directory listings in the results" },
+  { "id": "osm:way/1112055523", "url": null, "title": null, "why": "only campsite directory listings in the results" }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "osm:node/3799051757",
+  "is_lodging": true,
+  "operating_status": "unknown",
+  "category": null,
+  "also_fits": [],
+  "niche_scope": "name_only",
+  "niche_unit_count": null,
+  "niche_feature": "None. 'Leuchtturm 8' is the name of an apartment block built in 2014, not a lighthouse; the unit is an ordinary holiday apartment",
+  "category_quote": null,
+  "confidence": 0.4,
+  "red_flags": [
+   "theme_only"
+  ],
+  "other_niche_type": null,
+  "official_name": "Ferienwohnung Ostseeblick – Leuchtturm 8",
+  "property_type": "apartment",
+  "address": "Strandpark 5, 23775 Großenbrode, Germany",
+  "room_count": {
+   "value": 2,
+   "quote": "2 Schlafzimmer mit je einem Doppelbett, bis zu 4 Personen"
+  },
+  "amenities": [
+   {
+    "text": "Private sauna in the bathroom",
+    "quote": "Komfort-Ferienwohnung mit seitlichem Meerblick, zwei großen Terrassen, eigener Sauna im Bad und Kaminofen"
+   },
+   {
+    "text": "Wood-burning stove (Kaminofen)",
+    "quote": "Komfort-Ferienwohnung mit seitlichem Meerblick, zwei großen Terrassen, eigener Sauna im Bad und Kaminofen"
+   },
+   {
+    "text": "Free WiFi and TV in both bedrooms",
+    "quote": "Kostenloses WLAN, TV in beiden Schlafzimmern"
+   },
+   {
+    "text": "Fully equipped kitchen",
+    "quote": "Die integrierte Küche lädt zum gemeinsamen Kochen ein"
+   },
+   {
+    "text": "Elevator (first floor apartment)",
+    "quote": "Eine Aufzuganlage sorgt für Bequemlichkeit."
+   }
+  ],
+  "highlights": [
+   {
+    "text": "Two terraces of about 20 m² each with side sea view",
+    "quote": "zwei großzügige Terrassen von je ca. 20 m² mit seitlichem Meerblick auf die Ostsee"
+   },
+   {
+    "text": "About 100 m to the south beach",
+    "quote": "ca. 100 m bis zum Südstrand"
+   }
+  ],
+  "season": null,
+  "check_in": null,
+  "check_out": null,
+  "access": null,
+  "audience": "family_friendly",
+  "best_for": [],
+  "reason": "The unit is an ordinary self-catering apartment on the first floor of a 2014 apartment block named 'Leuchtturm 8' in the Strandpark, with no lighthouse or other unusual stay, so no niche category applies; the queue's lighthouse-hotels guess came from the name alone.",
+  "evidenceAt": "2026-12-30T07:59:48.867Z",
+  "verdict": "rejected",
+  "dropped": []
+ }
+]
