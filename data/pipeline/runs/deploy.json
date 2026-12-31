@@ -1,8 +1,6 @@
 {
- "at": "2026-12-30T07:59:51.490Z",
- "ok": true,
- "state": "live",
- "live": "d31dd07",
- "expected": "14fb337",
- "ageMin": 61167
+ "at": "2026-12-31T08:00:15.958Z",
+ "ok": false,
+ "state": "failed",
+ "why": "canlı site açılmıyor (HTTP 503)"
 }

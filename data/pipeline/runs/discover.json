@@ -1,10 +1,10 @@
 {
- "at": "2026-12-30T07:59:43.807Z",
+ "at": "2026-12-31T08:00:04.406Z",
  "ok": true,
  "categories": [
-  "lighthouse-hotels",
-  "train-hotels"
+  "treehouse-hotels",
+  "cave-hotels"
  ],
- "added": 1,
- "total": 8663
+ "added": 3,
+ "total": 8666
 }
