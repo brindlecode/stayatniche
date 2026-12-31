@@ -1,0 +1,39 @@
+[
+ {
+  "id": "osm:node/14530392714",
+  "is_lodging": true,
+  "operating_status": "open",
+  "category": "treehouse-hotels",
+  "also_fits": [],
+  "niche_scope": "whole_property",
+  "niche_unit_count": null,
+  "niche_feature": "Holiday cabins described as houses on trees, hidden among tree crowns; guests climb up to them (built among trees, raised). Each cabin is a separate structure.",
+  "category_quote": "spanie w domu na drzewie to marzenie każdego malucha",
+  "confidence": 0.7,
+  "red_flags": [],
+  "other_niche_type": null,
+  "official_name": "TreeHouses Nysa",
+  "property_type": "lodge",
+  "address": "Ul. Dębowa 10, 48-300 Skorochów",
+  "room_count": null,
+  "amenities": [
+    {"text": "Kitchenette with fridge, cooker and crockery", "quote": "aneks kuchenny z lodówką, kuchenką i naczyniami"},
+    {"text": "Private bathroom with shower", "quote": "łazienkę z prysznicem oraz taras z meblami ogrodowymi"},
+    {"text": "Terrace with garden furniture", "quote": "łazienkę z prysznicem oraz taras z meblami ogrodowymi"},
+    {"text": "Extra beds for children (sofa beds or bunk beds in most cabins)", "quote": "Większość domków ma rozkładane sofy lub łóżka piętrowe"},
+    {"text": "Pets allowed", "quote": "dodatkowe łóżka dla dzieci, możliwość zabrania zwierząt"},
+    {"text": "Air conditioning and Wi-Fi in selected cabins", "quote": "a w wybranych domkach klimatyzację i Wi-Fi"}
+  ],
+  "highlights": [
+    {"text": "Lakeside location with views of Lake Nyskie", "quote": "z widokiem na błyszczące Jezioro Nyskie"},
+    {"text": "Beach a few minutes' walk away", "quote": "Z domków treehouses dojdziesz na plażę w kilka minut"}
+  ],
+  "season": null,
+  "check_in": null,
+  "check_out": null,
+  "access": null,
+  "audience": "family_friendly",
+  "best_for": ["families", "nature retreats"],
+  "reason": "Cabins are described as houses on trees hidden among tree crowns that guests climb up to, and each cabin is its own unit, so the treehouse rule is met; no reviewer question was asked."
+ }
+]

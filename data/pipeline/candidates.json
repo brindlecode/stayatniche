@@ -5117,7 +5117,7 @@
    "stars": "5"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-31",
   "region": null,
@@ -52170,7 +52170,7 @@
    "tourism": "chalet"
   },
   "source": "osm",
-  "status": "verified",
+  "status": "classified",
   "firstSeen": "2026-12-31",
   "lastSeen": "2026-12-31",
   "region": "Opole Voivodeship",
@@ -52187,7 +52187,25 @@
   "checkedAt": "2026-12-31",
   "reasons": [],
   "pid": "sn-i8omxes5y",
-  "lastEvidence": "2026-12-31"
+  "lastEvidence": "2026-12-31",
+  "haiku": {
+   "verdict": "needs_review",
+   "category": "treehouse-hotels",
+   "scope": "whole_property",
+   "confidence": 0.7,
+   "feature": "Holiday cabins described as houses on trees, hidden among tree crowns; guests climb up to them (built among trees, raised). Each cabin is a separate structure.",
+   "reason": "Cabins are described as houses on trees hidden among tree crowns that guests climb up to, and each cabin is its own unit, so the treehouse rule is met; no reviewer question was asked.",
+   "file": "data/pipeline/decisions/2026-12-31/checked.json",
+   "decidedAt": "2026-12-31",
+   "evidenceAt": "2026-12-31T08:00:11.966Z"
+  },
+  "prescreen": {
+   "action": "keep",
+   "rule": "pass",
+   "at": "2026-12-31T10:14:36.538Z",
+   "file": "data/pipeline/decisions/2026-12-31/checked.json",
+   "evidenceAt": "2026-12-31T08:00:11.966Z"
+  }
  },
  "osm:node/14533561601": {
   "id": "osm:node/14533561601",
@@ -161664,7 +161682,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-31",
   "region": "Kilifi County",
@@ -183105,7 +183123,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-hyd6udabz"
+  "pid": "sn-hyd6udabz",
+  "siteSearchAt": "2026-12-31",
+  "siteSearch": "none"
  },
  "osm:way/1112055525": {
   "id": "osm:way/1112055525",
@@ -183134,7 +183154,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ey6n3na2o"
+  "pid": "sn-ey6n3na2o",
+  "siteSearchAt": "2026-12-31",
+  "siteSearch": "none"
  },
  "osm:way/1112055526": {
   "id": "osm:way/1112055526",
@@ -183163,7 +183185,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-dck7a8frt"
+  "pid": "sn-dck7a8frt",
+  "siteSearchAt": "2026-12-31",
+  "siteSearch": "none"
  },
  "osm:way/1112055527": {
   "id": "osm:way/1112055527",
@@ -183192,7 +183216,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-cpiezopwv"
+  "pid": "sn-cpiezopwv",
+  "siteSearchAt": "2026-12-31",
+  "siteSearch": "none"
  },
  "osm:way/1112055528": {
   "id": "osm:way/1112055528",
@@ -183221,7 +183247,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-2cgbas5dh"
+  "pid": "sn-2cgbas5dh",
+  "siteSearchAt": "2026-12-31",
+  "siteSearch": "none"
  },
  "osm:way/1112055529": {
   "id": "osm:way/1112055529",
@@ -183250,7 +183278,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-87odnfjk4"
+  "pid": "sn-87odnfjk4",
+  "siteSearchAt": "2026-12-31",
+  "siteSearch": "none"
  },
  "osm:way/1112055530": {
   "id": "osm:way/1112055530",
@@ -183279,7 +183309,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-vfnkasokp"
+  "pid": "sn-vfnkasokp",
+  "siteSearchAt": "2026-12-31",
+  "siteSearch": "none"
  },
  "osm:way/1112058420": {
   "id": "osm:way/1112058420",
@@ -183308,7 +183340,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-xexsu48xp"
+  "pid": "sn-xexsu48xp",
+  "siteSearchAt": "2026-12-31",
+  "siteSearch": "none"
  },
  "osm:way/1112058421": {
   "id": "osm:way/1112058421",
@@ -183337,7 +183371,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-iahblb3p7"
+  "pid": "sn-iahblb3p7",
+  "siteSearchAt": "2026-12-31",
+  "siteSearch": "none"
  },
  "osm:way/1112061600": {
   "id": "osm:way/1112061600",
@@ -183366,7 +183402,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-1harep502"
+  "pid": "sn-1harep502",
+  "siteSearchAt": "2026-12-31",
+  "siteSearch": "none"
  },
  "osm:way/1112061601": {
   "id": "osm:way/1112061601",
@@ -183395,7 +183433,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-nwy1ebs83"
+  "pid": "sn-nwy1ebs83",
+  "siteSearchAt": "2026-12-31",
+  "siteSearch": "none"
  },
  "osm:way/1112061602": {
   "id": "osm:way/1112061602",
@@ -183424,7 +183464,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-dpuyjazms"
+  "pid": "sn-dpuyjazms",
+  "siteSearchAt": "2026-12-31",
+  "siteSearch": "none"
  },
  "osm:way/1112061604": {
   "id": "osm:way/1112061604",
@@ -183453,7 +183495,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-l2iggf1w4"
+  "pid": "sn-l2iggf1w4",
+  "siteSearchAt": "2026-12-31",
+  "siteSearch": "none"
  },
  "osm:way/1112061605": {
   "id": "osm:way/1112061605",
@@ -183482,7 +183526,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-0g4151w4j"
+  "pid": "sn-0g4151w4j",
+  "siteSearchAt": "2026-12-31",
+  "siteSearch": "none"
  },
  "osm:way/1112061606": {
   "id": "osm:way/1112061606",
@@ -183511,7 +183557,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ck0t109zz"
+  "pid": "sn-ck0t109zz",
+  "siteSearchAt": "2026-12-31",
+  "siteSearch": "none"
  },
  "osm:way/1112061608": {
   "id": "osm:way/1112061608",
@@ -183540,7 +183588,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-lglckdyyj"
+  "pid": "sn-lglckdyyj",
+  "siteSearchAt": "2026-12-31",
+  "siteSearch": "none"
  },
  "osm:way/1112061609": {
   "id": "osm:way/1112061609",
@@ -183569,7 +183619,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-gve1tl2f7"
+  "pid": "sn-gve1tl2f7",
+  "siteSearchAt": "2026-12-31",
+  "siteSearch": "none"
  },
  "osm:way/1112061610": {
   "id": "osm:way/1112061610",
@@ -183598,7 +183650,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-wcha20d9u"
+  "pid": "sn-wcha20d9u",
+  "siteSearchAt": "2026-12-31",
+  "siteSearch": "none"
  },
  "osm:way/1112061611": {
   "id": "osm:way/1112061611",
@@ -183627,7 +183681,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-b60507xnk"
+  "pid": "sn-b60507xnk",
+  "siteSearchAt": "2026-12-31",
+  "siteSearch": "none"
  },
  "osm:way/1112061612": {
   "id": "osm:way/1112061612",
@@ -183656,7 +183712,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-l7itzjk65"
+  "pid": "sn-l7itzjk65",
+  "siteSearchAt": "2026-12-31",
+  "siteSearch": "none"
  },
  "osm:way/1112061613": {
   "id": "osm:way/1112061613",
