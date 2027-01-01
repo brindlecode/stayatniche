@@ -52170,7 +52170,7 @@
    "tourism": "apartment"
   },
   "source": "osm",
-  "status": "verified",
+  "status": "rejected",
   "firstSeen": "2027-01-01",
   "lastSeen": "2027-01-01",
   "region": "Valencian Community",
@@ -52185,9 +52185,22 @@
    "snippet": "nter MyFlats Luxury Downtown MyFlats Luxury Navas MyFlats Premium Teatro MyFlats Luxury Old Town MyFlats Luxury Bailen MyFlats Luxury Cathedral MyFlats Premier Suites MyFlats Mid-Term Alicante Beach MyFlats Campello Beach MyFlats Central MyFlats The Castle MyFlats Old Corner MyFlats La Marina Back to Villas Destination MyFlats Group Join Contact Hoteles --> Menu en --> --> --> --> --> Book Book Book Select a language Español English Buildings Villas Destination Contact Menu The Best Vacation Rentals in Alicante Stay in our design buildings --> --> --> --> --> --> --> --> --> --> --> Scroll dow"
   },
   "checkedAt": "2027-01-01",
-  "reasons": [],
+  "reasons": [
+   "haiku: Not a castle hotel: the only castle signal is the OSM name 'The Castle', while the official site (MyFlats, Alicante) describes ordinary city-centre apartment buildings and villas for rent with no castle, and the reviewer question was null."
+  ],
   "pid": "sn-gdi5tnlgk",
-  "lastEvidence": "2027-01-01"
+  "lastEvidence": "2027-01-01",
+  "haiku": {
+   "verdict": "rejected",
+   "category": null,
+   "scope": "name_only",
+   "confidence": 0.8,
+   "feature": null,
+   "reason": "Not a castle hotel: the only castle signal is the OSM name 'The Castle', while the official site (MyFlats, Alicante) describes ordinary city-centre apartment buildings and villas for rent with no castle, and the reviewer question was null.",
+   "file": "data/pipeline/decisions/2027-01-01/checked.json",
+   "decidedAt": "2027-01-01",
+   "evidenceAt": "2027-01-01T08:30:27.379Z"
+  }
  },
  "osm:node/14530392714": {
   "id": "osm:node/14530392714",
@@ -183778,7 +183791,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-3dhkwwvui"
+  "pid": "sn-3dhkwwvui",
+  "siteSearchAt": "2027-01-01",
+  "siteSearch": "none"
  },
  "osm:way/1112061614": {
   "id": "osm:way/1112061614",
@@ -183807,7 +183822,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-gu2vpr9e9"
+  "pid": "sn-gu2vpr9e9",
+  "siteSearchAt": "2027-01-01",
+  "siteSearch": "none"
  },
  "osm:way/1112061615": {
   "id": "osm:way/1112061615",
@@ -183836,7 +183853,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-prelzwqpl"
+  "pid": "sn-prelzwqpl",
+  "siteSearchAt": "2027-01-01",
+  "siteSearch": "none"
  },
  "osm:way/1112061616": {
   "id": "osm:way/1112061616",
@@ -183865,7 +183884,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-d7c2anv4i"
+  "pid": "sn-d7c2anv4i",
+  "siteSearchAt": "2027-01-01",
+  "siteSearch": "none"
  },
  "osm:way/1112061617": {
   "id": "osm:way/1112061617",
@@ -183894,7 +183915,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-pf8yks04x"
+  "pid": "sn-pf8yks04x",
+  "siteSearchAt": "2027-01-01",
+  "siteSearch": "none"
  },
  "osm:way/1112061618": {
   "id": "osm:way/1112061618",
@@ -183923,7 +183946,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-abakog1tz"
+  "pid": "sn-abakog1tz",
+  "siteSearchAt": "2027-01-01",
+  "siteSearch": "none"
  },
  "osm:way/1112061619": {
   "id": "osm:way/1112061619",
@@ -183952,7 +183977,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-i8mz6r2ia"
+  "pid": "sn-i8mz6r2ia",
+  "siteSearchAt": "2027-01-01",
+  "siteSearch": "none"
  },
  "osm:way/1112061620": {
   "id": "osm:way/1112061620",
@@ -183981,7 +184008,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-mtab92iwa"
+  "pid": "sn-mtab92iwa",
+  "siteSearchAt": "2027-01-01",
+  "siteSearch": "none"
  },
  "osm:way/1112061621": {
   "id": "osm:way/1112061621",
@@ -184010,7 +184039,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-bim9xrz1f"
+  "pid": "sn-bim9xrz1f",
+  "siteSearchAt": "2027-01-01",
+  "siteSearch": "none"
  },
  "osm:way/1112061622": {
   "id": "osm:way/1112061622",
@@ -184039,7 +184070,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-jqqwn3xkt"
+  "pid": "sn-jqqwn3xkt",
+  "siteSearchAt": "2027-01-01",
+  "siteSearch": "none"
  },
  "osm:way/1112061623": {
   "id": "osm:way/1112061623",
@@ -184068,7 +184101,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-jc8a1hev2"
+  "pid": "sn-jc8a1hev2",
+  "siteSearchAt": "2027-01-01",
+  "siteSearch": "none"
  },
  "osm:way/1112120188": {
   "id": "osm:way/1112120188",
@@ -191408,7 +191443,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-o23iqe8xo"
+  "pid": "sn-o23iqe8xo",
+  "siteSearchAt": "2027-01-01",
+  "siteSearch": "none"
  },
  "osm:way/1241130371": {
   "id": "osm:way/1241130371",
@@ -191437,7 +191474,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-3v256l5ag"
+  "pid": "sn-3v256l5ag",
+  "siteSearchAt": "2027-01-01",
+  "siteSearch": "none"
  },
  "osm:way/1241130372": {
   "id": "osm:way/1241130372",
@@ -191466,7 +191505,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-sefjswyex"
+  "pid": "sn-sefjswyex",
+  "siteSearchAt": "2027-01-01",
+  "siteSearch": "none"
  },
  "osm:way/1241734683": {
   "id": "osm:way/1241734683",
@@ -206039,7 +206080,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-0gnp0s9xe"
+  "pid": "sn-0gnp0s9xe",
+  "siteSearchAt": "2027-01-01",
+  "siteSearch": "none"
  },
  "osm:way/1490707804": {
   "id": "osm:way/1490707804",
@@ -206156,7 +206199,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-o6x29nfsr"
+  "pid": "sn-o6x29nfsr",
+  "siteSearchAt": "2027-01-01",
+  "siteSearch": "none"
  },
  "osm:way/1492101550": {
   "id": "osm:way/1492101550",
@@ -206185,7 +206230,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-sxf42ffjf"
+  "pid": "sn-sxf42ffjf",
+  "siteSearchAt": "2027-01-01",
+  "siteSearch": "none"
  },
  "osm:way/1492101552": {
   "id": "osm:way/1492101552",
@@ -206214,7 +206261,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-emsjs5s4t"
+  "pid": "sn-emsjs5s4t",
+  "siteSearchAt": "2027-01-01",
+  "siteSearch": "none"
  },
  "osm:way/149250498": {
   "id": "osm:way/149250498",
@@ -206559,7 +206608,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ty7oap6pr"
+  "pid": "sn-ty7oap6pr",
+  "siteSearchAt": "2027-01-01",
+  "siteSearch": "none"
  },
  "osm:way/1495707130": {
   "id": "osm:way/1495707130",
@@ -236289,7 +236340,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-4jij2oyiq"
+  "pid": "sn-4jij2oyiq",
+  "siteSearchAt": "2027-01-01",
+  "siteSearch": "none"
  },
  "osm:way/310362911": {
   "id": "osm:way/310362911",

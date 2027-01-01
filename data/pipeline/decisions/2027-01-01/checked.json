@@ -1,0 +1,56 @@
+[
+ {
+  "id": "osm:node/14527871272",
+  "is_lodging": true,
+  "operating_status": "open",
+  "category": null,
+  "also_fits": [],
+  "niche_scope": "name_only",
+  "niche_unit_count": null,
+  "niche_feature": null,
+  "category_quote": null,
+  "confidence": 0.8,
+  "red_flags": [
+   "theme_only"
+  ],
+  "other_niche_type": null,
+  "official_name": "MyFlats",
+  "property_type": "apartment",
+  "address": null,
+  "room_count": null,
+  "amenities": [
+   {
+    "text": "Gym",
+    "quote": "Our building Luxury Downtown offers our guests the possibility to work our in the gym located in the building."
+   },
+   {
+    "text": "Rooftop swimming pool (select buildings)",
+    "quote": "Our building Luxury Downtown offers guests the possibility to enjoy the comfort of having a swimming pool on the rooftop of the building."
+   },
+   {
+    "text": "Children's cribs and high chairs on request",
+    "quote": "Children's cribs, high chairs, and games are also available upon request and subject to availability."
+   }
+  ],
+  "highlights": [
+   {
+    "text": "Four fully furnished apartments, one per floor (Premier Suites building)",
+    "quote": "The property hosts 4 fully furnished apartments, one per floor."
+   },
+   {
+    "text": "Large communal terrace overlooking San Nicolas cathedral (Luxury Cathedral building)",
+    "quote": "MyFlats Luxury Cathedral offers clients the benefit of a large communal terrace overlooking the cathedral of San Nicolas."
+   }
+  ],
+  "season": null,
+  "check_in": null,
+  "check_out": null,
+  "access": null,
+  "audience": "family_friendly",
+  "best_for": [],
+  "reason": "Not a castle hotel: the only castle signal is the OSM name 'The Castle', while the official site (MyFlats, Alicante) describes ordinary city-centre apartment buildings and villas for rent with no castle, and the reviewer question was null.",
+  "evidenceAt": "2027-01-01T08:30:27.379Z",
+  "verdict": "rejected",
+  "dropped": []
+ }
+]
