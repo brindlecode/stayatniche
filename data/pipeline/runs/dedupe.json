@@ -1,9 +1,9 @@
 {
- "at": "2027-01-02T07:49:07.160Z",
+ "at": "2027-01-02T10:14:58.317Z",
  "ok": true,
  "properties": 8589,
  "groupsWithSeveralRecords": 408,
- "newIds": 3,
+ "newIds": 0,
  "idsMerged": 0,
  "largeGroupsSkipped": 5,
  "duplicates": 0,

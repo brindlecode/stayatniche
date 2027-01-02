@@ -2472,7 +2472,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-4gv58i209"
+  "pid": "sn-4gv58i209",
+  "siteSearchAt": "2027-01-02",
+  "siteSearch": "none"
  },
  "osm:node/10189037778": {
   "id": "osm:node/10189037778",
@@ -5117,7 +5119,7 @@
    "stars": "5"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-31",
   "region": null,
@@ -10499,7 +10501,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-dqr1km1jp"
+  "pid": "sn-dqr1km1jp",
+  "siteSearchAt": "2027-01-02",
+  "siteSearch": "none"
  },
  "osm:node/11169247699": {
   "id": "osm:node/11169247699",
@@ -17058,7 +17062,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-qxufpzfxm"
+  "pid": "sn-qxufpzfxm",
+  "siteSearchAt": "2027-01-02",
+  "siteSearch": "none"
  },
  "osm:node/11900291663": {
   "id": "osm:node/11900291663",
@@ -20656,7 +20662,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-q9w3n3587"
+  "pid": "sn-q9w3n3587",
+  "siteSearchAt": "2027-01-02",
+  "siteSearch": "none"
  },
  "osm:node/12142374323": {
   "id": "osm:node/12142374323",
@@ -23307,7 +23315,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-8j9qrlfku"
+  "pid": "sn-8j9qrlfku",
+  "siteSearchAt": "2027-01-02",
+  "siteSearch": "none"
  },
  "osm:node/12337658501": {
   "id": "osm:node/12337658501",
@@ -23336,7 +23346,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-aq5zrdit8"
+  "pid": "sn-aq5zrdit8",
+  "siteSearchAt": "2027-01-02",
+  "siteSearch": "none"
  },
  "osm:node/12338806497": {
   "id": "osm:node/12338806497",
@@ -52170,7 +52182,7 @@
    "tourism": "apartment"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2027-01-02",
   "lastSeen": "2027-01-02",
   "region": "Auvergne-Rhône-Alpes",
@@ -52186,10 +52198,21 @@
   },
   "checkedAt": "2027-01-02",
   "reasons": [
-   "no category evidence on official website"
+   "haiku: The queue category bubble-hotels came from the name 'Bulles'; the site describes a whole three-storey townhouse for two with a private jet bath, which is not a bubble, cave or other listed niche, so category is null and niche_scope name_only (reviewerQuestion: none)."
   ],
   "pid": "sn-hli1vn4ze",
-  "lastEvidence": "2027-01-02"
+  "lastEvidence": "2027-01-02",
+  "haiku": {
+   "verdict": "rejected",
+   "category": null,
+   "scope": "name_only",
+   "confidence": 0.5,
+   "feature": null,
+   "reason": "The queue category bubble-hotels came from the name 'Bulles'; the site describes a whole three-storey townhouse for two with a private jet bath, which is not a bubble, cave or other listed niche, so category is null and niche_scope name_only (reviewerQuestion: none).",
+   "file": "data/pipeline/decisions/2027-01-02/checked.json",
+   "decidedAt": "2027-01-02",
+   "evidenceAt": "2027-01-02T07:49:07.494Z"
+  }
  },
  "osm:node/14527871272": {
   "id": "osm:node/14527871272",
@@ -52377,7 +52400,7 @@
    "tourism": "chalet"
   },
   "source": "osm",
-  "status": "weak",
+  "status": "rejected",
   "firstSeen": "2027-01-02",
   "lastSeen": "2027-01-02",
   "category": "bubble-hotels",
@@ -52392,10 +52415,29 @@
   },
   "checkedAt": "2027-01-02",
   "reasons": [
-   "no category evidence on official website"
+   "prescreen: 14 kategoriden hiçbirine uymuyor (dome houses in a forest (kupolmājas)); niş özelliği listedeki kategorilerde kanıtlanmadı."
   ],
   "pid": "sn-rnp8bgna4",
-  "lastEvidence": "2027-01-02"
+  "lastEvidence": "2027-01-02",
+  "haiku": {
+   "verdict": "needs_review",
+   "category": null,
+   "scope": "whole_property",
+   "confidence": 0.7,
+   "feature": "Two dome houses in a forest by the Sidrabe river, each with a panoramic window and a terrace",
+   "reason": "No reviewerQuestion; the site shows two forest dome houses with panoramic windows, but never says the domes are transparent or clear, so bubble-hotels is rejected and they are recorded as other_niche_type dome houses; sauna and outdoor hot tub are paid add-ons.",
+   "file": "data/pipeline/decisions/2027-01-02/checked.json",
+   "decidedAt": "2027-01-02",
+   "evidenceAt": "2027-01-02T07:49:07.538Z"
+  },
+  "prescreen": {
+   "action": "reject",
+   "rule": "no-category",
+   "reason": "14 kategoriden hiçbirine uymuyor (dome houses in a forest (kupolmājas)); niş özelliği listedeki kategorilerde kanıtlanmadı.",
+   "at": "2027-01-02T10:14:58.394Z",
+   "file": "data/pipeline/decisions/2027-01-02/checked.json",
+   "evidenceAt": "2027-01-02T07:49:07.538Z"
+  }
  },
  "osm:node/1459895115": {
   "id": "osm:node/1459895115",
@@ -66924,7 +66966,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-nbragncln"
+  "pid": "sn-nbragncln",
+  "siteSearchAt": "2027-01-02",
+  "siteSearch": "none"
  },
  "osm:node/2495936539": {
   "id": "osm:node/2495936539",
@@ -66990,7 +67034,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-jqznmbblc"
+  "pid": "sn-jqznmbblc",
+  "siteSearchAt": "2027-01-02",
+  "siteSearch": "none"
  },
  "osm:node/2495957064": {
   "id": "osm:node/2495957064",
@@ -67065,7 +67111,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-dhikv7fea"
+  "pid": "sn-dhikv7fea",
+  "siteSearchAt": "2027-01-02",
+  "siteSearch": "none"
  },
  "osm:node/2495957096": {
   "id": "osm:node/2495957096",
@@ -67094,7 +67142,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-bqmdnv7qj"
+  "pid": "sn-bqmdnv7qj",
+  "siteSearchAt": "2027-01-02",
+  "siteSearch": "none"
  },
  "osm:node/2497000375": {
   "id": "osm:node/2497000375",
@@ -67189,7 +67239,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-oxm79pql2"
+  "pid": "sn-oxm79pql2",
+  "siteSearchAt": "2027-01-02",
+  "siteSearch": "none"
  },
  "osm:node/2502435211": {
   "id": "osm:node/2502435211",
@@ -75976,7 +76028,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-e99ao8jmj"
+  "pid": "sn-e99ao8jmj",
+  "siteSearchAt": "2027-01-02",
+  "siteSearch": "none"
  },
  "osm:node/3055077100": {
   "id": "osm:node/3055077100",
@@ -95514,7 +95568,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-nc8h5nza1"
+  "pid": "sn-nc8h5nza1",
+  "siteSearchAt": "2027-01-02",
+  "siteSearch": "none"
  },
  "osm:node/4159827497": {
   "id": "osm:node/4159827497",
@@ -95909,7 +95965,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-x0ux7lxrc"
+  "pid": "sn-x0ux7lxrc",
+  "siteSearchAt": "2027-01-02",
+  "siteSearch": "none"
  },
  "osm:node/4176156691": {
   "id": "osm:node/4176156691",
@@ -125581,7 +125639,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-08es8nuxz"
+  "pid": "sn-08es8nuxz",
+  "siteSearchAt": "2027-01-02",
+  "siteSearch": "none"
  },
  "osm:node/5611823221": {
   "id": "osm:node/5611823221",
@@ -161843,7 +161903,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "rejected",
+  "status": "classified",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-31",
   "region": "Kilifi County",
@@ -236484,7 +236544,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-g5t1yhjnx"
+  "pid": "sn-g5t1yhjnx",
+  "siteSearchAt": "2027-01-02",
+  "siteSearch": "none"
  },
  "osm:way/310684012": {
   "id": "osm:way/310684012",
@@ -264359,7 +264421,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-i38xajo1z"
+  "pid": "sn-i38xajo1z",
+  "siteSearchAt": "2027-01-02",
+  "siteSearch": "none"
  },
  "osm:way/543166684": {
   "id": "osm:way/543166684",
@@ -265064,7 +265128,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-pynrskw7v"
+  "pid": "sn-pynrskw7v",
+  "siteSearchAt": "2027-01-02",
+  "siteSearch": "none"
  },
  "osm:way/549208840": {
   "id": "osm:way/549208840",
@@ -270443,7 +270509,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-kgj850ez2"
+  "pid": "sn-kgj850ez2",
+  "siteSearchAt": "2027-01-02",
+  "siteSearch": "none"
  },
  "osm:way/629188110": {
   "id": "osm:way/629188110",
@@ -271776,7 +271844,9 @@
   "reasons": [
    "no category evidence on official website"
   ],
-  "pid": "sn-ranks74aa"
+  "pid": "sn-ranks74aa",
+  "siteSearchAt": "2027-01-02",
+  "siteSearch": "none"
  },
  "osm:way/656691650": {
   "id": "osm:way/656691650",

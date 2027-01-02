@@ -1,0 +1,22 @@
+[
+  { "id": "osm:way/310362911", "url": null, "title": null, "why": "Only listing and aggregator sites in the results, no own site for Hotels Sahara in Taouz." },
+  { "id": "osm:way/543006191", "url": null, "title": null, "why": "Only campsite directories (CamperContact, park4night) and booking aggregators in the results." },
+  { "id": "osm:way/549010870", "url": null, "title": null, "why": "The sahararegency.com domain appears only as text in a venue directory, not as a search result from the property itself." },
+  { "id": "osm:way/628412159", "url": null, "title": null, "why": "Only booking and travel listings in the results for San Mao Sahara in Laayoune." },
+  { "id": "osm:way/655741876", "url": null, "title": null, "why": "Only booking listings, and the one matching camp is in Merzouga rather than Rissani; no own site found." },
+  { "id": "osm:node/10183085518", "url": null, "title": null, "why": "No result for Malakot of Wadi Rum; only general Jordan Tourism Board Wadi Rum pages." },
+  { "id": "osm:node/11164583264", "url": null, "title": null, "why": "Only booking listings for similarly named camps, no own site for this base camp." },
+  { "id": "osm:node/11899312059", "url": null, "title": null, "why": "Only hostel, booking and travel listings for Wadi Rum Village Lodge." },
+  { "id": "osm:node/12137382706", "url": null, "title": null, "why": "Only third-party camp listings and the Visit Petra tents page, which does not name this camp." },
+  { "id": "osm:node/12337603901", "url": null, "title": null, "why": "Only booking and travel listings for Magic Bedouin Star." },
+  { "id": "osm:node/12337658501", "url": null, "title": null, "why": "Only booking and listing sites for similarly named Wadi Rum camps." },
+  { "id": "osm:node/2495936525", "url": null, "title": null, "why": "wadirumjeeptours.com belongs to a different business (its camp is closed), and wadirumtours.com was not in any result." },
+  { "id": "osm:node/2495957058", "url": null, "title": null, "why": "No result names Wadi Rum Sand Storm Camp; only listings for other camps." },
+  { "id": "osm:node/2495957095", "url": null, "title": null, "why": "Only hostel, booking and directory listings for Obeid's Bedouin Life Camp." },
+  { "id": "osm:node/2495957096", "url": null, "title": null, "why": "Only listings for Bedouin Lifestyle Camp, not a match by name and no own site." },
+  { "id": "osm:node/2500834408", "url": null, "title": null, "why": "Only Trip.com, tiket.com and review listings for Wadi Rum Night Luxury Camp." },
+  { "id": "osm:node/3053244053", "url": null, "title": null, "why": "bedouincamp.net appears only as text in listings and was never a search result, so it is not verified." },
+  { "id": "osm:node/4153797691", "url": null, "title": null, "why": "Only booking listings and a Royal Jordanian partner page, not the camp's own site." },
+  { "id": "osm:node/4171748695", "url": null, "title": null, "why": "Only booking and travel listings for Little Petra Bedouin Camp." },
+  { "id": "osm:node/5605534621", "url": null, "title": null, "why": "Only Trip.com, Hotels.com and Expedia listings for Beyond Wadi Rum Camp." }
+]

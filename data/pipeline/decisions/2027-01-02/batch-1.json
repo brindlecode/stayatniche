@@ -1,0 +1,142 @@
+[
+  {
+    "id": "osm:node/14522559601",
+    "is_lodging": true,
+    "operating_status": "open",
+    "category": null,
+    "also_fits": [],
+    "niche_scope": "name_only",
+    "niche_unit_count": null,
+    "niche_feature": null,
+    "category_quote": null,
+    "confidence": 0.5,
+    "red_flags": ["theme_only"],
+    "other_niche_type": null,
+    "official_name": "Au Creux des Bulles",
+    "property_type": "apartment",
+    "address": "4 impasse Saint-Roch, Saint-Galmier, France",
+    "room_count": {
+      "value": 1,
+      "quote": "Trois niveaux, une seule chambre, un lit king size de 180."
+    },
+    "amenities": [
+      {
+        "text": "Air conditioning, Wi-Fi and heating",
+        "quote": "La climatisation, le Wi-Fi et le chauffage sont installés."
+      },
+      {
+        "text": "Jet bath with chromotherapy lighting on the ground floor",
+        "quote": "La baignoire à jets est au rez-de-chaussée, dans une pièce qui lui est entièrement dédiée."
+      },
+      {
+        "text": "Kitchenette with hob, microwave and mini fridge",
+        "quote": "Au premier étage, une kitchenette avec plaques vitrocéramiques, micro-ondes, mini réfrigérateur, verres à vin et vaisselle"
+      },
+      {
+        "text": "Free street parking",
+        "quote": "Le stationnement est gratuit dans les rues du village, sans place réservée au logement."
+      },
+      {
+        "text": "Coffee capsules provided",
+        "quote": "Quelques capsules de café sont offertes."
+      }
+    ],
+    "highlights": [
+      {
+        "text": "Whole three-storey townhouse for two guests only",
+        "quote": "Une maison de ville entière pour deux personnes, à Saint-Galmier."
+      },
+      {
+        "text": "Bath room is on a separate floor from the bedroom",
+        "quote": "La baignoire est au rez-de-chaussée, dans sa propre pièce. La chambre est au dernier étage."
+      },
+      {
+        "text": "Village known for Badoit naturally sparkling water",
+        "quote": "Le village est connu pour sa source Badoit, une eau naturellement pétillante."
+      }
+    ],
+    "season": null,
+    "check_in": null,
+    "check_out": null,
+    "access": {
+      "text": "About 25 km from Saint-Étienne and one hour from Lyon; self check-in by key box",
+      "quote": "À vingt-cinq kilomètres de Saint-Étienne, une heure de Lyon."
+    },
+    "audience": "unknown",
+    "best_for": ["couples"],
+    "reason": "The queue category bubble-hotels came from the name 'Bulles'; the site describes a whole three-storey townhouse for two with a private jet bath, which is not a bubble, cave or other listed niche, so category is null and niche_scope name_only (reviewerQuestion: none)."
+  },
+  {
+    "id": "osm:node/14539611139",
+    "is_lodging": true,
+    "operating_status": "open",
+    "category": null,
+    "also_fits": [],
+    "niche_scope": "whole_property",
+    "niche_unit_count": 2,
+    "niche_feature": "Two dome houses in a forest by the Sidrabe river, each with a panoramic window and a terrace",
+    "category_quote": "Divas kupolmājas mežā pie upes",
+    "confidence": 0.7,
+    "red_flags": [],
+    "other_niche_type": "dome houses in a forest (kupolmājas)",
+    "official_name": "Līgo Domes",
+    "property_type": "other",
+    "address": "Elejā, Zemgalē, Latvia",
+    "room_count": {
+      "value": 2,
+      "quote": "Divas kupolmājas mežā pie upes"
+    },
+    "amenities": [
+      {
+        "text": "Private bathroom and kitchen area in each dome",
+        "quote": "Rezervācijā iekļauta izvēlētā kupolmāja ar tās guļvietām, virtuves zonu un privātu vannasistabu."
+      },
+      {
+        "text": "Sauna (paid add-on, wood-fired)",
+        "quote": "Pirts seansu un āra kublu var izvēlēties kā atsevišķus maksas papildpakalpojumus"
+      },
+      {
+        "text": "Outdoor hot tub (paid add-on)",
+        "quote": "Āra kubls Līgo Domes teritorijā"
+      },
+      {
+        "text": "Outdoor cinema",
+        "quote": "Brīvdabas kino ekrāns Līgo Domes"
+      },
+      {
+        "text": "Pond with swimming rings",
+        "quote": "Skats no augšas uz dīķi un kupolmāju meža malā"
+      }
+    ],
+    "highlights": [
+      {
+        "text": "Terrace with dome house in the forest",
+        "quote": "Līgo Domes kupola māja un terase vakara gaismā Elejā"
+      },
+      {
+        "text": "Quiet setting by the Sidrabe river, about one hour from Riga",
+        "quote": "Klusums ar ērtībām. 1 stundas brauciena attālumā no Rīgas."
+      },
+      {
+        "text": "Family activities such as outdoor cinema and pond",
+        "quote": "Pieaugušie un bērni skatās filmu, iekārtojušies uz dīvāna ar popkornu"
+      }
+    ],
+    "season": null,
+    "check_in": {
+      "text": "from 16:00",
+      "quote": "Ierašanās no plkst. 16:00, izrakstīšanās līdz plkst. 12:00."
+    },
+    "check_out": {
+      "text": "until 12:00",
+      "quote": "Ierašanās no plkst. 16:00, izrakstīšanās līdz plkst. 12:00."
+    },
+    "access": {
+      "text": "About one hour's drive from Riga",
+      "quote": "Klusums ar ērtībām. 1 stundas brauciena attālumā no Rīgas."
+    },
+    "audience": "family_friendly",
+    "best_for": ["couples", "families"],
+    "reason": "No reviewerQuestion; the site shows two forest dome houses with panoramic windows, but never says the domes are transparent or clear, so bubble-hotels is rejected and they are recorded as other_niche_type dome houses; sauna and outdoor hot tub are paid add-ons."
+  }
+]
