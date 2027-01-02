@@ -5117,7 +5117,7 @@
    "stars": "5"
   },
   "source": "osm",
-  "status": "classified",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-31",
   "region": null,
@@ -161843,7 +161843,7 @@
    "tourism": "hotel"
   },
   "source": "osm",
-  "status": "classified",
+  "status": "rejected",
   "firstSeen": "2026-09-29",
   "lastSeen": "2026-12-31",
   "region": "Kilifi County",
