@@ -1,0 +1,56 @@
+{
+ "id": "osm:node/6485299231",
+ "name": "Hotel Sassi",
+ "queueStatus": "weak",
+ "queueCategory": "cave-hotels",
+ "categories": [
+  "cave-hotels"
+ ],
+ "lat": 40.667198,
+ "lng": 16.609775,
+ "country": "Italy",
+ "city": "Matera",
+ "region": "Basilicata",
+ "osm": {
+  "tourism": "hotel",
+  "stars": "3"
+ },
+ "wikidata": null,
+ "wikidataDescription": null,
+ "website": "https://hotelsassi.it/en",
+ "websiteSource": "search",
+ "fetchedAt": "2026-12-27T07:21:34.501Z",
+ "pages": [
+  {
+   "url": "https://hotelsassi.it/en",
+   "kind": "home",
+   "title": "Welcome to the Hotel Sassi in Matera",
+   "description": "",
+   "text": "Welcome to the Hotel Sassi in Matera\nhow to reach us\nen\nitaliano\nenglish\nfrançais\nlive a unique experience\n... in the heart of the historic center\nWelcome to the Hotel Sassi in Matera\nBooking\nhow to reach us\nThe Hotel Sassi , the first hotel in the Sassi (1996) came into being refurbishing a series of dwellings spread out over an area, some of them partly built up and partly dug, going back to the 1500s. The hotel has a breathtaking panoramic view with its 14 terraces over the Sassi and the Cathedral.\nSleeping in one of our rooms will make you enjoy a unique experience : feeling the strong sense of history in a town whose origines are lost in time…\nStandard rooms\nLarge between 14 and 20 sq metres, some are partly dug out of the rock, others have a panoramic view. Small but cozy, are equipped with all comforts and are an\nJunior Suites\nThe Junior Suites are very large, with a surface area between 22 and 40 m2. Some have panoramic views, others are dug into the rock and preserve the authentic charm of\nSuites\nThe suites have a superpanoramic view. They include a bedroom, a spacious living room with a sofabed for two, a bathroom and a private terrace. Couples in search of a romantic\nBreakfast and Aperitifs\nFood Philosophy\nPET FRIENDLY\nAIR CONDITIONING\nTV\nAIRPORT TRANSPORT\nPHONE\nFREE WI-FI\nCookie Consent\nThis site or third-party tools used by this make use of cookies necessary for its operation and useful for the purposes described in the cookie policy .\nAccept",
+   "captions": []
+  },
+  {
+   "url": "https://hotelsassi.it/en/hotel-sassi",
+   "kind": "sub",
+   "label": "Hotel Sassi",
+   "title": "Hotel Sassi Matera",
+   "text": "Hotel Sassi Matera\nhow to reach us\nen\nitaliano\nenglish\nfrançais\nHotel Sassi\nthe first hotel in the Sassi\nThe hotel Sassi is located in the Sasso Barisano quarter, just a short distance away from Matera’s main square, Piazza Vittorio Veneto and, being situated in a pedestrian area, a peaceful quiet atmosphere is guaranteed . Furthermmore from April to September, guests can admire the flight of the lesser kestrel, particularly rare birds that nest right on the rooftops of the hotel.\nOUR MAIN SERVICES\n- Typical breakfast\n- Reception with multilingual staff open 24h.\n- Bar\n- TV lounge\n- Free wi-fi\n- Tourist information\n- pets allowed\n- Library made up of around 2000 volumes published between the 16th and 20th centuries\nSERVICES UPON REQUEST:\n- Special breakfasts (American breakfast, gluten-free, lactose-free products)\n- Garage nearby available with pick-up service\n- Shuttle service to and from Bari Airport and other destinations\n- Guided tours\n- Porterage service for individual guests and groups\n- Bike parking\nmaggiori informazioni\nCookie Consent\nThis site or third-party tools used by this make use of cookies necessary for its operation and useful for the purposes described in the cookie policy .\nAccept",
+   "captions": []
+  },
+  {
+   "url": "https://hotelsassi.it/en/camere-e-suite",
+   "kind": "sub",
+   "label": "Rooms e Suites",
+   "title": "Rooms and Suites in Sassi Matera",
+   "text": "Rooms and Suites in Sassi Matera\nhow to reach us\nen\nitaliano\nenglish\nfrançais\nRooms and Suites\nThe Hotel Sassi has 41 rooms and suites , each one unique. It is a so-called “albergo diffuso” that is to say, a hotel that spreads out on various levels to include rooms facing onto an outdoor area known as “vicinato” (neighbourhood). The rooms and common areas are connected by an indoor lift . All rooms are equipped with heating/air conditioning, free wi-fi , telephone, minibar, hair-dryer and flat screen TV.\nStandard rooms\nLarge between 14 and 20 sq metres, some are partly dug out of the rock, others have a panoramic view. Small but cozy, are equipped with all comforts and are an\nJunior Suites\nThe Junior Suites are very large, with a surface area between 22 and 40 m2. Some have panoramic views, others are dug into the rock and preserve the authentic charm of\nSuites\nThe suites have a superpanoramic view. They include a bedroom, a spacious living room with a sofabed for two, a bathroom and a private terrace. Couples in search of a romantic\nCookie Consent\nThis site or third-party tools used by this make use of cookies necessary for its operation and useful for the purposes described in the cookie policy .\nAccept",
+   "captions": []
+  }
+ ],
+ "jsonLd": [],
+ "wikipedia": null,
+ "notes": [],
+ "reviewerQuestion": null,
+ "finalUrl": "https://hotelsassi.it/en",
+ "httpStatus": 200,
+ "htmlLang": "en"
+}

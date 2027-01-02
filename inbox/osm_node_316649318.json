@@ -1,0 +1,39 @@
+{
+ "id": "osm:node/316649318",
+ "name": "Holiday Cave Hotel",
+ "queueStatus": "verified",
+ "queueCategory": "cave-hotels",
+ "categories": [
+  "cave-hotels"
+ ],
+ "lat": 38.642581,
+ "lng": 34.8244336,
+ "country": "Turkey",
+ "city": "Göreme",
+ "region": null,
+ "osm": {
+  "tourism": "hotel"
+ },
+ "wikidata": null,
+ "wikidataDescription": null,
+ "website": "https://holidaycave.com",
+ "websiteSource": "map",
+ "fetchedAt": "2026-12-24T07:30:26.794Z",
+ "pages": [
+  {
+   "url": "https://www.holidaycave.com/",
+   "kind": "home",
+   "title": "",
+   "description": "",
+   "text": "# Holiday Cave Hotel\n> Site Açıklaması\nHoliday Cave Hotel is a cave hotel in Göreme, Cappadocia, Türkiye.\n## Key pages\n- [About](https://holidaycave.com/about)\n- [Rooms](https://holidaycave.com/odalar)\n- [Experiences and reservations](https://holidaycave.com/experiences)\n- [Contact](https://holidaycave.com/contact)\n- [Privacy Policy and KVKK Notice](https://holidaycave.com/privacy)\n- [Terms of Use](https://holidaycave.com/terms)\n- [Sitemap](https://holidaycave.com/sitemap.xml)\n- [LLM site guide](https://holidaycave.com/llms.txt)\n## Contact\n- Phone: +905437992556\n- Email: info@holidaycave.com",
+   "captions": []
+  }
+ ],
+ "jsonLd": [],
+ "wikipedia": null,
+ "notes": [],
+ "reviewerQuestion": null,
+ "finalUrl": "https://www.holidaycave.com/",
+ "httpStatus": 200,
+ "htmlLang": null
+}
