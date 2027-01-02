@@ -2,7 +2,7 @@
 
 # Otel hattı durumu
 
-Güncelleme: 2027-01-01T08:30:33.814Z. Kuyrukta 8667 aday. Sitede yayında 202 otel, 37 taslak (239 dosya).
+Güncelleme: 2027-01-02T07:49:10.645Z. Kuyrukta 8670 aday. Sitede yayında 202 otel, 37 taslak (239 dosya).
 
 ## Dikkat
 
@@ -59,16 +59,16 @@ Onaylamak istediğiniz numaraları tek mesajda yazın, ör. "1 3 5-9". Listede o
 
 | Aşama | Aday | Not |
 |---|---|---|
-| Resmi sitesi bilinmiyor (site bulucu sırasında) | 4200 | aranan: 923, bulunan: 74 |
+| Resmi sitesi bilinmiyor (site bulucu sırasında) | 4200 | aranan: 943, bulunan: 74 |
 | Sitesi var, kanıt indirilecek (gece işi) | 0 |  |
-| Site okunamadı, 30 günde bir yeniden denenir (3 denemede elenir) | 18 | website fetch failed: bağlantı yok: 8; website fetch failed: 403: 6; website fetch failed: 404: 2; website fetch failed: 429: 1 |
-| Kanıtı hazır, sınıflandırıcıyı bekliyor | 1 |  |
+| Site okunamadı, 30 günde bir yeniden denenir (3 denemede elenir) | 19 | website fetch failed: bağlantı yok: 8; website fetch failed: 403: 7; website fetch failed: 404: 2; website fetch failed: 429: 1 |
+| Kanıtı hazır, sınıflandırıcıyı bekliyor | 2 |  |
 | **Sizin kararınızı bekliyor (onay kuyruğu)** | 538 | araştırma istenen: 0; son kararınız: 2026-11-17 |
 | Onaylı, yazarı bekliyor | 0 |  |
 | Onaylı ama yazılamadı (kanıt yetersiz) | 5 | yeni kanıt bekleyen: 0 |
 | Taslak sayfası hazır, "yayınla" bekliyor | 6 |  |
 | Yayında (bu hattan) | 129 |  |
-| Elendi / tekrar | 3770 |  |
+| Elendi / tekrar | 3771 |  |
 
 ## Yazılamayanlar
 
@@ -82,9 +82,9 @@ Onaylamak istediğiniz numaraları tek mesajda yazın, ör. "1 3 5-9". Listede o
 
 ## Otomatik ön eleme ve tekrarlar
 
-- Ön eleme (son çalışma 2027-01-01): elenen 0, araştırmaya gönderilen 0, kuyrukta kalan 0. Elenenlerin tek cümlelik nedeni onay sayfasında "Reddettiklerim" sekmesinde; isterseniz oradan yine onaylayabilirsiniz.
+- Ön eleme (son çalışma 2027-01-02): elenen 0, araştırmaya gönderilen 0, kuyrukta kalan 0. Elenenlerin tek cümlelik nedeni onay sayfasında "Reddettiklerim" sekmesinde; isterseniz oradan yine onaylayabilirsiniz.
 - Ön elemeyle toplam elenen: 2; araştırması süren: 0.
-- Tekrar kayıtlar (son çalışma 2027-01-01): bu çalışmada 0 bulundu (onay kuyruğundan 0); onay kuyruğunda olası tekrar 6. Liste: [DUPLICATES.md](DUPLICATES.md).
+- Tekrar kayıtlar (son çalışma 2027-01-02): bu çalışmada 0 bulundu (onay kuyruğundan 0); onay kuyruğunda olası tekrar 6. Liste: [DUPLICATES.md](DUPLICATES.md).
 
 ## Aylık yeniden kontrol (yayındaki oteller)
 
@@ -104,20 +104,20 @@ Son kontrol: 2026-12-15. 202 otel: sitesi açılan 195, açılmayan 7, resmi sit
 
 | Aşama | Zaman (UTC) | Sonuç |
 |---|---|---|
-| deploy | 2027-01-01 08:30 | state: live, live: d31dd07, expected: 14fb337, ageMin: 64078 |
-| evidence | 2027-01-01 08:30 | asked: 2, packs: 1, nothingReadable: 1, errors: 0, requeuedLostPacks: 0, reasons: {"website fetch failed: no connection":1} |
-| prescreen | 2027-01-01 08:30 | reject: 0, research: 0, keep: 0, rules: {}, ownerTouched: 2, alreadyScreened: 536 |
-| dedupe | 2027-01-01 08:30 | properties: 8586, groupsWithSeveralRecords: 408, newIds: 1, idsMerged: 0, largeGroupsSkipped: 5, duplicates: 0, inReviewQueue: 0, ofPage: 0, ofCandidate: 0, byReason: {}, alreadyHasPage: 0, possibleInReviewQueue: 6 |
-| verify | 2027-01-01 08:30 | checked: 1, stillNew: 0 |
-| discover | 2027-01-01 08:30 | categories: ["underwater-rooms","castle-hotels"], added: 1, total: 8667 |
-| apply | 2027-01-01 08:29 | applied: {"needs_review":74,"accepted":14,"rejected":6}, pruned: 0, unreadablePacks: 0 |
-| sites | 2026-12-31 10:15 | found: 0, none: 20, refused: 0 |
-| sites-todo | 2026-12-31 10:14 | withoutWebsite: 3372, taken: 20 |
-| shortlist | 2026-12-31 10:14 | week: 2026-W53, items: 40, waiting: 511, approved: 0, withoutTurkish: 0, expediaConfirmed: 26 |
-| review | 2026-12-31 10:14 | newDocs: 1, updates: 10, onPage: 769, exportGiven: true |
-| check | 2026-12-31 10:14 | decisions: 1, accepted: 0, needs_review: 1, no_evidence: 0, duplicate: 0, rejected: 0, withoutPack: 0 |
-| batches | 2026-12-31 10:13 | needDecision: 1, taken: 1, batches: 1, unreadablePacks: 0 |
-| reviews | 2026-12-31 10:13 | documents: 769, changed: {"rejected":2}, unreadable: 0 |
+| deploy | 2027-01-02 07:49 | state: live, live: d31dd07, expected: 14fb337, ageMin: 65476 |
+| evidence | 2027-01-02 07:49 | asked: 3, packs: 2, nothingReadable: 1, errors: 0, requeuedLostPacks: 0, reasons: {"website fetch failed: 403":1} |
+| prescreen | 2027-01-02 07:49 | reject: 0, research: 0, keep: 0, rules: {}, ownerTouched: 2, alreadyScreened: 536 |
+| dedupe | 2027-01-02 07:49 | properties: 8589, groupsWithSeveralRecords: 408, newIds: 3, idsMerged: 0, largeGroupsSkipped: 5, duplicates: 0, inReviewQueue: 0, ofPage: 0, ofCandidate: 0, byReason: {}, alreadyHasPage: 0, possibleInReviewQueue: 6 |
+| verify | 2027-01-02 07:49 | checked: 3, stillNew: 0 |
+| discover | 2027-01-02 07:49 | categories: ["floating-hotels","bubble-hotels"], added: 3, total: 8670 |
+| apply | 2027-01-02 07:48 | applied: {"needs_review":74,"accepted":14,"rejected":6}, pruned: 1, unreadablePacks: 0 |
+| shortlist | 2027-01-01 10:15 | week: 2026-W53, items: 40, waiting: 511, approved: 0, withoutTurkish: 0, expediaConfirmed: 26 |
+| review | 2027-01-01 10:15 | newDocs: 0, updates: 10, onPage: 770, exportGiven: true |
+| reviews | 2027-01-01 10:15 | documents: 770, changed: {"rejected":2}, unreadable: 0 |
+| sites | 2027-01-01 10:14 | found: 0, none: 20, refused: 0 |
+| check | 2027-01-01 10:14 | decisions: 1, accepted: 0, needs_review: 0, no_evidence: 0, duplicate: 0, rejected: 1, withoutPack: 0 |
+| sites-todo | 2027-01-01 10:14 | withoutWebsite: 3352, taken: 20 |
+| batches | 2027-01-01 10:14 | needDecision: 1, taken: 1, batches: 1, unreadablePacks: 0 |
 | expedia-todo | 2026-12-28 10:14 | todo: 0 |
 | expedia | 2026-12-21 10:15 | confirmed: 0, not_found: 6, unconfirmed: 1, unknownId: 0, records: 87 |
 | recheck | 2026-12-15 20:29 | hotels: 202, siteOk: 195, siteDown: 7, noSite: 0, saysClosed: 0, parked: 0, expediaValid: 103, expediaInvalid: 0, expediaStale: 0, problems: 7 |
@@ -131,9 +131,9 @@ Son kontrol: 2026-12-15. 202 otel: sitesi açılan 195, açılmayan 7, resmi sit
 | treehouse-hotels | 0 | 0 | 167 | 29 | 0 | 0 | 2 | 11 | 229 | 15 |
 | cave-hotels | 0 | 0 | 435 | 28 | 0 | 0 | 0 | 20 | 263 | 35 |
 | underwater-rooms | 0 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 5 | 3 |
-| castle-hotels | 0 | 1 | 613 | 217 | 0 | 4 | 3 | 49 | 767 | 31 |
+| castle-hotels | 0 | 0 | 613 | 217 | 0 | 4 | 3 | 49 | 768 | 31 |
 | floating-hotels | 0 | 0 | 49 | 18 | 0 | 0 | 0 | 4 | 35 | 12 |
-| bubble-hotels | 0 | 0 | 168 | 4 | 0 | 0 | 0 | 5 | 397 | 5 |
+| bubble-hotels | 0 | 0 | 171 | 4 | 0 | 0 | 0 | 5 | 397 | 5 |
 | cliffside-hotels | 0 | 0 | 294 | 14 | 0 | 0 | 0 | 2 | 219 | 15 |
 | desert-camps | 0 | 0 | 198 | 9 | 0 | 1 | 1 | 7 | 85 | 7 |
 | jungle-lodges | 0 | 0 | 683 | 66 | 0 | 0 | 0 | 4 | 309 | 27 |
